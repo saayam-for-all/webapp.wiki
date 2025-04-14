@@ -1,0 +1,1 @@
+Every Monday at 12PM PST, our frontend webapp team meeting is scheduled.

@@ -9,6 +9,7 @@ This document provides API specifications for managing user notifications in the
 * The expected request and response payloads for each endpoint.
 
 **Endpoints**
+
 **1. Get Notifications**
 **Endpoint:** 
 GET /api/notifications

@@ -33,6 +33,7 @@ This document provides API specifications for managing user notifications in the
   }
 
   {
+
     "type": "helpRequest",   
    
     "title": "Educational Help",   

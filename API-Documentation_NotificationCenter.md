@@ -43,6 +43,7 @@ GET /api/notifications
   "status": "assigned",
   "requestId": "abc123"
 }
+
  
 **3. Deny Match Request**
 **Endpoint:** POST /api/notifications/deny

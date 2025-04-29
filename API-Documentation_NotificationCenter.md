@@ -11,10 +11,14 @@ This document provides API specifications for managing user notifications in the
 **Endpoints**
 
 **1. Get Notifications**
+
 **Endpoint:** 
 GET /api/notifications
+
 **Description:** Retrieves all notifications relevant to the current user, including Help Match Requests and General Notifications.
+
 **Request Parameters:** None
+
 **Response:**
 {
    "type": "Volunteer",

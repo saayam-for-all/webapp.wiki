@@ -60,28 +60,28 @@ POST /api/notifications/accept
 
 **Request Body:**
 
- { 
+  { 
 
 
-   "requestId": "abc123"
+    "requestId": "abc123"
 
  
- }
+  }
  
 
 **Response:**
 
- {
+  {
 
 
-  "message": "Request accepted successfully",     
+    "message": "Request accepted successfully",     
 
-  "status": "assigned",     
+    "status": "assigned",     
 
-  "requestId": "abc123".      
+    "requestId": "abc123".      
  
 
- }
+  }
 
 
 **3. Deny Match Request**

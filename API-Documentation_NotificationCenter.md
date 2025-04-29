@@ -17,7 +17,7 @@ This document provides API specifications for managing user notifications in the
 
 **Description:** Retrieves all notifications relevant to the current user, including Help Match Requests and General Notifications.
 
-**Request Parameters:** None
+**Request Parameters:** userId
 
 **Response:**
 

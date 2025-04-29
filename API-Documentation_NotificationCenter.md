@@ -1,6 +1,7 @@
 # **Notification Center – API Documentation**
  
 **Overview**
+
 This document provides API specifications for managing user notifications in the Notification Center module. The API includes:
 * A GET endpoint to fetch both Help Match and General notifications relevant to the user.
 * A POST endpoint to accept a Help Match Request and assign it to the current user.

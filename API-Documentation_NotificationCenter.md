@@ -44,7 +44,7 @@ GET /api/notifications
   "requestId": "abc123"
 }
 
- 
+
 **3. Deny Match Request**
 **Endpoint:** POST /api/notifications/deny
 **Description:** Denies the selected Help Match Request and marks it as handled or reassigns it.

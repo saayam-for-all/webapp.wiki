@@ -65,6 +65,7 @@ GET /api/notifications
 * 404 Not Found – The requested resource (e.g., notification or help request) was not found.
 * 500 Internal Server Error – An unexpected error occurred on the server.
  
+
 ** Notes**
 * Notification APIs do not require path or query parameters; all necessary data is included in the request body (for POST endpoints).
 * Notifications are auto-fetched every 2 minutes to ensure timely updates without manual refresh.

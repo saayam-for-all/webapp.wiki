@@ -44,7 +44,11 @@ This document provides API specifications for managing user notifications in the
   }
 
 **2. Accept Match Request**
-**Endpoint:** POST /api/notifications/accept
+
+**Endpoint:** 
+
+POST /api/notifications/accept
+
 **Description:** Assigns the current user to the selected Help Match Request.
 **Request Parameters:** None (Requires body)
 **Request Body:**
@@ -62,9 +66,13 @@ This document provides API specifications for managing user notifications in the
 
 **3. Deny Match Request**
 **Endpoint:** POST /api/notifications/deny
+
 **Description:** Denies the selected Help Match Request and marks it as handled or reassigns it.
+
 **Request Parameters:** None (Requires body)
+
 **Request Body:**
+
 {
   "requestId": "abc123"
 }

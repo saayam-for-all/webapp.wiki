@@ -86,6 +86,7 @@ POST /api/notifications/accept
 
 **3. Deny Match Request**
 
+
 **Endpoint:** POST /api/notifications/deny
 
 
@@ -106,15 +107,15 @@ POST /api/notifications/accept
 
 **Response:**
 
- {
+  {
 
-    "message": "Request denied successfully",
+     "message": "Request denied successfully",
 
-    "status": "denied",
+     "status": "denied",
   
-    "requestId": "abc123"
+     "requestId": "abc123"
  
- }
+   }
 
 **Error Responses:**
 * 400 Bad Request – The request was invalid or missing required data.

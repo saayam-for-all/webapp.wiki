@@ -20,6 +20,7 @@ This document provides API specifications for managing user notifications in the
 
 **Response:**
 
+
 {
     
     "type": "Volunteer",
@@ -29,9 +30,11 @@ This document provides API specifications for managing user notifications in the
     "message": "You have new Volunteer match request in Logistics",
     
     "date": "Mar 15, 2023, 10:30 AM"
-  }
+  
+}
  
-  {
+  
+{
     "type": "helpRequest",
     "title": "Educational Help",
     "message": "Need help with Logistics",

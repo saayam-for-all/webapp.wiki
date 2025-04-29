@@ -112,7 +112,7 @@ POST /api/notifications/accept
      "message": "Request denied successfully",
 
      "status": "denied",
-  
+
      "requestId": "abc123"
  
    }

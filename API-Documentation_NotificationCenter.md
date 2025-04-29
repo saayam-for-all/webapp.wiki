@@ -46,9 +46,9 @@ This document provides API specifications for managing user notifications in the
 
 **2. Accept Match Request**
 
+**Endpoint:** 
 
-
-**Endpoint:** POST /api/notifications/accept
+POST /api/notifications/accept
 
 **Description:** Assigns the current user to the selected Help Match Request.
 

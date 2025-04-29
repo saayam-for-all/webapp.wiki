@@ -25,8 +25,7 @@ This document provides API specifications for managing user notifications in the
     
     "type": "Volunteer",
     
-    "title": "New Match Request",
-"message": "You have new Volunteer match request in Logistics",
+    "title": "New Match Request", "message": "You have new Volunteer match request in Logistics",
     
     "date": "Mar 15, 2023, 10:30 AM"
   

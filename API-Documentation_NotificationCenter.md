@@ -85,23 +85,36 @@ POST /api/notifications/accept
 
 
 **3. Deny Match Request**
+
 **Endpoint:** POST /api/notifications/deny
+
 
 **Description:** Denies the selected Help Match Request and marks it as handled or reassigns it.
 
+
 **Request Parameters:** None (Requires body)
+
 
 **Request Body:**
 
-{
-  "requestId": "abc123"
-}
+ {
+
+    "requestId": "abc123"
+
+ }
+
+
 **Response:**
-{
-  "message": "Request denied successfully",
-  "status": "denied",
-  "requestId": "abc123"
-}
+
+ {
+
+    "message": "Request denied successfully",
+
+    "status": "denied",
+  
+    "requestId": "abc123"
+ 
+ }
 
 **Error Responses:**
 * 400 Bad Request – The request was invalid or missing required data.

@@ -42,7 +42,8 @@ This document provides API specifications for managing user notifications in the
 
     "message": "Need help with Logistics",    
 
-    "date": "Dec 16, 2023, 10:30 AM" }
+    "date": "Dec 16, 2023, 10:30 AM" 
+ }
 
 **2. Accept Match Request**
 **Endpoint:** POST /api/notifications/accept

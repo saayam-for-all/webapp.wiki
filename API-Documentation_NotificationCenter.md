@@ -72,8 +72,16 @@ POST /api/notifications/accept
 **Response:**
 
  {
-  
-  "message": "Request accepted successfully",     "status": "assigned",     "requestId": "abc123".          }
+
+
+  "message": "Request accepted successfully",     
+
+  "status": "assigned",     
+
+  "requestId": "abc123".      
+ 
+
+ }
 
 
 **3. Deny Match Request**

@@ -5,18 +5,19 @@
 * Complete all functionality on the Sign-Up page.
 * Create a Wiki Page for 1.0 MVP list – include every page on the website.
 * Once completed, the QA team to perform Automation testing using Selenium.
-> Individual components and fields must be included.
-> Testing reference: OWASP Top Ten (https://owasp.org/www-project-top-ten/).
+> > Individual components and fields must be included.
+> > Testing reference: OWASP Top Ten (https://owasp.org/www-project-top-ten/).
 * Test for Internationalization (Language Support) and Localization (Date, Currency).
 * Help Request Integration:
-> Candidate’s address should be present once logged in.
-> If not available, user should be redirected to the Profile Page.
+> > Candidate’s address should be present once logged in.
+> > If not available, user should be redirected to the Profile Page.
 * Different databases to be used for user data storage (PII data) based on the user’s location.
 * Change text from “Sign In” to “Login” on the Sign-Up page.
 * Dashboard to follow a top-driven approach.
-> Each navigation page (Notifications, Profile page, etc.) should be supported.
+> > Each navigation page (Notifications, Profile page, etc.) should be supported.
 * Whenever a task is shown in the backend, it should appear as blocked.
 
+***
 
 **Team Members’ Updates**
 * Rudra – Issue 915: Working on notification page language support; validating translations (English check).
@@ -37,6 +38,7 @@
 * Mustafa – Translating into English, Spanish, and French; restructuring category naming.
 * Priya – Issue 848: Code changes failed; debugging in progress.
 
+***
 
 **Action Items**
 * Harini to contact DevOps team for GitHub access for Akansha and Haarsh.

@@ -42,3 +42,16 @@
 
 # **Action Items**
 * Harini to contact DevOps team for GitHub access for Akansha and Haarsh.
+
+***
+
+# **Summary**
+**Discussion**
+
+The team outlined key deliverables for the 1.0 MVP, including creating a site map, implementing Backend for Frontend (BFF), and completing sign-up functionality. A login button is to be added to the homepage, and a Wiki page will document the MVP list. QA will perform Selenium-based automation testing referencing OWASP guidelines, covering internationalization, localization, and database segregation for PII data. Additional priorities include dashboard navigation, help request integration with profile redirection, text standardization (“Sign In” → “Login”), and ensuring backend tasks appear as blocked until resolved.
+
+**Team Members’ Updates**
+
+Team members provided status updates on assigned tasks. Progress was reported on translation, internationalization, notification page validation, error/warning message documentation, and phone number validation logic. Several new/junior members are still onboarding, awaiting GitHub access, or starting beginner tasks. Key blockers include failed code changes (Priya) and pending GitHub access (Sameer, Haarsh, Akansha). Harini will coordinate with DevOps for access issues.
+
+***

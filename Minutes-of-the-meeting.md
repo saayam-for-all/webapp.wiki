@@ -11,6 +11,7 @@
 - [25 Aug 2025  — Weekly Meeting Minutes](#2025-08-25)
 - [08 Sep 2025  — Weekly Meeting Minutes](#2025-09-08)
 - [15 Sep 2025  — Weekly Meeting Minutes](#2025-09-15)
+- [22 Sep 2025  — Weekly Meeting Minutes](#2025-09-22)
 
 ---
 
@@ -244,4 +245,51 @@ Team members provided status updates on assigned tasks. Progress was reported on
 Summary of the meeting: 
 
 The meeting involved updates from recently onboarded team members and progress on their assigned tasks. Several new members (Abhi, Adithya, Bhargava, Isha, Rakshit, Sunny Raj Myson, and Padmanabha) joined recently and are either completing onboarding or setting up their environments. Active development work is underway on various tasks and issues: Megha is documenting error messages (task 881) and requested support, Priya and Piyush are working on task 936, Rudhra and Deepak are handling multilingual translation and notification tasks (915), while Rugved, Sachin, Sujith, Mustafa, and Srini are progressing on their respective tasks (854, 918, API/JSON, 411). Sameer completed task 302, and others are advancing in setup and testing phases. Overall, the session focused on individual task updates and identifying support needs.
+[↑ Back to top](#top)
+
+<a id="2025-09-22"></a>
+## 22 Sep 2025 — Weekly Meeting Minutes
+
+**Project Manager:** Adveya, Samarth
+**Team Lead:** Rao
+
+**Summary of the Meeting:**
+Web App Development for 1.0 MVP (Minimum Viable Product)
+	1. Web App vs Mobile App:
+		 Web apps run in browsers and depend on browser compatibility (Chrome, Firefox, Safari, Edge).
+		 Mobile apps (React Native) are compiled for iOS & Android; 95% of users will use mobile, but 1.0 MVP focuses on the web app first.
+	2. System Architecture:
+		 Domain routing: DNS → Route53 → CDN → S3 → Browser loads JavaScript → App runs.
+		 Responsibility of developers to ensure compatibility across browsers.
+	3. Actors in the System:
+		 Beneficiaries: Request help.
+		 Volunteers: Provide support (e.g., driving, assisting).
+		 Volunteer Organizations: Handle specialized tasks (e.g., medical surgeries).
+		 Donors: Provide funds (e.g., Bill & Melinda Gates Foundation).
+	4. MVP Features:
+		 Focus on Login, Signup, Create Help Request.
+		 MVP enables users to:
+			 Create help requests.
+			 Match volunteers with beneficiaries.
+			 Fall back to organizations if volunteers cannot help.
+	5. UI/UX & Coding Standards:
+		Consistency issues identified between signup and request pages.
+		Error, warning, and info messages must use standard icons and error codes.
+		Messages must support internationalization (languages: English, Hindi, Urdu, Arabic).
+		Accessibility and localization are key interview topics.
+	6. Error Code Standardization:
+		Error messages assigned codes (e.g., SAAYAM-2000: "First name required").
+		Codes divided by type: Info (0–999), Warning (1000–1999), Error (2000+).
+		Defined in Wiki for global reference.
+	7. Team Responsibilities:
+		 Nolan: Move focus from mobile app to request microservice.
+		 Adveya (Project Manager):
+			 Consolidate meeting minutes into one Wiki page.
+			 Create error code documentation page.
+			 Ensure consistent UI/UX across pages.
+		 Others: Responsible for specific MVP pages, to be documented with owners.
+	8. Action Items:
+		 List and assign all 1.0 MVP pages.
+		 Ensure error codes, internationalization, localization, and accessibility are implemented.
+QA to perform end-to-end automation testing once pages are complete.
 [↑ Back to top](#top)

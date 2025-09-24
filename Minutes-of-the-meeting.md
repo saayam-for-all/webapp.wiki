@@ -39,6 +39,7 @@ Attendees:
 
 Topics Discussed:
 The team reported no critical blockers and will resolve the alignment issues in today’s deployment. Shubham’s Terms & Conditions page is 50% complete with a target of tomorrow for full delivery, and Jeswanth’s beneficiary-name update (issue 678) is done and awaiting review. Susti and Sachin continue collaborating on issue 672 and other MVP tasks, while Jaya Sudha’s fixes for issues 675 and 677 are finalized pending review. Finally, Sindhu and Tirth have officially kicked off the localization pilot to enable multi-language support.
+[↑ Back to top](#top)
 
 <a id="2025-07-14"></a>
 ## 14 July 2025 — Weekly Meeting Minutes
@@ -52,6 +53,7 @@ The team reviewed ongoing progress across various tasks and project modules. Shu
 Leif is making gradual progress on the coverage report, and once finalized, will proceed with reviewing documentation and setting up the web application. Oscar remains engaged in QA testing. Sujith completed his assigned task but encountered issues related to resizing the volunteer agreement box. Sushmitha is also working alongside Dheeraj on Telugu language vocalization. Mitali continues to work on her previously assigned task and will be adding a hyperlink to the updated "Contact Us" page. Meanwhile, Srirama contributed to two separate areas, he ensured alignment on both the Privacy & Policy page and the Volunteer Match page.
 
 Additionally, the team welcomed six new joiners: Amrutha, Sreelatha, Sagar, Gadila Sai, Shakti, and Anmol. They will begin by completing the designated beginner tasks as part of their onboarding process.
+[↑ Back to top](#top)
 
 <a id="2025-07-20"></a>
 ## 20 July 2025 — Weekly Meeting Minutes
@@ -65,6 +67,7 @@ The team reviewed ongoing progress across various tasks and project modules. Shu
 Leif is making gradual progress on the coverage report, and once finalized, will proceed with reviewing documentation and setting up the web application. Oscar remains engaged in QA testing. Sujith completed his assigned task but encountered issues related to resizing the volunteer agreement box. Sushmitha is also working alongside Dheeraj on Telugu language vocalization. Mitali continues to work on her previously assigned task and will be adding a hyperlink to the updated "Contact Us" page. Meanwhile, Srirama contributed to two separate areas, he ensured alignment on both the Privacy & Policy page and the Volunteer Match page.
 
 Additionally, the team welcomed six new joiners: Amrutha, Sreelatha, Sagar, Gadila Sai, Shakti, and Anmol. They will begin by completing the designated beginner tasks as part of their onboarding process.
+[↑ Back to top](#top)
 
 <a id="2025-07-28"></a>
 ## 28 July 2025 — Weekly Meeting Minutes
@@ -90,6 +93,7 @@ Sujith, Sushmita.
 
 Summary of the meeting
 The team provided updates on various ongoing tasks, including translation efforts (French, Spanish, Telugu), privacy policy updates, code validation, and UI enhancements. Several new members (Himanshi, Ramapriyan, Ramya) were introduced and began onboarding tasks. A few members completed significant tasks like organization detail validation, dashboard updates, and PR issues. The release process involving PR creation, testing, and deployment to AWS S3 was also discussed.
+[↑ Back to top](#top)
 
 <a id="2025-08-04"></a>
 ## 04 Aug 2025 — Weekly Meeting Minutes
@@ -100,6 +104,7 @@ The team provided updates on various ongoing tasks, including translation effort
 The team shared progress on their assigned tasks and onboarding activities. Jeshwanth completed and merged issue 834. Shrini finalized tasks 325 and 425. Sachin assisted Stuti with validation and testing. Shakti worked on task 828, uploaded the PNG page, and is now available for new assignments. Sampreet successfully completed task 302 and is also looking for the next task. Shubham contributed to the Hindi translation of the Privacy Policy.
 
 Multiple new joiners including Akhila, Anuhya, Premavitha, Shriniketh, and Shrusti have started onboarding. Some reviewed task 302 and are ready to be assigned new responsibilities. The team continues to make steady progress, with new members integrating into the workflow and others wrapping up existing development and testing tasks.
+[↑ Back to top](#top)
 
 <a id="2025-08-11"></a>
 ## 11 Aug 2025 — Weekly Meeting Minutes
@@ -133,6 +138,7 @@ Sonika Meka: Recently joined; completed onboarding task.
 Other Notes:
 
 Focus on 0.8 MVP release with addition of a few languages and design updates.
+[↑ Back to top](#top)
 
 <a id="2025-08-25"></a>
 ## 25 Aug 2025 — Weekly Meeting Minutes
@@ -147,6 +153,7 @@ Adithya Gottupati Rugved Shuchi Amith Abhi Kusuma Samarth Biswaejeet
 Summary of the Meeting:
 
 In the front-end team meeting, members shared updates on ongoing tasks and recent progress: Trupti completed environment setup 3.0 with localization, Sindhu worked on Issue 901 text box for sign-off, Yash and Sri Charan finished Issue 302 after recently gaining GitHub access, and Rudra wrapped up Issue 884 while looking for a new task. New joiners Aman, Priya, Rugved, Amith, Abhi, Biswaejeet, and Samarth (Project Manager) reported on onboarding, task setup, or initial contributions, while Shakthi, Harathi, and Shuchi advanced features like Issue 881 (messages/warnings), profile page phone number validation, and Issue 649 (sort categories). Piyush focused on repo installation and documentation, Mohammad handled German, Russian, and Spanish translations, Adithya worked on a web app issue, and Enai Cathy progressed on Task 3.0. Overall, the team is balancing environment setups, translations, and functional enhancements, with several members onboarding and others progressing toward feature completion.
+[↑ Back to top](#top)
 
 <a id="2025-09-08"></a>
 ## 08 Sep 2025 — Weekly Meeting Minutes
@@ -205,6 +212,7 @@ Rao outlined key deliverables for the 1.0 MVP, including creating a site map, im
 **Team Members’ Updates**
 
 Team members provided status updates on assigned tasks. Progress was reported on translation, internationalization, notification page validation, error/warning message documentation, and phone number validation logic. Several new/junior members are still onboarding, awaiting GitHub access, or starting beginner tasks. Key blockers include failed code changes (Priya) and pending GitHub access (Sameer, Haarsh, Akansha). Harini will coordinate with DevOps for access issues.
+[↑ Back to top](#top)
 
 ***
 <a id="2025-09-15"></a>
@@ -236,3 +244,4 @@ Team members provided status updates on assigned tasks. Progress was reported on
 Summary of the meeting: 
 
 The meeting involved updates from recently onboarded team members and progress on their assigned tasks. Several new members (Abhi, Adithya, Bhargava, Isha, Rakshit, Sunny Raj Myson, and Padmanabha) joined recently and are either completing onboarding or setting up their environments. Active development work is underway on various tasks and issues: Megha is documenting error messages (task 881) and requested support, Priya and Piyush are working on task 936, Rudhra and Deepak are handling multilingual translation and notification tasks (915), while Rugved, Sachin, Sujith, Mustafa, and Srini are progressing on their respective tasks (854, 918, API/JSON, 411). Sameer completed task 302, and others are advancing in setup and testing phases. Overall, the session focused on individual task updates and identifying support needs.
+[↑ Back to top](#top)

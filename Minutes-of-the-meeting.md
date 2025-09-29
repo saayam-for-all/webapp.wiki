@@ -254,13 +254,13 @@ The meeting involved updates from recently onboarded team members and progress o
 **Team Lead:** Rao
 
 **Summary of the Meeting:**
-Web App Development for 1.0 MVP (Minimum Viable Product)
-	1. Web App vs Mobile App:
-		 Web apps run in browsers and depend on browser compatibility (Chrome, Firefox, Safari, Edge).
-		 Mobile apps (React Native) are compiled for iOS & Android; 95% of users will use mobile, but 1.0 MVP focuses on the web app first.
-	2. System Architecture:
-		 Domain routing: DNS → Route53 → CDN → S3 → Browser loads JavaScript → App runs.
-		 Responsibility of developers to ensure compatibility across browsers.
+Topic - Web App Development for 1.0 MVP (Minimum Viable Product)
+* Web App vs Mobile App:
+> * Web apps run in browsers and depend on browser compatibility (Chrome, Firefox, Safari, Edge).
+> * Mobile apps (React Native) are compiled for iOS & Android; 95% of users will use mobile, but 1.0 MVP focuses on the web app first.
+* System Architecture:
+> * Domain routing: DNS → Route53 → CDN → S3 → Browser loads JavaScript → App runs.
+> * Responsibility of developers to ensure compatibility across browsers.
 	3. Actors in the System:
 		 Beneficiaries: Request help.
 		 Volunteers: Provide support (e.g., driving, assisting).

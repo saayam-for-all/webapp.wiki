@@ -12,6 +12,7 @@
 - [08 Sep 2025  — Weekly Meeting Minutes](#2025-09-08)
 - [15 Sep 2025  — Weekly Meeting Minutes](#2025-09-15)
 - [22 Sep 2025  — Weekly Meeting Minutes](#2025-09-22)
+- [29 Sep 2025 — Weekly Meeting Minutes](#2025-09-29)
 
 ---
 
@@ -299,3 +300,117 @@ Topic - Web App Development for 1.0 MVP (Minimum Viable Product)
 
 * QA to perform end-to-end automation testing once pages are complete.
 [↑ Back to top](#top)
+
+
+
+<a id="2025-09-29"></a>
+## 29 Sep 2025 — Weekly Meeting Minutes
+
+**Project Manager:** Samarth, Deepak
+**Team Lead:** Rao
+
+📝 Meeting Summary
+
+Topic: Web App Development for MVP 1.0
+Focus: Mobile layout issues, error code standardization, task clean-up, and ownership assignments.
+
+🌐 Web App vs Mobile App
+
+* Mobile Layout Issue (Rao):
+> * On profile page, hamburger (☰) menu takes too much screen space.
+> * Users unable to clearly see the frame/layout in mobile view.
+> * Action: Open new issue → resize/reframe hamburger menu to optimize space.
+
+* MVP Priority:
+> * Web App first (MVP 1.0).
+> * Mobile improvements tracked in parallel.
+> * System Architecture & Dependencies
+
+* Volunteer Microservice Integration:
+> * Rao stressed the importance of API coordination.
+> * Samarth to follow up with API team for volunteer service integration.
+
+* Documentation:
+> * Wiki is the single source of truth (error codes, layouts, integration details).
+> * Actors in the System
+> * Beneficiaries → Request help.
+> * Volunteers → Provide support (e.g., transport, assistance).
+> * Volunteer Organizations → Handle specialized requests.
+> * Developers/PMs → Build features, maintain flow, ensure documentation.
+
+* 🚀 MVP Features (Focus Areas)
+> * Core: Login, Signup, Create Help Request.
+> * Must enable:
+> * Creating help requests.
+> * Matching volunteers with beneficiaries.
+> * Escalation to organizations when volunteers cannot help.
+
+* 🎨 UI/UX & Coding Standards
+> * Priya: Closed bug (Profile Sign-on tab), picked new issue.
+> * Inconsistencies: Signup and request pages need aligned design.
+
+* Error/Info/Warning Messages:
+> * Must use standard icons & codes.
+> * Must support internationalization (English, Hindi, Urdu, Arabic).
+> * Accessibility & Localization: Required for MVP delivery.
+
+> * ⚙ Error Code Standardization (Issue #881 – Meghachandra)
+
+* Problems noted:
+> * No counter for new request IDs (REQ-00-00...).
+> * Error & success messages inconsistent.
+> * Example: Success → “New Request #REQ-00-00...”
+
+* Actions:
+> * Review /docs/wiki/Error-codes-and-Messages.
+> * Add mandatory field validation messages (e.g., “First Name is required”).
+> * Translate all messages → store as string constants in design bundle.
+> * Ensure msg-id & req-id are aligned across info/success/error logs.
+> * Use Wiki to record progress (avoid duplicate ownership).
+
+* 📌 Task Clean-up & Assignments
+
+* Rao advised to:
+> * Clean up existing issues.
+> * Follow up with inactive contributors.
+> * Reassign open issues to active members.
+
+* 🔑 Active Members & Interests
+> * Vinay Are – Mobile app experience → join dev tasks & learn.
+> * Kritika Goyal – Open for assignments.
+> * Taraka – Open for assignments.
+> * Koushik Kumar Reddy – Open for assignments.
+> * Parimal Ingle – Open for assignments.
+> * Srirama Murthy – Open for assignments.
+> * Neha S – Open for assignments.
+> * Sneh Bhandari – Interested in Login Page.
+> * Samrudh Uchil – Open for assignments.
+> * Tarun Naidu – Open for assignments.
+> * Priya – Continuing with new issue post bug closure.
+
+* Additional Note:
+> * Shriniketh (Issue #940): PR raised recently. Couldn’t contribute last week, but will continue work this week.
+
+* 👤 Ongoing Team Responsibilities
+> * Priya → New issue after bug closure.
+> * QA (Vikrant) → Resolve status misalignment for Issue #61.
+> * PMs → Follow up with Suchi on inactivity (Issue #399).
+> * Megha → Standardize error codes/messages; update Wiki.
+> * Samarth → API coordination for volunteer microservice.
+> * All Developers → Ensure internationalization + accessibility.
+
+* ✅ Action Items (Quick Checklist)
+> * Open new issue → Fix hamburger menu layout on mobile.
+> * Consolidate MOM into a Wiki page.
+> * Create Error Code Documentation Page in Wiki.
+> * Assign & list all MVP 1.0 pages with owners.
+> * Implement error codes, localization & accessibility.
+> * PMs → Clean up issue board & reassign tasks to active members.
+> * Megha → Update Wiki with standardized error messages.
+> * PMs → Follow up with inactive contributors (Suchi, etc.).
+
+* ✨ Next Steps:
+> * Push MVP 1.0 with focus on:
+> * Standardized error handling.
+> * Mobile-friendly UI.
+> * End-to-end volunteer microservice integration.

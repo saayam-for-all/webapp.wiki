@@ -261,35 +261,41 @@ Topic - Web App Development for 1.0 MVP (Minimum Viable Product)
 * System Architecture:
 > * Domain routing: DNS → Route53 → CDN → S3 → Browser loads JavaScript → App runs.
 > * Responsibility of developers to ensure compatibility across browsers.
-	3. Actors in the System:
-		 Beneficiaries: Request help.
-		 Volunteers: Provide support (e.g., driving, assisting).
-		 Volunteer Organizations: Handle specialized tasks (e.g., medical surgeries).
-		 Donors: Provide funds (e.g., Bill & Melinda Gates Foundation).
-	4. MVP Features:
-		 Focus on Login, Signup, Create Help Request.
-		 MVP enables users to:
-			 Create help requests.
-			 Match volunteers with beneficiaries.
-			 Fall back to organizations if volunteers cannot help.
-	5. UI/UX & Coding Standards:
-		Consistency issues identified between signup and request pages.
-		Error, warning, and info messages must use standard icons and error codes.
-		Messages must support internationalization (languages: English, Hindi, Urdu, Arabic).
-		Accessibility and localization are key interview topics.
-	6. Error Code Standardization:
-		Error messages assigned codes (e.g., SAAYAM-2000: "First name required").
-		Codes divided by type: Info (0–999), Warning (1000–1999), Error (2000+).
-		Defined in Wiki for global reference.
-	7. Team Responsibilities:
-		 Nolan: Move focus from mobile app to request microservice.
-		 Adveya (Project Manager):
-			 Consolidate meeting minutes into one Wiki page.
-			 Create error code documentation page.
-			 Ensure consistent UI/UX across pages.
-		 Others: Responsible for specific MVP pages, to be documented with owners.
-	8. Action Items:
-		 List and assign all 1.0 MVP pages.
-		 Ensure error codes, internationalization, localization, and accessibility are implemented.
-QA to perform end-to-end automation testing once pages are complete.
+* Actors in the System:
+> * Beneficiaries: Request help.
+> * Volunteers: Provide support (e.g., driving, assisting).
+> * Volunteer Organizations: Handle specialized tasks (e.g., medical surgeries).
+> * Donors: Provide funds (e.g., Bill & Melinda Gates Foundation).
+* MVP Features:
+> * Focus on Login, Signup, Create Help Request.
+> * MVP enables users to:
+> > * Create help requests.
+> > * Match volunteers with beneficiaries.
+> > * Fall back to organizations if volunteers cannot help.
+* UI/UX & Coding Standards:
+> * Consistency issues identified between signup and request pages.
+> * Error, warning, and info messages must use standard icons and error codes.
+> * Messages must support internationalization (languages: English, Hindi, Urdu, Arabic).
+> * Accessibility and localization are key interview topics.
+* Error Code Standardization:
+> * Error messages assigned codes (e.g., SAAYAM-2000: "First name required").
+> * Codes divided by type: Info (0–999), Warning (1000–1999), Error (2000+).
+> * Defined in Wiki for global reference.
+* Team Responsibilities:
+> * Nolan: Move focus from mobile app to request microservice.
+> * Adveya (Project Manager):
+> > * Consolidate meeting minutes into one Wiki page.
+> > * Create error code documentation page.
+> > * Ensure consistent UI/UX across pages.
+> * Others: Responsible for specific MVP pages, to be documented with owners.
+
+***
+
+* Action Items:
+> * List and assign all 1.0 MVP pages.
+> * Ensure error codes, internationalization, localization, and accessibility are implemented.
+
+***
+
+* QA to perform end-to-end automation testing once pages are complete.
 [↑ Back to top](#top)

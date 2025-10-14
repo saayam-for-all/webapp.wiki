@@ -39,8 +39,7 @@ When a legitimate user requests a password reset:
 When a non-existent user makes the same request:
 
 * Cognito still returns 200 OK (to prevent enumeration).
-* But does not include CodeDeliveryDetails in the response,
-* Resulting in no email being sent.
+* But does not include CodeDeliveryDetails in the response, with no email being sent.
 
 Since the web frontend handles redirection, users are redirected to the reset page even if no code was sent. By validating whether the **CodeDeliveryDetails** object exists or is not empty, the frontend can detect whether a reset code was truly issued.
 
@@ -55,7 +54,6 @@ Since the web frontend handles redirection, users are redirected to the reset pa
 
 
  
-
 
 
 

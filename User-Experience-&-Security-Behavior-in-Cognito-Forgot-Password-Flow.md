@@ -24,7 +24,10 @@ Though an error is an option seen in situations like these, it is the default Co
 
 ## **Scenarios 3 & 4:**
 
-Cognito follows an expected flow in the last 2 scenarios, throwing an error when an old reset code has been submitted and successfully sending a reset code when a registered email has been provided.
+Cognito follows an expected flow in the last 2 scenarios:
+
+* Cognito throws an error when an old or expired code is used.
+* Cognito successfully sends a reset code when a registered email is provided.
 
 ## How Cognito works in the background:
 

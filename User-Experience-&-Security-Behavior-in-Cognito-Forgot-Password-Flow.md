@@ -20,7 +20,7 @@ When the user enters an incorrect or non-existent email:
 1. The user is still redirected to the password reset page.
 1. But no reset code is sent to the provided email address.
 
-Though an error is an option seen in situations like these, it is the default Cognito behaviour as a protection against ERROR-BASED USER ENUMERATION attacks, where a user's presence can be found through errors returned by the application. Even though the user is redirected to the password-reset page, a code would not be sent to the user, ultimately preventing any unauthorized password changes.
+Though an error is an option seen in situations like these, it is the default Cognito behaviour as a built-in protection against ERROR-BASED USER ENUMERATION attacks, where attackers discover if an account exists by analyzing error messages. Even though the user is redirected to the password-reset page, a code would not be sent to the user, ultimately preventing any unauthorized password changes.
 
 ## **Scenarios 3 & 4:**
 

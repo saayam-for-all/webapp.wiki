@@ -428,12 +428,13 @@ Focus: Mobile layout issues, error code standardization, task clean-up, and owne
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here are the <strong>Minutes of Meeting (MoM)</strong> for the discussion you shared — written in a clear, professional, and concise format:</p>
+<!--StartFragment--><html><head></head><body><p><strong>Minutes of Meeting (MoM)</strong></p>
 <hr>
 <h2>📝 <strong>Minutes of Meeting (MoM)</strong></h2>
-<p><strong>Topic:</strong> 1.0 MVP UI/UX and Functional Enhancements<br>
-<strong>Date:</strong> [Insert Date of Meeting]<br>
-<strong>Attendees:</strong> WebApp Team, UI Engineers, QA Engineers, Product Manager, and Stakeholders</p>
+<p>
+<strong>Topic:</strong> 1.0 MVP UI/UX and Functional Enhancements<br>
+<strong>Date:</strong> 3rd November 2025<br>
+</p>
 <hr>
 <h3><strong>1. Dashboard &amp; Page Layout</strong></h3>
 <ul>

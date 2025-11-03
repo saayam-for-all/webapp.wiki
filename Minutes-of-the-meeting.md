@@ -13,6 +13,7 @@
 - [15 Sep 2025  — Weekly Meeting Minutes](#2025-09-15)
 - [22 Sep 2025  — Weekly Meeting Minutes](#2025-09-22)
 - [29 Sep 2025 — Weekly Meeting Minutes](#2025-09-29)
+- [3rd Nov 2025 — Weekly Meeting Minutes](#2025-11-03)
 
 ---
 
@@ -420,3 +421,329 @@ Focus: Mobile layout issues, error code standardization, task clean-up, and owne
 > * End-to-end volunteer microservice integration.
 
 ***
+
+***
+
+<a id="2025-11-03"></a>
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Here are the <strong>Minutes of Meeting (MoM)</strong> for the discussion you shared — written in a clear, professional, and concise format:</p>
+<hr>
+<h2>📝 <strong>Minutes of Meeting (MoM)</strong></h2>
+<p><strong>Topic:</strong> 1.0 MVP UI/UX and Functional Enhancements<br>
+<strong>Date:</strong> [Insert Date of Meeting]<br>
+<strong>Attendees:</strong> WebApp Team, UI Engineers, QA Engineers, Product Manager, and Stakeholders</p>
+<hr>
+<h3><strong>1. Dashboard &amp; Page Layout</strong></h3>
+<ul>
+<li>
+<p><strong>Page Header:</strong></p>
+<ul>
+<li>
+<p>A header must be added in the dashboard to display which dashboard the user is currently viewing.</p>
+</li>
+<li>
+<p>This should be placed <strong>below the two buttons</strong>: <em>Create Help Request</em> and <em>Volunteer</em>.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Pages to be completed:</strong></p>
+<ul>
+<li>
+<p>Dashboard Header</p>
+</li>
+<li>
+<p>Request Details Page (Table view)</p>
+</li>
+<li>
+<p>Profile Page</p>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3><strong>2. Project Sign-off &amp; Accountability</strong></h3>
+<ul>
+<li>
+<p>All team members must <strong>sign off</strong> on their assigned 1.0 MVP pages by the agreed date to avoid <strong>delays or release pause</strong>.</p>
+</li>
+<li>
+<p>Reference Page: <a href="https://github.com/saayam-for-all/prod/wiki/1.0-MVP-Pages">1.0 MVP Pages – GitHub Wiki</a></p>
+</li>
+<li>
+<p>Each row/page in the Wiki must be signed by <strong>at least one WebApp UI Engineer</strong>.</p>
+</li>
+</ul>
+<hr>
+<h3><strong>3. Breadcrumb Navigation</strong></h3>
+<ul>
+<li>
+<p><strong>Before Login:</strong><br>
+<code inline="">Home → …</code></p>
+</li>
+<li>
+<p><strong>After Login:</strong></p>
+<ul>
+<li>
+<p><code inline="">Home → Dashboard → Create Help Request</code></p>
+</li>
+<li>
+<p><code inline="">Home → Dashboard → Request Details → Organizations → Organization</code><br>
+<em>(Note: The last breadcrumb item should <strong>not</strong> be hyperlinked.)</em></p>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3><strong>4. Request Details Page</strong></h3>
+<ul>
+<li>
+<p>Remove the words:</p>
+<ul>
+<li>
+<p>“Volunteer” from <strong>Volunteer Organization</strong></p>
+</li>
+<li>
+<p>“Voluntary” from <strong>Voluntary Organization</strong></p>
+</li>
+</ul>
+</li>
+<li>
+<p>Add a <strong>Filter By</strong> section with filters like <em>Profit</em>, <em>Non-profit</em>, etc.</p>
+</li>
+<li>
+<p>Later, the label <strong>‘Filter By’</strong> should be renamed to <strong>‘Category’</strong>.</p>
+</li>
+<li>
+<p>The <strong>Search Bar</strong> should have its <strong>own row</strong>, and the <strong>dropdown filters</strong> should be placed in a <strong>separate row</strong> (free-flow layout).</p>
+</li>
+</ul>
+<hr>
+<h3><strong>5. Super Admin Dashboard (Mobile Responsiveness)</strong></h3>
+<ul>
+<li>
+<p>Issue: Layout is cut off on mobile (Google Chrome).</p>
+</li>
+<li>
+<p>Fix: Adopt a <strong>free-flow layout</strong> to avoid horizontal scrolling.</p>
+</li>
+<li>
+<p><strong>Exception:</strong> Tables may allow horizontal scroll.</p>
+</li>
+<li>
+<p><strong>Enhancement:</strong> End-user should be able to <strong>select which columns</strong> are displayed in the table.</p>
+</li>
+</ul>
+<hr>
+<h3><strong>6. Accessibility &amp; Navigation</strong></h3>
+<ul>
+<li>
+<p><strong>Keyboard Navigation / Tab Navigation:</strong></p>
+<ul>
+<li>
+<p>QA team should test all UI components for keyboard accessibility.</p>
+</li>
+<li>
+<p>End-users must be able to navigate all actionable elements without using a mouse.</p>
+</li>
+<li>
+<p>This feature is <strong>not mandatory for 1.0 MVP</strong>, but must be <strong>considered and planned</strong>.</p>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3><strong>7. Dashboard Enhancements</strong></h3>
+<ul>
+<li>
+<p>Display <strong>status</strong> of all requests on the main dashboard.</p>
+</li>
+<li>
+<p>Include an <strong>‘All’</strong> option in every dropdown filter.</p>
+</li>
+<li>
+<p>Show <strong>number of selected options</strong> for each filter on the dashboard.</p>
+</li>
+<li>
+<p>If only <strong>one option</strong> is selected from a dropdown, the corresponding <strong>column should be hidden</strong> from the dashboard table to reduce clutter.</p>
+</li>
+</ul>
+<hr>
+<h3><strong>8. UI Consistency</strong></h3>
+<ul>
+<li>
+<p>All UI components must align with <strong>Material Design 3</strong> standards:<br>
+<a href="https://m3.material.io/">https://m3.material.io/</a></p>
+</li>
+</ul>
+<hr>
+<h3><strong>9. Priority Action Items</strong></h3>
+<h4><strong>Create Help Request Page</strong></h4>
+<ul>
+<li>
+<p><strong>Mic Icon Feature:</strong></p>
+<ul>
+<li>
+<p>Add a microphone icon to start <strong>voice recording</strong>.</p>
+</li>
+<li>
+<p>The app should <strong>detect language automatically</strong>, <strong>transcribe speech</strong>, and <strong>translate to English</strong> (similar to Google Translate).</p>
+</li>
+<li>
+<p>The <strong>recorded audio</strong> should be stored and sent along with the help request.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Attachment Feature:</strong></p>
+<ul>
+<li>
+<p>Add an <strong>‘Attach Files’ icon</strong> allowing up to <strong>5 file attachments per request</strong>.</p>
+</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>✅ <strong>Summary of Key Deliverables</strong></h3>
+
+Area | Action Item | Owner | Priority | Status
+-- | -- | -- | -- | --
+Dashboard | Add header and fix layout | WebApp UI Team | High | Pending
+Breadcrumbs | Implement logic per user state | Dev Team | Medium | Pending
+Request Details | Update filters, remove redundant text | UI Team | High | Pending
+Super Admin Dashboard | Fix mobile layout, enable column customization | UI/UX + QA | High | Pending
+Accessibility | Tab navigation testing | QA Team | Medium | Planned
+Create Help Request | Add mic + attachment features | UI + Backend | Critical | Pending
+
+
+<hr>
+<p>Would you like me to format this into a <strong>ready-to-upload GitHub Wiki section</strong> (with markdown structure and links preformatted)? That would make it easy to add directly to your <code inline="">1.0 MVP Pages</code> Wiki.</p></body></html><!--EndFragment-->
+</body>
+</html>Here are the **Minutes of Meeting (MoM)** for the discussion you shared — written in a clear, professional, and concise format:
+
+---
+
+## 📝 **Minutes of Meeting (MoM)**
+
+**Topic:** 1.0 MVP UI/UX and Functional Enhancements
+**Date:** [Insert Date of Meeting]
+**Attendees:** WebApp Team, UI Engineers, QA Engineers, Product Manager, and Stakeholders
+
+---
+
+### **1. Dashboard & Page Layout**
+
+* **Page Header:**
+
+  * A header must be added in the dashboard to display which dashboard the user is currently viewing.
+  * This should be placed **below the two buttons**: *Create Help Request* and *Volunteer*.
+* **Pages to be completed:**
+
+  * Dashboard Header
+  * Request Details Page (Table view)
+  * Profile Page
+
+---
+
+### **2. Project Sign-off & Accountability**
+
+* All team members must **sign off** on their assigned 1.0 MVP pages by the agreed date to avoid **delays or release pause**.
+* Reference Page: [[1.0 MVP Pages – GitHub Wiki](https://github.com/saayam-for-all/prod/wiki/1.0-MVP-Pages)](https://github.com/saayam-for-all/prod/wiki/1.0-MVP-Pages)
+* Each row/page in the Wiki must be signed by **at least one WebApp UI Engineer**.
+
+---
+
+### **3. Breadcrumb Navigation**
+
+* **Before Login:**
+  `Home → …`
+* **After Login:**
+
+  * `Home → Dashboard → Create Help Request`
+  * `Home → Dashboard → Request Details → Organizations → Organization`
+    *(Note: The last breadcrumb item should **not** be hyperlinked.)*
+
+---
+
+### **4. Request Details Page**
+
+* Remove the words:
+
+  * “Volunteer” from **Volunteer Organization**
+  * “Voluntary” from **Voluntary Organization**
+* Add a **Filter By** section with filters like *Profit*, *Non-profit*, etc.
+* Later, the label **‘Filter By’** should be renamed to **‘Category’**.
+* The **Search Bar** should have its **own row**, and the **dropdown filters** should be placed in a **separate row** (free-flow layout).
+
+---
+
+### **5. Super Admin Dashboard (Mobile Responsiveness)**
+
+* Issue: Layout is cut off on mobile (Google Chrome).
+* Fix: Adopt a **free-flow layout** to avoid horizontal scrolling.
+* **Exception:** Tables may allow horizontal scroll.
+* **Enhancement:** End-user should be able to **select which columns** are displayed in the table.
+
+---
+
+### **6. Accessibility & Navigation**
+
+* **Keyboard Navigation / Tab Navigation:**
+
+  * QA team should test all UI components for keyboard accessibility.
+  * End-users must be able to navigate all actionable elements without using a mouse.
+  * This feature is **not mandatory for 1.0 MVP**, but must be **considered and planned**.
+
+---
+
+### **7. Dashboard Enhancements**
+
+* Display **status** of all requests on the main dashboard.
+* Include an **‘All’** option in every dropdown filter.
+* Show **number of selected options** for each filter on the dashboard.
+* If only **one option** is selected from a dropdown, the corresponding **column should be hidden** from the dashboard table to reduce clutter.
+
+---
+
+### **8. UI Consistency**
+
+* All UI components must align with **Material Design 3** standards:
+  [https://m3.material.io/](https://m3.material.io/)
+
+---
+
+### **9. Priority Action Items**
+
+#### **Create Help Request Page**
+
+* **Mic Icon Feature:**
+
+  * Add a microphone icon to start **voice recording**.
+  * The app should **detect language automatically**, **transcribe speech**, and **translate to English** (similar to Google Translate).
+  * The **recorded audio** should be stored and sent along with the help request.
+
+* **Attachment Feature:**
+
+  * Add an **‘Attach Files’ icon** allowing up to **5 file attachments per request**.
+
+---
+
+### ✅ **Summary of Key Deliverables**
+
+| Area                  | Action Item                                    | Owner          | Priority | Status  |
+| --------------------- | ---------------------------------------------- | -------------- | -------- | ------- |
+| Dashboard             | Add header and fix layout                      | WebApp UI Team | High     | Pending |
+| Breadcrumbs           | Implement logic per user state                 | Dev Team       | Medium   | Pending |
+| Request Details       | Update filters, remove redundant text          | UI Team        | High     | Pending |
+| Super Admin Dashboard | Fix mobile layout, enable column customization | UI/UX + QA     | High     | Pending |
+| Accessibility         | Tab navigation testing                         | QA Team        | Medium   | Planned |
+| Create Help Request   | Add mic + attachment features                  | UI + Backend   | Critical | Pending |
+
+---
+
+Would you like me to format this into a **ready-to-upload GitHub Wiki section** (with markdown structure and links preformatted)? That would make it easy to add directly to your `1.0 MVP Pages` Wiki.
+
+***
+

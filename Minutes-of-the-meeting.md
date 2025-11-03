@@ -452,7 +452,7 @@ Focus: Mobile layout issues, error code standardization, task clean-up, and owne
 ### **2. Project Sign-off & Accountability**
 
 * All team members must **sign off** on their assigned 1.0 MVP pages by the agreed date to avoid **delays or release pause**.
-* Reference Page: [[1.0 MVP Pages – GitHub Wiki](https://github.com/saayam-for-all/prod/wiki/1.0-MVP-Pages)](https://github.com/saayam-for-all/prod/wiki/1.0-MVP-Pages)
+* Reference Page: [[1.0 MVP Pages – GitHub Wiki](https://github.com/saayam-for-all/prod/wiki/1.0-MVP-Pages)]
 * Each row/page in the Wiki must be signed by **at least one WebApp UI Engineer**.
 
 ---

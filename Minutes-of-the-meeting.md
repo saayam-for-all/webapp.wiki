@@ -429,6 +429,7 @@ Focus: Mobile layout issues, error code standardization, task clean-up, and owne
 ## 📝 **Minutes of Meeting (MoM)**
 
 **Topic:** 1.0 MVP UI/UX and Functional Enhancements
+<br>
 **Date:** 3rd November 2025
 
 
@@ -544,6 +545,7 @@ Focus: Mobile layout issues, error code standardization, task clean-up, and owne
 
 ---
 
+[↑ Back to top](#top)
 ***
 
 

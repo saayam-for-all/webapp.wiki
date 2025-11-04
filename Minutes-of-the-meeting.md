@@ -475,8 +475,8 @@ Focus: Mobile layout issues, error code standardization, task clean-up, and owne
 
   * “Volunteer” from **Volunteer Organization**
   * “Voluntary” from **Voluntary Organization**
-* Add a **Filter By** section with filters like *Profit*, *Non-profit*, etc.
-* Later, the label **‘Filter By’** should be renamed to **‘Category’**.
+* Add a **component** with filters for *Profit*, *Non-profit*, etc.
+* The label **‘Filter By’** should be renamed to **‘Category’**.
 * The **Search Bar** should have its **own row**, and the **dropdown filters** should be placed in a **separate row** (free-flow layout).
 
 ---

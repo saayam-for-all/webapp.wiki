@@ -545,6 +545,30 @@ Focus: Mobile layout issues, error code standardization, task clean-up, and owne
 
 ---
 
+# Minutes of Meeting (MoM)
+
+**Topic:** Functional Enhancements  
+**Date:** 10 November 2025
+
+1. **Create Help Request Page**
+   - When a help category is selected by the end user, show the relevant fields for that selection on the Create Help Request page.
+   - The fields are defined in the **Use Case Document**.
+
+2. **Currency Localization**
+   - All monetary inputs on the Create Help Request page must be localized to the user’s locale.
+
+3. **Voice Input (Mic Icon)**
+   - Add a microphone icon so the end user can record a short description of the help required. The audio file should be stored with the request.
+
+4. **GenAI Subject Assist**
+   - For volunteer requests, generate/suggest the **Subject** line using GenAI (editable by the end user before submission).
+
+5. **Volunteer Dashboard**
+   - Volunteer dashboards require clear headers.
+
+6. **Visibility Overview**
+   - Discussed and documented the overview of what requests volunteers and stewards can see.
+
 [↑ Back to top](#top)
 ***
 

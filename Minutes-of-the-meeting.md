@@ -168,6 +168,9 @@
 | Accessibility         | Tab navigation testing                         | QA Team        | Medium   | Planned |
 | Create Help Request   | Add mic + attachment features                  | UI + Backend   | Critical | Pending |
 
+
+[↑ Back to top](#top)
+
 ***
 
 
@@ -282,6 +285,9 @@ Focus: Mobile layout issues, error code standardization, task clean-up, and owne
 > * Standardized error handling.
 > * Mobile-friendly UI.
 > * End-to-end volunteer microservice integration.
+
+
+[↑ Back to top](#top)
 
 ***
 

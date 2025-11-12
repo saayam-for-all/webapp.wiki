@@ -2,427 +2,52 @@
 <a id="top"></a>
 
 ## Quick Links
-- [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
-- [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
-- [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
-- [28 July 2025 — Weekly Meeting Minutes](#2025-07-28)
-- [04 Aug 2025  — Weekly Meeting Minutes](#2025-08-04)
-- [11 Aug 2025  — Weekly Meeting Minutes](#2025-08-11)
-- [25 Aug 2025  — Weekly Meeting Minutes](#2025-08-25)
-- [08 Sep 2025  — Weekly Meeting Minutes](#2025-09-08)
-- [15 Sep 2025  — Weekly Meeting Minutes](#2025-09-15)
-- [22 Sep 2025  — Weekly Meeting Minutes](#2025-09-22)
-- [29 Sep 2025 — Weekly Meeting Minutes](#2025-09-29)
+- [10 Nov 2025 — Weekly Meeting Minutes](#2025-11-10)
 - [03 Nov 2025 — Weekly Meeting Minutes](#2025-11-03)
-- [10 Nov 2025 - Weekly Meeting Minutes](#2025-11-10)
+- [29 Sep 2025 — Weekly Meeting Minutes](#2025-09-29)
+- [22 Sep 2025  — Weekly Meeting Minutes](#2025-09-22)
+- [15 Sep 2025  — Weekly Meeting Minutes](#2025-09-15)
+- [08 Sep 2025  — Weekly Meeting Minutes](#2025-09-08)
+- [25 Aug 2025  — Weekly Meeting Minutes](#2025-08-25)
+- [11 Aug 2025  — Weekly Meeting Minutes](#2025-08-11)
+- [04 Aug 2025  — Weekly Meeting Minutes](#2025-08-04)
+- [28 July 2025 — Weekly Meeting Minutes](#2025-07-28)
+- [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
+- [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
+- [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
 ---
 
-<a id="2025-06-30"></a>
-## 30 June 2025- Weekly Meeting Mintues
-Meeting – 06/30/2025
-Time: 12 PM – 12:30 PM (30 minutes)
+<a id="2025-11-10"></a>
+# Minutes of Meeting (MoM)
 
-Meeting Lead:
-– Harini Arul (Project Manager)
-– Rashmi Bilaskar (Frontend Lead)
+**Topic:** Functional Enhancements  
+**Date:** 10 November 2025
 
-Attendees:
-– Sow ka
-– Rashmi Bilaskar
-– Leif
-– Kumar
-– Jeswanth
-– Sindhu
-– Sachin
-– Susti
-– Swati
-– Shubham
-– Tirth
-– Jaya Sudha
+1. **Create Help Request Page**
+   - When a help category is selected by the end user, show the relevant fields for that selection on the Create Help Request page.
+   - The fields are defined in the **Use Case Document**.
 
-Topics Discussed:
-The team reported no critical blockers and will resolve the alignment issues in today’s deployment. Shubham’s Terms & Conditions page is 50% complete with a target of tomorrow for full delivery, and Jeswanth’s beneficiary-name update (issue 678) is done and awaiting review. Susti and Sachin continue collaborating on issue 672 and other MVP tasks, while Jaya Sudha’s fixes for issues 675 and 677 are finalized pending review. Finally, Sindhu and Tirth have officially kicked off the localization pilot to enable multi-language support.
-[↑ Back to top](#top)
+2. **Currency Localization**
+   - All monetary inputs on the Create Help Request page must be localized to the user’s locale.
 
-<a id="2025-07-14"></a>
-## 14 July 2025 — Weekly Meeting Minutes
-**Meeting Lead:** Harini, Adveya
+3. **Voice Input (Mic Icon)**
+   - Add a microphone icon so the end user can record a short description of the help required. The audio file should be stored with the request.
 
-**Attendees:** Rashmi, Amrutha, Sreelatha, Sagar, Shubham, Gadila Sai, Shakti, Sushmitha, Leif, Pranitha, Sujith, Mitali, Anmol, Srirama
+4. **GenAI Subject Assist**
+   - For volunteer requests, generate/suggest the **Subject** line using GenAI (editable by the end user before submission).
 
-**Topics Discussed (Summary):**
-The team reviewed ongoing progress across various tasks and project modules. Shubham successfully completed both the design work and the Terms & Conditions page, and is now looking for new assignments—he has been advised to coordinate with Jeswanth or Naman for further work. Jeswanth completed the Bengali translation (issue #725) and has been assigned a new task under issue #756. Sushmitha expressed interest in collaborating with Jeswanth on the Terms & Conditions module. Rashmi proposed modifications to the "Contact Us" page and will create subtasks under issue #539 to support the Terms & Conditions implementation.
+5. **Volunteer Dashboard**
+   - Volunteer dashboards require clear headers.
 
-Leif is making gradual progress on the coverage report, and once finalized, will proceed with reviewing documentation and setting up the web application. Oscar remains engaged in QA testing. Sujith completed his assigned task but encountered issues related to resizing the volunteer agreement box. Sushmitha is also working alongside Dheeraj on Telugu language vocalization. Mitali continues to work on her previously assigned task and will be adding a hyperlink to the updated "Contact Us" page. Meanwhile, Srirama contributed to two separate areas, he ensured alignment on both the Privacy & Policy page and the Volunteer Match page.
+6. **Visibility Overview**
+   - Discussed and documented the overview of what requests volunteers and stewards can see.
 
-Additionally, the team welcomed six new joiners: Amrutha, Sreelatha, Sagar, Gadila Sai, Shakti, and Anmol. They will begin by completing the designated beginner tasks as part of their onboarding process.
-[↑ Back to top](#top)
-
-<a id="2025-07-20"></a>
-## 20 July 2025 — Weekly Meeting Minutes
-**Meeting Lead:** Harini, Adveya
-
-**Attendees:** Rashmi, Amrutha, Sreelatha, Sagar, Shubham, Gadila Sai, Shakti, Sushmitha, Leif, Pranitha, Sujith, Mitali, Anmol, Srirama
-
-**Topics Discussed (Summary):**
-The team reviewed ongoing progress across various tasks and project modules. Shubham successfully completed both the design work and the Terms & Conditions page, and is now looking for new assignments—he has been advised to coordinate with Jeswanth or Naman for further work. Jeswanth completed the Bengali translation (issue #725) and has been assigned a new task under issue #756. Sushmitha expressed interest in collaborating with Jeswanth on the Terms & Conditions module. Rashmi proposed modifications to the "Contact Us" page and will create subtasks under issue #539 to support the Terms & Conditions implementation.
-
-Leif is making gradual progress on the coverage report, and once finalized, will proceed with reviewing documentation and setting up the web application. Oscar remains engaged in QA testing. Sujith completed his assigned task but encountered issues related to resizing the volunteer agreement box. Sushmitha is also working alongside Dheeraj on Telugu language vocalization. Mitali continues to work on her previously assigned task and will be adding a hyperlink to the updated "Contact Us" page. Meanwhile, Srirama contributed to two separate areas, he ensured alignment on both the Privacy & Policy page and the Volunteer Match page.
-
-Additionally, the team welcomed six new joiners: Amrutha, Sreelatha, Sagar, Gadila Sai, Shakti, and Anmol. They will begin by completing the designated beginner tasks as part of their onboarding process.
-[↑ Back to top](#top)
-
-<a id="2025-07-28"></a>
-## 28 July 2025 — Weekly Meeting Minutes
-
-Attendees:
-Adveya (Project manager leading the meeting)
-Harini (Project manager taking summary)
-Rashmi Bilaskar (Front-end team lead)
-Amrutha
-Bharath
-Himanshi
-Leif Gaebler
-Mitali
-Ramapriyan
-Ramya
-Sagar
-Sachin
-Sakthi
-Sreelakha
-Srirama
-Stuti Pandey
-Sujith, Sushmita.
-
-Summary of the meeting
-The team provided updates on various ongoing tasks, including translation efforts (French, Spanish, Telugu), privacy policy updates, code validation, and UI enhancements. Several new members (Himanshi, Ramapriyan, Ramya) were introduced and began onboarding tasks. A few members completed significant tasks like organization detail validation, dashboard updates, and PR issues. The release process involving PR creation, testing, and deployment to AWS S3 was also discussed.
-[↑ Back to top](#top)
-
-<a id="2025-08-04"></a>
-## 04 Aug 2025 — Weekly Meeting Minutes
-**Attendees**: Rashmi(Project Lead), Adveya (Project Manager – documenting), Harini (Project Manager – leading), Jeshwanth, Sachin, Shakti, Shubham, Sampreeth, Shrini, Shriniketh, Shrusti, Akhila, Anuhya, Premavitha, Sindhu, Mustafa, Vaishnavi
-
-**Summary of the Meeting:**
-
-The team shared progress on their assigned tasks and onboarding activities. Jeshwanth completed and merged issue 834. Shrini finalized tasks 325 and 425. Sachin assisted Stuti with validation and testing. Shakti worked on task 828, uploaded the PNG page, and is now available for new assignments. Sampreet successfully completed task 302 and is also looking for the next task. Shubham contributed to the Hindi translation of the Privacy Policy.
-
-Multiple new joiners including Akhila, Anuhya, Premavitha, Shriniketh, and Shrusti have started onboarding. Some reviewed task 302 and are ready to be assigned new responsibilities. The team continues to make steady progress, with new members integrating into the workflow and others wrapping up existing development and testing tasks.
-[↑ Back to top](#top)
-
-<a id="2025-08-11"></a>
-## 11 Aug 2025 — Weekly Meeting Minutes
-**Attendees:**
-
-Adveya Male (Meeting Lead) Harini Arul (Meeting lead) Rashmi Bilaskar (Team Lead) Dilip Kumar Kolla Harathi Kolluru Leif Gaebler 
-Shakthi Mahapatra Sreelekha Chowdhary Susmitha Samala Shrinketh Dayalu Shubham Gupta Mitali Admuthe Sonika Meka
-
-**Discussion & Updates:**
-
-Dilip Kumar Kolla: Completed Telugu translation last week and resolved conflicts.
-
-Harathi Kolluru: New to the team; completed onboarding task, reviewing repository code, awaiting assignment.
-
-Leif Gaebler: Finished code coverage and report; seeking PR feedback; will merge after approval; code coverage requirement to be enforced in test branch.
-
-Shakthi Mahapatra: Working on issue #844, fixing tab sign display problem on issue and translation pages (self-assigned).
-
-Sreelekha Chowdhary: Working on a task of personal importance.
-
-Susmitha Samala: Completed Telugu privacy policy translation last week; self-assigned work on categories and subcategories.
-
-Shrinketh Dayalu: Working on Telugu internationalization and help request page; also assigned Hindi internalization, locating placeholders for translation.
-
-Shubham Gupta: Translated Hindi versions of terms & conditions and privacy policy; looking for new issues.
-
-Mitali Admuthe: Working on issue #801.
-
-Sonika Meka: Recently joined; completed onboarding task.
-
-Other Notes:
-
-Focus on 0.8 MVP release with addition of a few languages and design updates.
-[↑ Back to top](#top)
-
-<a id="2025-08-25"></a>
-## 25 Aug 2025 — Weekly Meeting Minutes
-**Attendees:**
-
-Adveya Male (Meeting Lead) Harini Arul (Meeting Lead) Rashmi Bilaskar (Team Lead) Deepak Trupti Karan Sindhu Pamidimukkala Yash Aman Kumar
-
-Priya Medankar Rudra Enai Cathy Sri Charan Balakundhi Shakthi Mahapatro Shrinketh Dayalu Piyush Harathi Mohammad Mustafa Ahmed
-
-Adithya Gottupati Rugved Shuchi Amith Abhi Kusuma Samarth Biswaejeet
-
-Summary of the Meeting:
-
-In the front-end team meeting, members shared updates on ongoing tasks and recent progress: Trupti completed environment setup 3.0 with localization, Sindhu worked on Issue 901 text box for sign-off, Yash and Sri Charan finished Issue 302 after recently gaining GitHub access, and Rudra wrapped up Issue 884 while looking for a new task. New joiners Aman, Priya, Rugved, Amith, Abhi, Biswaejeet, and Samarth (Project Manager) reported on onboarding, task setup, or initial contributions, while Shakthi, Harathi, and Shuchi advanced features like Issue 881 (messages/warnings), profile page phone number validation, and Issue 649 (sort categories). Piyush focused on repo installation and documentation, Mohammad handled German, Russian, and Spanish translations, Adithya worked on a web app issue, and Enai Cathy progressed on Task 3.0. Overall, the team is balancing environment setups, translations, and functional enhancements, with several members onboarding and others progressing toward feature completion.
-[↑ Back to top](#top)
-
-<a id="2025-09-08"></a>
-## 08 Sep 2025 — Weekly Meeting Minutes
-# **Discussion with Rao**
-* Come up with a Site Map for the official website.
-* Implement BFF (Backend for Frontend).
-* Add Login button on the homepage.
-* Complete all functionality on the Sign-Up page.
-* Create a Wiki Page for 1.0 MVP list – include every page on the website.
-* Once completed, the QA team to perform Automation testing using Selenium.
-> Individual components and fields must be included.
-> Testing reference: OWASP Top Ten (https://owasp.org/www-project-top-ten/).
-* Test for Internationalization (Language Support) and Localization (Date, Currency).
-* Help Request Integration:
-> Candidate’s address should be present once logged in.
-> If not available, user should be redirected to the Profile Page.
-* Different databases to be used for user data storage (PII data) based on the user’s location.
-* Change text from “Sign In” to “Login” on the Sign-Up page.
-* Dashboard to follow a top-driven approach.
-> Each navigation page (Notifications, Profile page, etc.) should be supported.
-* Whenever a task is shown in the backend, it should appear as blocked.
-
-***
-
-# **Team Members’ Updates**
-* Rudra – Issue 915: Working on notification page language support; validating translations (English check).
-* Aditi – New volunteer; Task 931: Reviewing code to identify areas for changes.
-* Meghachandra – Updating Information, Warning & Error messages in the Wiki folder. Creating a document labeling/numbering all messages. Profile page to include error/warning messages; standardizing across the website.
-* Aditya – Task 884: Minimal progress last week; continuing this week.
-* Aman Kumar – 2nd week: Completed beginner task; Task 931.
-* Bharath Chandra – Task/Issue 69: Warning message updates.
-* Bhuvaneshwari – Joined recently as Product Manager; awaiting project assignment.
-* Gandhar – Task 917, 916: Translation work.
-* Haarsh – 2nd week: Completed beginner task; waiting for GitHub access.
-* Manan Shah – 1st week: Waiting to pick up Task 302.
-* Neeraj – Joined last week; completed Task 302; picking up next task.
-* Sameer – GitHub access pending; reviewed documentation.
-* Shakti – Working on Issue 900 (Note: Google Ads not being implemented as per Rashmi).
-* Sriabhinay – Worked on Internationalization (Issues 933, 935, 937).
-* Yash – 2nd week: Understanding flow; Issue 702 – setting up phone number validation logic.
-* Mustafa – Translating into English, Spanish, and French; restructuring category naming.
-* Priya – Issue 848: Code changes failed; debugging in progress.
-
-***
-
-# **Action Items**
-* Harini to contact DevOps team for GitHub access for Akansha and Haarsh.
-
-***
-
-# **Summary**
-**Discussion**
-
-Rao outlined key deliverables for the 1.0 MVP, including creating a site map, implementing Backend for Frontend (BFF), and completing sign-up functionality. A login button is to be added to the homepage, and a Wiki page will document the MVP list. QA will perform Selenium-based automation testing referencing OWASP guidelines, covering internationalization, localization, and database segregation for PII data. Additional priorities include dashboard navigation, help request integration with profile redirection, text standardization ('Sign In; → 'Login'), and ensuring backend tasks appear as blocked until resolved.
-
-**Team Members’ Updates**
-
-Team members provided status updates on assigned tasks. Progress was reported on translation, internationalization, notification page validation, error/warning message documentation, and phone number validation logic. Several new/junior members are still onboarding, awaiting GitHub access, or starting beginner tasks. Key blockers include failed code changes (Priya) and pending GitHub access (Sameer, Haarsh, Akansha). Harini will coordinate with DevOps for access issues.
-[↑ Back to top](#top)
-
-***
-<a id="2025-09-15"></a>
-## 15 Sep 2025 — Weekly Meeting Minutes
-**Attendees:** 
-
-* Deepak Polemoni (Meeting Lead)
-* Harini Arul (Meeting Lead)
-* Rashmi Bilaskar (Team Lead)
-* Abhi
-* Adithya Adulla
-* Bhargava
-* Megha Chandra
-* Isha Kikani
-* Padmanabha Nikhil Bhimavarpu
-* Priya
-* Rakshit
-* Rudhra
-* Rugved Raj
-* Sachin
-* Sameer Deshpande
-* Sujith Kumar
-* Sunny Raj Myson
-* Mustafa
-* Piyush
-* Deepak
-* Srini
-
-Summary of the meeting: 
-
-The meeting involved updates from recently onboarded team members and progress on their assigned tasks. Several new members (Abhi, Adithya, Bhargava, Isha, Rakshit, Sunny Raj Myson, and Padmanabha) joined recently and are either completing onboarding or setting up their environments. Active development work is underway on various tasks and issues: Megha is documenting error messages (task 881) and requested support, Priya and Piyush are working on task 936, Rudhra and Deepak are handling multilingual translation and notification tasks (915), while Rugved, Sachin, Sujith, Mustafa, and Srini are progressing on their respective tasks (854, 918, API/JSON, 411). Sameer completed task 302, and others are advancing in setup and testing phases. Overall, the session focused on individual task updates and identifying support needs.
-[↑ Back to top](#top)
-
-<a id="2025-09-22"></a>
-## 22 Sep 2025 — Weekly Meeting Minutes
-
-**Project Manager:** Adveya, Samarth
-**Team Lead:** Rao
-
-**Summary of the Meeting:**
-Topic - Web App Development for 1.0 MVP (Minimum Viable Product)
-* Web App vs Mobile App:
-> * Web apps run in browsers and depend on browser compatibility (Chrome, Firefox, Safari, Edge).
-> * Mobile apps (React Native) are compiled for iOS & Android; 95% of users will use mobile, but 1.0 MVP focuses on the web app first.
-* System Architecture:
-> * Domain routing: DNS → Route53 → CDN → S3 → Browser loads JavaScript → App runs.
-> * Responsibility of developers to ensure compatibility across browsers.
-* Actors in the System:
-> * Beneficiaries: Request help.
-> * Volunteers: Provide support (e.g., driving, assisting).
-> * Volunteer Organizations: Handle specialized tasks (e.g., medical surgeries).
-> * Donors: Provide funds (e.g., Bill & Melinda Gates Foundation).
-* MVP Features:
-> * Focus on Login, Signup, Create Help Request.
-> * MVP enables users to:
-> > * Create help requests.
-> > * Match volunteers with beneficiaries.
-> > * Fall back to organizations if volunteers cannot help.
-* UI/UX & Coding Standards:
-> * Consistency issues identified between signup and request pages.
-> * Error, warning, and info messages must use standard icons and error codes.
-> * Messages must support internationalization (languages: English, Hindi, Urdu, Arabic).
-> * Accessibility and localization are key interview topics.
-* Error Code Standardization:
-> * Error messages assigned codes (e.g., SAAYAM-2000: "First name required").
-> * Codes divided by type: Info (0–999), Warning (1000–1999), Error (2000+).
-> * Defined in Wiki for global reference.
-* Team Responsibilities:
-> * Nolan: Move focus from mobile app to request microservice.
-> * Adveya (Project Manager):
-> > * Consolidate meeting minutes into one Wiki page.
-> > * Create error code documentation page.
-> > * Ensure consistent UI/UX across pages.
-> * Others: Responsible for specific MVP pages, to be documented with owners.
-
-***
-
-* Action Items:
-> * List and assign all 1.0 MVP pages.
-> * Ensure error codes, internationalization, localization, and accessibility are implemented.
-
-***
-
-* QA to perform end-to-end automation testing once pages are complete.
 [↑ Back to top](#top)
 
 
 ***
 
-***
-
-
-<a id="2025-09-29"></a>
-## 29 Sep 2025 — Weekly Meeting Minutes
-
-**Project Manager:** Samarth, Deepak
-**Team Lead:** Rao
-
-📝 Meeting Summary
-
-Topic: Web App Development for MVP 1.0
-Focus: Mobile layout issues, error code standardization, task clean-up, and ownership assignments.
-
-🌐 Web App vs Mobile App
-
-* Mobile Layout Issue (Rao):
-> * On profile page, hamburger (☰) menu takes too much screen space.
-> * Users unable to clearly see the frame/layout in mobile view.
-> * Action: Open new issue → resize/reframe hamburger menu to optimize space.
-
-* MVP Priority:
-> * Web App first (MVP 1.0).
-> * Mobile improvements tracked in parallel.
-> * System Architecture & Dependencies
-
-* Volunteer Microservice Integration:
-> * Rao stressed the importance of API coordination.
-> * Samarth to follow up with API team for volunteer service integration.
-
-* Documentation:
-> * Wiki is the single source of truth (error codes, layouts, integration details).
-> * Actors in the System
-> * Beneficiaries → Request help.
-> * Volunteers → Provide support (e.g., transport, assistance).
-> * Volunteer Organizations → Handle specialized requests.
-> * Developers/PMs → Build features, maintain flow, ensure documentation.
-
-* 🚀 MVP Features (Focus Areas)
-> * Core: Login, Signup, Create Help Request.
-> * Must enable:
-> * Creating help requests.
-> * Matching volunteers with beneficiaries.
-> * Escalation to organizations when volunteers cannot help.
-
-* 🎨 UI/UX & Coding Standards
-> * Priya: Closed bug (Profile Sign-on tab), picked new issue.
-> * Inconsistencies: Signup and request pages need aligned design.
-
-* Error/Info/Warning Messages:
-> * Must use standard icons & codes.
-> * Must support internationalization (English, Hindi, Urdu, Arabic).
-> * Accessibility & Localization: Required for MVP delivery.
-
-* ⚙ Error Code Standardization (Issue #881 – Meghachandra)
-
-* Problems noted:
-> * No counter for new request IDs (REQ-00-00...).
-> * Error & success messages inconsistent.
-> * Example: Success → “New Request #REQ-00-00...”
-
-* Actions:
-> * Review /docs/wiki/Error-codes-and-Messages.
-> * Add mandatory field validation messages (e.g., “First Name is required”).
-> * Translate all messages → store as string constants in design bundle.
-> * Ensure msg-id & req-id are aligned across info/success/error logs.
-> * Use Wiki to record progress (avoid duplicate ownership).
-
-* 📌 Task Clean-up & Assignments
-
-* Rao advised to:
-> * Clean up existing issues.
-> * Follow up with inactive contributors.
-> * Reassign open issues to active members.
-
-* 🔑 Active Members & Interests
-> * Vinay Are – Mobile app experience → join dev tasks & learn.
-> * Kritika Goyal – Open for assignments.
-> * Taraka – Open for assignments.
-> * Koushik Kumar Reddy – Open for assignments.
-> * Parimal Ingle – Open for assignments.
-> * Srirama Murthy – Open for assignments.
-> * Neha S – Open for assignments.
-> * Sneh Bhandari – Interested in Login Page.
-> * Samrudh Uchil – Open for assignments.
-> * Tarun Naidu – Open for assignments.
-> * Priya – Continuing with new issue post bug closure.
-
-* Additional Note:
-> * Shriniketh (Issue #940): PR raised recently. Couldn’t contribute last week, but will continue work this week.
-
-* 👤 Ongoing Team Responsibilities
-> * Priya → New issue after bug closure.
-> * QA (Vikrant) → Resolve status misalignment for Issue #61.
-> * PMs → Follow up with Suchi on inactivity (Issue #399).
-> * Megha → Standardize error codes/messages; update Wiki.
-> * Samarth → API coordination for volunteer microservice.
-> * All Developers → Ensure internationalization + accessibility.
-
-* ✅ Action Items (Quick Checklist)
-> * Open new issue → Fix hamburger menu layout on mobile.
-> * Consolidate MOM into a Wiki page.
-> * Create Error Code Documentation Page in Wiki.
-> * Assign & list all MVP 1.0 pages with owners.
-> * Implement error codes, localization & accessibility.
-> * PMs → Clean up issue board & reassign tasks to active members.
-> * Megha → Update Wiki with standardized error messages.
-> * PMs → Follow up with inactive contributors (Suchi, etc.).
-
-* ✨ Next Steps:
-> * Push MVP 1.0 with focus on:
-> * Standardized error handling.
-> * Mobile-friendly UI.
-> * End-to-end volunteer microservice integration.
-
-***
-
-***
 
 <a id="2025-11-03"></a>
 
@@ -543,34 +168,418 @@ Focus: Mobile layout issues, error code standardization, task clean-up, and owne
 | Accessibility         | Tab navigation testing                         | QA Team        | Medium   | Planned |
 | Create Help Request   | Add mic + attachment features                  | UI + Backend   | Critical | Pending |
 
----
+***
 
-<a id="2025-11-10"></a>
-# Minutes of Meeting (MoM)
 
-**Topic:** Functional Enhancements  
-**Date:** 10 November 2025
+<a id="2025-09-29"></a>
+## 29 Sep 2025 — Weekly Meeting Minutes
 
-1. **Create Help Request Page**
-   - When a help category is selected by the end user, show the relevant fields for that selection on the Create Help Request page.
-   - The fields are defined in the **Use Case Document**.
+**Project Manager:** Samarth, Deepak
+**Team Lead:** Rao
 
-2. **Currency Localization**
-   - All monetary inputs on the Create Help Request page must be localized to the user’s locale.
+📝 Meeting Summary
 
-3. **Voice Input (Mic Icon)**
-   - Add a microphone icon so the end user can record a short description of the help required. The audio file should be stored with the request.
+Topic: Web App Development for MVP 1.0
+Focus: Mobile layout issues, error code standardization, task clean-up, and ownership assignments.
 
-4. **GenAI Subject Assist**
-   - For volunteer requests, generate/suggest the **Subject** line using GenAI (editable by the end user before submission).
+🌐 Web App vs Mobile App
 
-5. **Volunteer Dashboard**
-   - Volunteer dashboards require clear headers.
+* Mobile Layout Issue (Rao):
+> * On profile page, hamburger (☰) menu takes too much screen space.
+> * Users unable to clearly see the frame/layout in mobile view.
+> * Action: Open new issue → resize/reframe hamburger menu to optimize space.
 
-6. **Visibility Overview**
-   - Discussed and documented the overview of what requests volunteers and stewards can see.
+* MVP Priority:
+> * Web App first (MVP 1.0).
+> * Mobile improvements tracked in parallel.
+> * System Architecture & Dependencies
 
+* Volunteer Microservice Integration:
+> * Rao stressed the importance of API coordination.
+> * Samarth to follow up with API team for volunteer service integration.
+
+* Documentation:
+> * Wiki is the single source of truth (error codes, layouts, integration details).
+> * Actors in the System
+> * Beneficiaries → Request help.
+> * Volunteers → Provide support (e.g., transport, assistance).
+> * Volunteer Organizations → Handle specialized requests.
+> * Developers/PMs → Build features, maintain flow, ensure documentation.
+
+* 🚀 MVP Features (Focus Areas)
+> * Core: Login, Signup, Create Help Request.
+> * Must enable:
+> * Creating help requests.
+> * Matching volunteers with beneficiaries.
+> * Escalation to organizations when volunteers cannot help.
+
+* 🎨 UI/UX & Coding Standards
+> * Priya: Closed bug (Profile Sign-on tab), picked new issue.
+> * Inconsistencies: Signup and request pages need aligned design.
+
+* Error/Info/Warning Messages:
+> * Must use standard icons & codes.
+> * Must support internationalization (English, Hindi, Urdu, Arabic).
+> * Accessibility & Localization: Required for MVP delivery.
+
+* ⚙ Error Code Standardization (Issue #881 – Meghachandra)
+
+* Problems noted:
+> * No counter for new request IDs (REQ-00-00...).
+> * Error & success messages inconsistent.
+> * Example: Success → “New Request #REQ-00-00...”
+
+* Actions:
+> * Review /docs/wiki/Error-codes-and-Messages.
+> * Add mandatory field validation messages (e.g., “First Name is required”).
+> * Translate all messages → store as string constants in design bundle.
+> * Ensure msg-id & req-id are aligned across info/success/error logs.
+> * Use Wiki to record progress (avoid duplicate ownership).
+
+* 📌 Task Clean-up & Assignments
+
+* Rao advised to:
+> * Clean up existing issues.
+> * Follow up with inactive contributors.
+> * Reassign open issues to active members.
+
+* 🔑 Active Members & Interests
+> * Vinay Are – Mobile app experience → join dev tasks & learn.
+> * Kritika Goyal – Open for assignments.
+> * Taraka – Open for assignments.
+> * Koushik Kumar Reddy – Open for assignments.
+> * Parimal Ingle – Open for assignments.
+> * Srirama Murthy – Open for assignments.
+> * Neha S – Open for assignments.
+> * Sneh Bhandari – Interested in Login Page.
+> * Samrudh Uchil – Open for assignments.
+> * Tarun Naidu – Open for assignments.
+> * Priya – Continuing with new issue post bug closure.
+
+* Additional Note:
+> * Shriniketh (Issue #940): PR raised recently. Couldn’t contribute last week, but will continue work this week.
+
+* 👤 Ongoing Team Responsibilities
+> * Priya → New issue after bug closure.
+> * QA (Vikrant) → Resolve status misalignment for Issue #61.
+> * PMs → Follow up with Suchi on inactivity (Issue #399).
+> * Megha → Standardize error codes/messages; update Wiki.
+> * Samarth → API coordination for volunteer microservice.
+> * All Developers → Ensure internationalization + accessibility.
+
+* ✅ Action Items (Quick Checklist)
+> * Open new issue → Fix hamburger menu layout on mobile.
+> * Consolidate MOM into a Wiki page.
+> * Create Error Code Documentation Page in Wiki.
+> * Assign & list all MVP 1.0 pages with owners.
+> * Implement error codes, localization & accessibility.
+> * PMs → Clean up issue board & reassign tasks to active members.
+> * Megha → Update Wiki with standardized error messages.
+> * PMs → Follow up with inactive contributors (Suchi, etc.).
+
+* ✨ Next Steps:
+> * Push MVP 1.0 with focus on:
+> * Standardized error handling.
+> * Mobile-friendly UI.
+> * End-to-end volunteer microservice integration.
+
+***
+
+
+<a id="2025-09-22"></a>
+## 22 Sep 2025 — Weekly Meeting Minutes
+
+**Project Manager:** Adveya, Samarth
+**Team Lead:** Rao
+
+**Summary of the Meeting:**
+Topic - Web App Development for 1.0 MVP (Minimum Viable Product)
+* Web App vs Mobile App:
+> * Web apps run in browsers and depend on browser compatibility (Chrome, Firefox, Safari, Edge).
+> * Mobile apps (React Native) are compiled for iOS & Android; 95% of users will use mobile, but 1.0 MVP focuses on the web app first.
+* System Architecture:
+> * Domain routing: DNS → Route53 → CDN → S3 → Browser loads JavaScript → App runs.
+> * Responsibility of developers to ensure compatibility across browsers.
+* Actors in the System:
+> * Beneficiaries: Request help.
+> * Volunteers: Provide support (e.g., driving, assisting).
+> * Volunteer Organizations: Handle specialized tasks (e.g., medical surgeries).
+> * Donors: Provide funds (e.g., Bill & Melinda Gates Foundation).
+* MVP Features:
+> * Focus on Login, Signup, Create Help Request.
+> * MVP enables users to:
+> > * Create help requests.
+> > * Match volunteers with beneficiaries.
+> > * Fall back to organizations if volunteers cannot help.
+* UI/UX & Coding Standards:
+> * Consistency issues identified between signup and request pages.
+> * Error, warning, and info messages must use standard icons and error codes.
+> * Messages must support internationalization (languages: English, Hindi, Urdu, Arabic).
+> * Accessibility and localization are key interview topics.
+* Error Code Standardization:
+> * Error messages assigned codes (e.g., SAAYAM-2000: "First name required").
+> * Codes divided by type: Info (0–999), Warning (1000–1999), Error (2000+).
+> * Defined in Wiki for global reference.
+* Team Responsibilities:
+> * Nolan: Move focus from mobile app to request microservice.
+> * Adveya (Project Manager):
+> > * Consolidate meeting minutes into one Wiki page.
+> > * Create error code documentation page.
+> > * Ensure consistent UI/UX across pages.
+> * Others: Responsible for specific MVP pages, to be documented with owners.
+
+***
+
+* Action Items:
+> * List and assign all 1.0 MVP pages.
+> * Ensure error codes, internationalization, localization, and accessibility are implemented.
+
+***
+
+* QA to perform end-to-end automation testing once pages are complete.
 [↑ Back to top](#top)
+
+
+***
+
+<a id="2025-09-15"></a>
+## 15 Sep 2025 — Weekly Meeting Minutes
+**Attendees:** 
+
+* Deepak Polemoni (Meeting Lead)
+* Harini Arul (Meeting Lead)
+* Rashmi Bilaskar (Team Lead)
+* Abhi
+* Adithya Adulla
+* Bhargava
+* Megha Chandra
+* Isha Kikani
+* Padmanabha Nikhil Bhimavarpu
+* Priya
+* Rakshit
+* Rudhra
+* Rugved Raj
+* Sachin
+* Sameer Deshpande
+* Sujith Kumar
+* Sunny Raj Myson
+* Mustafa
+* Piyush
+* Deepak
+* Srini
+
+Summary of the meeting: 
+
+The meeting involved updates from recently onboarded team members and progress on their assigned tasks. Several new members (Abhi, Adithya, Bhargava, Isha, Rakshit, Sunny Raj Myson, and Padmanabha) joined recently and are either completing onboarding or setting up their environments. Active development work is underway on various tasks and issues: Megha is documenting error messages (task 881) and requested support, Priya and Piyush are working on task 936, Rudhra and Deepak are handling multilingual translation and notification tasks (915), while Rugved, Sachin, Sujith, Mustafa, and Srini are progressing on their respective tasks (854, 918, API/JSON, 411). Sameer completed task 302, and others are advancing in setup and testing phases. Overall, the session focused on individual task updates and identifying support needs.
+[↑ Back to top](#top)
+
+
+<a id="2025-09-08"></a>
+## 08 Sep 2025 — Weekly Meeting Minutes
+# **Discussion with Rao**
+* Come up with a Site Map for the official website.
+* Implement BFF (Backend for Frontend).
+* Add Login button on the homepage.
+* Complete all functionality on the Sign-Up page.
+* Create a Wiki Page for 1.0 MVP list – include every page on the website.
+* Once completed, the QA team to perform Automation testing using Selenium.
+> Individual components and fields must be included.
+> Testing reference: OWASP Top Ten (https://owasp.org/www-project-top-ten/).
+* Test for Internationalization (Language Support) and Localization (Date, Currency).
+* Help Request Integration:
+> Candidate’s address should be present once logged in.
+> If not available, user should be redirected to the Profile Page.
+* Different databases to be used for user data storage (PII data) based on the user’s location.
+* Change text from “Sign In” to “Login” on the Sign-Up page.
+* Dashboard to follow a top-driven approach.
+> Each navigation page (Notifications, Profile page, etc.) should be supported.
+* Whenever a task is shown in the backend, it should appear as blocked.
+
+***
+
+# **Team Members’ Updates**
+* Rudra – Issue 915: Working on notification page language support; validating translations (English check).
+* Aditi – New volunteer; Task 931: Reviewing code to identify areas for changes.
+* Meghachandra – Updating Information, Warning & Error messages in the Wiki folder. Creating a document labeling/numbering all messages. Profile page to include error/warning messages; standardizing across the website.
+* Aditya – Task 884: Minimal progress last week; continuing this week.
+* Aman Kumar – 2nd week: Completed beginner task; Task 931.
+* Bharath Chandra – Task/Issue 69: Warning message updates.
+* Bhuvaneshwari – Joined recently as Product Manager; awaiting project assignment.
+* Gandhar – Task 917, 916: Translation work.
+* Haarsh – 2nd week: Completed beginner task; waiting for GitHub access.
+* Manan Shah – 1st week: Waiting to pick up Task 302.
+* Neeraj – Joined last week; completed Task 302; picking up next task.
+* Sameer – GitHub access pending; reviewed documentation.
+* Shakti – Working on Issue 900 (Note: Google Ads not being implemented as per Rashmi).
+* Sriabhinay – Worked on Internationalization (Issues 933, 935, 937).
+* Yash – 2nd week: Understanding flow; Issue 702 – setting up phone number validation logic.
+* Mustafa – Translating into English, Spanish, and French; restructuring category naming.
+* Priya – Issue 848: Code changes failed; debugging in progress.
+
+***
+
+# **Action Items**
+* Harini to contact DevOps team for GitHub access for Akansha and Haarsh.
+
+***
+
+# **Summary**
+**Discussion**
+
+Rao outlined key deliverables for the 1.0 MVP, including creating a site map, implementing Backend for Frontend (BFF), and completing sign-up functionality. A login button is to be added to the homepage, and a Wiki page will document the MVP list. QA will perform Selenium-based automation testing referencing OWASP guidelines, covering internationalization, localization, and database segregation for PII data. Additional priorities include dashboard navigation, help request integration with profile redirection, text standardization ('Sign In; → 'Login'), and ensuring backend tasks appear as blocked until resolved.
+
+**Team Members’ Updates**
+
+Team members provided status updates on assigned tasks. Progress was reported on translation, internationalization, notification page validation, error/warning message documentation, and phone number validation logic. Several new/junior members are still onboarding, awaiting GitHub access, or starting beginner tasks. Key blockers include failed code changes (Priya) and pending GitHub access (Sameer, Haarsh, Akansha). Harini will coordinate with DevOps for access issues.
+[↑ Back to top](#top)
+
+***
+
+<a id="2025-08-25"></a>
+## 25 Aug 2025 — Weekly Meeting Minutes
+**Attendees:**
+
+Adveya Male (Meeting Lead) Harini Arul (Meeting Lead) Rashmi Bilaskar (Team Lead) Deepak Trupti Karan Sindhu Pamidimukkala Yash Aman Kumar
+
+Priya Medankar Rudra Enai Cathy Sri Charan Balakundhi Shakthi Mahapatro Shrinketh Dayalu Piyush Harathi Mohammad Mustafa Ahmed
+
+Adithya Gottupati Rugved Shuchi Amith Abhi Kusuma Samarth Biswaejeet
+
+Summary of the Meeting:
+
+In the front-end team meeting, members shared updates on ongoing tasks and recent progress: Trupti completed environment setup 3.0 with localization, Sindhu worked on Issue 901 text box for sign-off, Yash and Sri Charan finished Issue 302 after recently gaining GitHub access, and Rudra wrapped up Issue 884 while looking for a new task. New joiners Aman, Priya, Rugved, Amith, Abhi, Biswaejeet, and Samarth (Project Manager) reported on onboarding, task setup, or initial contributions, while Shakthi, Harathi, and Shuchi advanced features like Issue 881 (messages/warnings), profile page phone number validation, and Issue 649 (sort categories). Piyush focused on repo installation and documentation, Mohammad handled German, Russian, and Spanish translations, Adithya worked on a web app issue, and Enai Cathy progressed on Task 3.0. Overall, the team is balancing environment setups, translations, and functional enhancements, with several members onboarding and others progressing toward feature completion.
+[↑ Back to top](#top)
+
+
+<a id="2025-08-11"></a>
+## 11 Aug 2025 — Weekly Meeting Minutes
+**Attendees:**
+
+Adveya Male (Meeting Lead) Harini Arul (Meeting lead) Rashmi Bilaskar (Team Lead) Dilip Kumar Kolla Harathi Kolluru Leif Gaebler 
+Shakthi Mahapatra Sreelekha Chowdhary Susmitha Samala Shrinketh Dayalu Shubham Gupta Mitali Admuthe Sonika Meka
+
+**Discussion & Updates:**
+
+Dilip Kumar Kolla: Completed Telugu translation last week and resolved conflicts.
+
+Harathi Kolluru: New to the team; completed onboarding task, reviewing repository code, awaiting assignment.
+
+Leif Gaebler: Finished code coverage and report; seeking PR feedback; will merge after approval; code coverage requirement to be enforced in test branch.
+
+Shakthi Mahapatra: Working on issue #844, fixing tab sign display problem on issue and translation pages (self-assigned).
+
+Sreelekha Chowdhary: Working on a task of personal importance.
+
+Susmitha Samala: Completed Telugu privacy policy translation last week; self-assigned work on categories and subcategories.
+
+Shrinketh Dayalu: Working on Telugu internationalization and help request page; also assigned Hindi internalization, locating placeholders for translation.
+
+Shubham Gupta: Translated Hindi versions of terms & conditions and privacy policy; looking for new issues.
+
+Mitali Admuthe: Working on issue #801.
+
+Sonika Meka: Recently joined; completed onboarding task.
+
+Other Notes:
+
+Focus on 0.8 MVP release with addition of a few languages and design updates.
+[↑ Back to top](#top)
+
+
+<a id="2025-08-04"></a>
+## 04 Aug 2025 — Weekly Meeting Minutes
+**Attendees**: Rashmi(Project Lead), Adveya (Project Manager – documenting), Harini (Project Manager – leading), Jeshwanth, Sachin, Shakti, Shubham, Sampreeth, Shrini, Shriniketh, Shrusti, Akhila, Anuhya, Premavitha, Sindhu, Mustafa, Vaishnavi
+
+**Summary of the Meeting:**
+
+The team shared progress on their assigned tasks and onboarding activities. Jeshwanth completed and merged issue 834. Shrini finalized tasks 325 and 425. Sachin assisted Stuti with validation and testing. Shakti worked on task 828, uploaded the PNG page, and is now available for new assignments. Sampreet successfully completed task 302 and is also looking for the next task. Shubham contributed to the Hindi translation of the Privacy Policy.
+
+Multiple new joiners including Akhila, Anuhya, Premavitha, Shriniketh, and Shrusti have started onboarding. Some reviewed task 302 and are ready to be assigned new responsibilities. The team continues to make steady progress, with new members integrating into the workflow and others wrapping up existing development and testing tasks.
+[↑ Back to top](#top)
+
+<a id="2025-07-28"></a>
+## 28 July 2025 — Weekly Meeting Minutes
+
+Attendees:
+Adveya (Project manager leading the meeting)
+Harini (Project manager taking summary)
+Rashmi Bilaskar (Front-end team lead)
+Amrutha
+Bharath
+Himanshi
+Leif Gaebler
+Mitali
+Ramapriyan
+Ramya
+Sagar
+Sachin
+Sakthi
+Sreelakha
+Srirama
+Stuti Pandey
+Sujith, Sushmita.
+
+Summary of the meeting
+The team provided updates on various ongoing tasks, including translation efforts (French, Spanish, Telugu), privacy policy updates, code validation, and UI enhancements. Several new members (Himanshi, Ramapriyan, Ramya) were introduced and began onboarding tasks. A few members completed significant tasks like organization detail validation, dashboard updates, and PR issues. The release process involving PR creation, testing, and deployment to AWS S3 was also discussed.
+[↑ Back to top](#top)
+
+
+
+<a id="2025-07-20"></a>
+## 20 July 2025 — Weekly Meeting Minutes
+**Meeting Lead:** Harini, Adveya
+
+**Attendees:** Rashmi, Amrutha, Sreelatha, Sagar, Shubham, Gadila Sai, Shakti, Sushmitha, Leif, Pranitha, Sujith, Mitali, Anmol, Srirama
+
+**Topics Discussed (Summary):**
+The team reviewed ongoing progress across various tasks and project modules. Shubham successfully completed both the design work and the Terms & Conditions page, and is now looking for new assignments—he has been advised to coordinate with Jeswanth or Naman for further work. Jeswanth completed the Bengali translation (issue #725) and has been assigned a new task under issue #756. Sushmitha expressed interest in collaborating with Jeswanth on the Terms & Conditions module. Rashmi proposed modifications to the "Contact Us" page and will create subtasks under issue #539 to support the Terms & Conditions implementation.
+
+Leif is making gradual progress on the coverage report, and once finalized, will proceed with reviewing documentation and setting up the web application. Oscar remains engaged in QA testing. Sujith completed his assigned task but encountered issues related to resizing the volunteer agreement box. Sushmitha is also working alongside Dheeraj on Telugu language vocalization. Mitali continues to work on her previously assigned task and will be adding a hyperlink to the updated "Contact Us" page. Meanwhile, Srirama contributed to two separate areas, he ensured alignment on both the Privacy & Policy page and the Volunteer Match page.
+
+Additionally, the team welcomed six new joiners: Amrutha, Sreelatha, Sagar, Gadila Sai, Shakti, and Anmol. They will begin by completing the designated beginner tasks as part of their onboarding process.
+[↑ Back to top](#top)
+
+<a id="2025-07-14"></a>
+## 14 July 2025 — Weekly Meeting Minutes
+**Meeting Lead:** Harini, Adveya
+
+**Attendees:** Rashmi, Amrutha, Sreelatha, Sagar, Shubham, Gadila Sai, Shakti, Sushmitha, Leif, Pranitha, Sujith, Mitali, Anmol, Srirama
+
+**Topics Discussed (Summary):**
+The team reviewed ongoing progress across various tasks and project modules. Shubham successfully completed both the design work and the Terms & Conditions page, and is now looking for new assignments—he has been advised to coordinate with Jeswanth or Naman for further work. Jeswanth completed the Bengali translation (issue #725) and has been assigned a new task under issue #756. Sushmitha expressed interest in collaborating with Jeswanth on the Terms & Conditions module. Rashmi proposed modifications to the "Contact Us" page and will create subtasks under issue #539 to support the Terms & Conditions implementation.
+
+Leif is making gradual progress on the coverage report, and once finalized, will proceed with reviewing documentation and setting up the web application. Oscar remains engaged in QA testing. Sujith completed his assigned task but encountered issues related to resizing the volunteer agreement box. Sushmitha is also working alongside Dheeraj on Telugu language vocalization. Mitali continues to work on her previously assigned task and will be adding a hyperlink to the updated "Contact Us" page. Meanwhile, Srirama contributed to two separate areas, he ensured alignment on both the Privacy & Policy page and the Volunteer Match page.
+
+Additionally, the team welcomed six new joiners: Amrutha, Sreelatha, Sagar, Gadila Sai, Shakti, and Anmol. They will begin by completing the designated beginner tasks as part of their onboarding process.
+[↑ Back to top](#top)
+
+<a id="2025-06-30"></a>
+## 30 June 2025- Weekly Meeting Mintues
+Meeting – 06/30/2025
+Time: 12 PM – 12:30 PM (30 minutes)
+
+Meeting Lead:
+– Harini Arul (Project Manager)
+– Rashmi Bilaskar (Frontend Lead)
+
+Attendees:
+– Sow ka
+– Rashmi Bilaskar
+– Leif
+– Kumar
+– Jeswanth
+– Sindhu
+– Sachin
+– Susti
+– Swati
+– Shubham
+– Tirth
+– Jaya Sudha
+
+Topics Discussed:
+The team reported no critical blockers and will resolve the alignment issues in today’s deployment. Shubham’s Terms & Conditions page is 50% complete with a target of tomorrow for full delivery, and Jeswanth’s beneficiary-name update (issue 678) is done and awaiting review. Susti and Sachin continue collaborating on issue 672 and other MVP tasks, while Jaya Sudha’s fixes for issues 675 and 677 are finalized pending review. Finally, Sindhu and Tirth have officially kicked off the localization pilot to enable multi-language support.
+[↑ Back to top](#top)
+
 ***
 
 

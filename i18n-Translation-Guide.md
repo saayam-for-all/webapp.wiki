@@ -158,7 +158,12 @@ File Path: ```src/common/i18n/locales/te/profile.json```
 Repeat for : ```bn/, de/, es/, fr/, pt/, ru/, zh/ ```
 
 # Quality Assurance Tips:
-✅ **Always review AI translations** - AI can make mistakes with context ✅ **Test in the UI** - Verify translations fit in the UI layout ✅ **Get native speaker review** - If possible, have a native speaker verify ✅ **Check for consistency** - Ensure similar terms are translated consistently
+
+* ✅ **Always review AI translations** - AI can make mistakes with context.
+* ✅ **Test in the UI** - Verify translations fit in the UI layout.
+* ✅ **Get native speaker review** - If possible, have a native speaker verify.
+* ✅ **Check for consistency** - Ensure similar terms are translated consistently.
+* ✅ **Sync text modifications** – If you modify visible text in the UI, you must update the corresponding key in the translation files immediately.
 
 # Creating Namespaces
 
@@ -355,12 +360,13 @@ return <h1>{t('PAGE_TITLE')}</h1>;
 
 ### 3. Be Consistent with Key Names
 **Bad Approach:**
+```
 {
   "SAVE_BUTTON": "Save",
   "cancelBtn": "Cancel",
   "Submit": "Submit"
 }
-
+```
 **Good Approach:**
 ```
 {

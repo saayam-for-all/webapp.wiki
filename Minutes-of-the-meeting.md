@@ -21,6 +21,7 @@
 <a id="2025-11-17"></a>
 
 ## 2025-11-17 — Weekly Meeting Minutes
+## Topics: Functional Changes in Dashboards, Ad Integration, Memory Usage, and Breadcrumbs 
 ### Dashboards - General
 
 - Currently the headers for each of the 5 dashboards comes under the “Create Help Request” and “Become a Volunteer” Buttons.

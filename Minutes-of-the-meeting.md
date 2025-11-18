@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [17 Nov 2025 — Weekly Meeting Minutes](#2025-11-17)
 - [10 Nov 2025 — Weekly Meeting Minutes](#2025-11-10)
 - [03 Nov 2025 — Weekly Meeting Minutes](#2025-11-03)
 - [29 Sep 2025 — Weekly Meeting Minutes](#2025-09-29)
@@ -17,6 +18,166 @@
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
 ---
+<a id="2025-11-17"></a>
+
+## 2025-11-17 — Weekly Meeting Minutes
+### Dashboards - General
+
+- Currently the headers for each of the 5 dashboards comes under the “Create Help Request” and “Become a Volunteer” Buttons.
+
+- Move the headers towards the center (Center Aligned) 
+
+- Make the header slightly bigger.
+
+- Make sure the Header is displayed below the buttons and the dashboard selection control/slider.
+
+- The two buttons (Create Help Request” and “Become a Volunteer”) are to be left aligned The dashboard selection control/slider are to be right aligned
+
+- The dashboard selection control/slider and the two buttons (Create Help Request” and “Become a Volunteer”) must be on the same line
+
+
+- There is a confusion in distinguishing selected tab in a dashboard.
+
+- Each dashboard has tabs (i.e., My Requests, Others Requests or Analytics). Currently when the tabs are clicked to select it the indicators to distinguish between them are with the colors grey and white, which is causing confusion.
+
+- The tabs when selected must be indicated by the color Blue, in a manner similar to the indication that appears when an option in the left navigator of the profile section is selected.
+
+- The Search bar and filtering options (Status, Categories, Type, etc.) are currently displayed above the tabs (i.e., My Requests, Others Requests or Analytics). 
+
+- The search bar and the filtering options are to be displayed below those tabs and above the actual tabular data.
+
+
+
+### Beneficiary Dashboards
+
+- On default display “My Requests” dashboard
+
+- The static columns/categories required for the “My Requests” tab in beneficiary dashboard are the following, numbered in the order they are to appear from left to right:
+
+1. Request ID
+2. Subject
+3. Updated Date (Any sort of changes made to the Req ID, Cancellation, Deletion, Resolution, etc.)
+4. Creation Date
+
+- These columns/categories are important. 
+
+- All other columns/categories are dynamic and optional (Type, Category, Priority, etc.) and they come after the static columns/categories. The “Closed Date” is to be removed from the dashboards.
+
+- The “Others Requests” tab in the beneficiary dashboards is to be renamed to “Other’s Requests”
+
+- Consequently, the static columns/categories required for the “Other’s Requests” tab in beneficiary dashboard are the following, numbered in the order they are to appear from left to right:
+
+1. Request ID
+2. User ID (The ID of the User for whom the request is being created)
+3. Subject
+4. Updated Date
+5. Creation Date
+
+- These columns/categories are important. 
+
+- All other columns/categories are dynamic and optional (Type, Category, Priority, etc.) and they come after the static columns/categories. The “Closed Date” is to be removed from the dashboards
+
+
+
+### Volunteer Dashboard
+
+- There are two types of requests in this case: “Lead Volunteer” and “Helping Volunteer”.
+
+- In addition to the existing filters (Status, Categories, Type, etc.), an extra filter for selecting “Lead Volunteer” and “Helping Volunteer” should be added.
+
+- The static columns/categories required for the tabs in Volunteer dashboard are the following, numbered in the order they are to appear from left to right:
+
+1. Request ID
+2. Subject
+3. Updated Date
+4. Creation Date
+
+- These columns/categories are important. 
+
+- All other columns/categories are dynamic and optional (Type, Category, Priority, etc.) and they come after the static columns. The “Closed Date” is to be removed from the dashboards.
+
+
+
+### Steward Dashboard
+
+- The static columns/categories required for the tabs in Steward dashboard are the following, numbered in the order they are to appear from left to right:
+
+1. Request ID
+2. Subject
+3. Updated Date
+4. Creation Date
+
+- These columns/categories are important. 
+
+- All other columns/categories are dynamic and optional (Type, Category, Priority, etc.) and they come after the static columns. The “Closed Date” is to be removed from the dashboards.
+
+
+
+### Admin and Super Admin Dashboards
+
+- Admin Dashboards have two tabs and they are to be displayed in the order from left to right:
+
+1. Analytics
+2. All Requests
+
+- Analytics Tab will have three subtabs and they are to be displayed in the order from left to right:
+
+1. Infrastructure (summary of errors)
+2. Application analytics
+3. Google Analytics
+
+- When logged in as an admin, the default opening must be the infrastructure tab to show what’s working and what’s not working.
+
+
+
+### Dashboard Filters
+
+- If only “1” item in a filter is chosen, then do not display that column in the dashboard.
+
+- If “0” item is selected or more than “1” item is selected, then display that column in the dashboard
+
+- In the Status filter dropdown, 8 statuses should appear.
+
+
+
+### Breadcrumbs
+
+- Breadcrumbs to be added to help user to navigate backwards from a specific page.
+
+- Focus on breadcrumbs for when a user is logged in.
+
+
+
+### Memory Usage
+
+- When mouse is hovered over chrome tab of WebApp, 160MB memory usage is displayed.
+
+- Too much data and multiple components could utilize more memory and it needs to be optimized.
+
+
+
+### Ads Integration
+
+- Ads should only be video not static
+
+- Currently running google ads
+
+- Content should only be in the center and the left and right sides must be given for ads.
+
+- On the collaborators page as well, make the content in the center and the template change should go into production as soon as possible
+
+- Fix the 0.8 Template changes
+
+- Planning on showing more ads
+
+- Bringing the same template to 1.0.
+
+
+
+### Create Help Request Page
+
+- The header must be displayed in the center (Center Aligned)
+
 
 <a id="2025-11-10"></a>
 # Minutes of Meeting (MoM)

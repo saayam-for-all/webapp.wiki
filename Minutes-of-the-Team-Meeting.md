@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [24 Nov 2025 — Weekly Meeting Minutes](#2025-11-24)
 - [17 Nov 2025 — Weekly Meeting Minutes](#2025-11-17)
 - [10 Nov 2025 — Weekly Meeting Minutes](#2025-11-10)
 - [03 Nov 2025 — Weekly Meeting Minutes](#2025-11-03)
@@ -16,6 +17,72 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+---
+<a id="2025-11-17"></a>
+
+# Saayam WebApp – Weekly Meeting Minutes (MoM)
+**Topic:** Dashboard Updates and Feedback  
+**Date:** 24 November 2025  
+
+---
+
+## 1. Team Updates
+
+### **Raj Patel**
+- Progressing on **Create Help Request**.
+
+### **Sachin Bhardwaj**
+- Dashboard discussion focused on **Infrastructure**.
+- Work on **Inner Enums**:
+  - Inner tabs  
+  - Dashboard filters  
+  - API structures
+
+### **Sathiyashinani**
+- Assigned new **beginner tasks**.
+
+### **Bhargav**
+- Updates to **Create Help Request** page.
+- Work on **Namespaces**.
+- Progress on **Translations**.
+
+### **Poulomi Dey**
+- Working on **Issue #1058** → Request Details Page.
+
+### **Utkarsh**
+- Improvements on **Descriptions (Google UPI)**.
+- Working on **Language Automation** (auto-detect user language).
+
+### **Krithika Shanmugan**
+- New joiner; completing setup and **beginner-level tasks**.
+
+### **Priya Medankar**
+- Reviewing and progressing on last week’s assigned task.
+
+---
+
+## 2. Current Tasks (In Progress)
+
+### **Utkaush Kumar**
+- Working on **API development**.
+
+### **Rashmi Bilaskar**
+- Dashboard UI/functional updates.
+- Frontend changes based on feedback.
+- Updates on **Create Help Request** page (Submit button improvements).
+- Improving **Category Page** (ensuring all fields are included).
+- Implementing **proper dashboard filters**.
+
+---
+
+## 3. Discussion Summary
+
+- Basic UI work completed for the **Descriptions** section.
+- Added functionality to **record voice** for descriptions.
+- Moving toward a more modern UI approach → **icons only (no labels)**.
+
+[↑ Back to top](#top)
 
 ---
 <a id="2025-11-17"></a>
@@ -179,6 +246,7 @@
 
 - The header must be displayed in the center (Center Aligned)
 
+---
 
 <a id="2025-11-10"></a>
 # Minutes of Meeting (MoM)

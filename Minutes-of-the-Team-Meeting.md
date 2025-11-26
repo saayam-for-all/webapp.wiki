@@ -43,7 +43,7 @@
 - Assigned new **beginner tasks**.
 
 ### **Bhargav**
-- Suggested to join below teams:
+- Suggested to join any of the below teams:
   - **Create Help Request**
   - **Namespaces**
   - **Translations**

@@ -43,9 +43,10 @@
 - Assigned new **beginner tasks**.
 
 ### **Bhargav**
-- Updates to **Create Help Request** page.
-- Work on **Namespaces**.
-- Progress on **Translations**.
+- Suggested to join below teams:
+  - **Create Help Request**
+  - **Namespaces**
+  - **Translations**
 
 ### **Poulomi Dey**
 - Working on **Issue #1058** → Request Details Page.

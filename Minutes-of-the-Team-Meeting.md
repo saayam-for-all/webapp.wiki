@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [01 Dec 2025 — Weekly Meeting Minutes](#2025-12-01)
 - [24 Nov 2025 — Weekly Meeting Minutes](#2025-11-24)
 - [17 Nov 2025 — Weekly Meeting Minutes](#2025-11-17)
 - [10 Nov 2025 — Weekly Meeting Minutes](#2025-11-10)
@@ -17,6 +18,71 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+---
+<a id="2025-12-01"></a>
+## 2025-12-01 — Weekly Meeting Minutes
+### Topic : Master Table, Performance, RBAC & UI Updates
+
+### Master Table & Governance
+- Ensure every row has Tags, Priority, Enhancements**, and an ETA (ASAP).
+- Add a floating header in the Master Table for easier scrolling.
+- In the Master Table, list names - First + Last only.
+- Post updates in all relevant team channels with ETA and Backend service owners.
+
+---
+
+### Performance, Observability & Targets
+- Add a simple timestamp and track request timing end-to-end.
+- Keep all routes in the route starter file; store a timestamp before routes.
+- If any page’s front-end request→response takes > 3 seconds, file a bug.
+- Identify backend engineers and log issues against the correct owners.
+- Availability target discussed: keep the app running continuously; use config reloads so the app **does not restart** for changes.
+
+---
+
+### Access Control (Interim Strategy vs. Final)
+- Do not focus on strict Role Based Access now for MVP testing.
+- Interim approach (as per Leif): create one role with full privileges.
+- Other approach : Use feature flags / Commenting out code
+
+---
+
+### Dropdowns, Enums, Sorting & Localization
+- With the new API, fix all dropdowns first; make sure all new enums are represented.
+- Role selection lists should be ordered by role capability.  
+- If a list has > 2 - 3 items, sort alphabetically (after language localization).
+- Filters should be sorted alphabetically.
+
+---
+
+### Beneficiary Dashboard
+- Column order updates:
+  1. Request ID
+  2. Beneficiary ID (not “User ID”)
+  3. Subject
+  4. Updated Date
+  5. Creation Date
+- Rename “Other’s Request” → “Others’ Requests.”
+- Add a help/tooltip (?) in “Others’ Requests” explaining it lists requests filed for other people.
+
+---
+
+### Create Help Request — Dynamic Form & Category Path
+- Render fields dynamically from metadata.
+- Show selected category path (e.g., Elderly Support → Medical Help → ...) up to 4 levels.
+- Use a free-flow layout (suggested two-column).
+- On submit, send all selected values to backend and show a success message with the new Request ID between the buttons and table header.
+
+---
+
+### Communications & Profile Integration
+- WhatsApp communication page: add the WhatsApp icon to the profile page, alongside call/video.
+- All names shown in lists/tables should be hyperlinks to the user’s **profile (via user ID).
+
+---
+
+
 
 ---
 <a id="2025-11-24"></a>

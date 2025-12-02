@@ -34,7 +34,7 @@
 
 ### Performance, Observability & Targets
 - Add a simple timestamp and track request timing end-to-end.
-- Keep all routes in the route starter file; store a timestamp before routes.
+- Keep all routes in the route starter file.
 - If any page’s front-end request→response takes > 3 seconds, file a bug.
 - Identify backend engineers and log issues against the correct owners.
 - Availability target discussed: keep the app running continuously; use config reloads so the app **does not restart** for changes.

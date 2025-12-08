@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [08 Dec 2025 — Weekly Meeting Minutes](#2025-12-08)
 - [01 Dec 2025 — Weekly Meeting Minutes](#2025-12-01)
 - [24 Nov 2025 — Weekly Meeting Minutes](#2025-11-24)
 - [17 Nov 2025 — Weekly Meeting Minutes](#2025-11-17)
@@ -18,6 +19,27 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+---
+<a id="2025-12-08"></a>
+## 2025-12-08 — Weekly Meeting Minutes
+**Topic:** Request Details, Create Help Request, Super Admin Filters, Speech-to-Text, Emergency Contacts  
+
+---
+
+## Decisions
+- **Super Admin filters:** Replace current setup where every selected filter category is displayed below the filters, with a numeric badge for selected filters; or as another option try color indication on selected filters.
+- **Speech-to-Text:** Show recording indicator (graphic); After recording stops stop show playback + delete icons; cap at ≤60s for now.
+- **Language:** Use user preference or a limited dropdown of supported locales (avoid wide auto-detect).
+- **Categories/metadata:** Category tree can be multi-level; UI must render from metadata (radio/checkbox/list), not hardcoded.
+
+---
+
+## Status Highlights
+- **Emergency Contacts (Sujith):** Emergency contact icon updated; needs DB schema + API; exploring IP→locale for localized data.
+- **Metadata/Categories (Sai Vamshi):** API responding; item-type exposure still pending.
+- **Countries:** “US-only” dropdown applied (Bhargav, Poulomi).
+- **Comments Page:** UI blocked pending response in regards to ETA.
 
 ---
 <a id="2025-12-01"></a>

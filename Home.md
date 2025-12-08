@@ -14,17 +14,17 @@ Welcome to the webapp wiki!
 | Help request created | Informational Message | 10 |
 | File uploaded successfully | Informational Message | 11 |
 | organization-info-updated | Informational Message | 12 |
-| UNSAVED_CHANGES_WARNING UNSAVED_CHANGES_WARNING | warning | 1000 |
-| Please fill in all required fields | warning | 1001 |
-| Start and end times must be different | warning | 1002 |
-| Vacation start date must be before end date | warning | 1003 |
-| Email is required | warning | 1004 |
-| Please enter a valid email address | warning | 1005 |
-| Failed to submit request! | error | 2000 |
-| Error saving availability | error | 2001 |
-| An error occurred while saving. Please try again. | error | 2002 |
-| PASSWORD_MISMATCH_ERROR | error | 2003 |
-| An error occurred. Please try again. | error | 2004 |
-| Error creating help request | error | 2005 |
-| An error occurred during file upload | error | 2006 |
-| Error fetching country codes | error | 2007 |
+| UNSAVED_CHANGES_WARNING UNSAVED_CHANGES_WARNING | Warning Message | 1000 |
+| Please fill in all required fields | Warning Message| 1001 |
+| Start and end times must be different | Warning Message| 1002 |
+| Vacation start date must be before end date | Warning Message| 1003 |
+| Email is required | Warning Message| 1004 |
+| Please enter a valid email address | Warning Message| 1005 |
+| Failed to submit request! | Error Message| 2000 |
+| Error saving availability | Error Message | 2001 |
+| An error occurred while saving. Please try again. | Error Message| 2002 |
+| PASSWORD_MISMATCH_ERROR | Error Message| 2003 |
+| An error occurred. Please try again. | Error Message| 2004 |
+| Error creating help request | Error Message| 2005 |
+| An error occurred during file upload | Error Message| 2006 |
+| Error fetching country codes | Error Message| 2007 |

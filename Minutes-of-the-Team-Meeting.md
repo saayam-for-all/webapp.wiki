@@ -29,7 +29,14 @@
 
 ## Decisions
 - **Super Admin filters:** Replace current setup where every selected filter category is displayed below the filters, with a numeric badge for selected filters; or as another option try color indication on selected filters.
-- **Speech-to-Text:** Show recording indicator (graphic); After recording stops stop show playback + delete icons; cap at ≤60s for now.
+
+- **Speech-to-Text:** The voice recording feature should ideally support these use cases: 
+1. When user starts the voice recording by clicking on the mic icon. 
+2. while voice is being recorded, if we can show some action, that would be great. 
+3. Once user stops the recording, we should show options to play back and delete the recording and hide the record button. 
+4. user can listen to the recording. If he/she does not like the recording, recording can be deleted. Then, mic icon should be shown for the next attempt. 
+5. Based on the recording, we need to detect  and set the language in the language drop down. User can set the language if he/she wants to as well as an alternative. 
+6. Transcribe the recording in the same language in which it was recorded..
 - **Language:** Use user preference or a limited dropdown of supported locales (avoid wide auto-detect).
 - **Categories/metadata:** Category tree can be multi-level; UI must render from metadata (radio/checkbox/list), not hardcoded.
 

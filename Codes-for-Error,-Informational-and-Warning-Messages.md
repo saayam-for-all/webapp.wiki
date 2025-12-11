@@ -42,4 +42,7 @@ SAAYAM-2001 : First name must contain only alphabets and spaces
 | Error creating help request | Error Message| SAAYAM-2005 |
 | An error occurred during file upload | Error Message| SAAYAM-2006 |
 | Error fetching country codes | Error Message| SAAYAM-2007 |
+| User already exists | Error Message| SAAYAM-2008 |
+
+
 

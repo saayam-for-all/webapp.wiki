@@ -34,15 +34,17 @@ SAAYAM-2001 : First name must contain only alphabets and spaces
 | Vacation start date must be before end date | Warning Message| SAAYAM-1003 |
 | Email is required | Warning Message| SAAYAM-1004 |
 | Please enter a valid email address | Warning Message| SAAYAM-1005 |
-| Failed to submit request! | Error Message| SAAYAM-2000 |
+| Failed to submit request! | Error Message | SAAYAM-2000 |
 | Error saving availability | Error Message | SAAYAM-2001 |
-| An error occurred while saving. Please try again. | Error Message| SAAYAM-2002 |
-| PASSWORD_MISMATCH_ERROR | Error Message| SAAYAM-2003 |
-| An error occurred. Please try again. | Error Message| SAAYAM-2004 |
-| Error creating help request | Error Message| SAAYAM-2005 |
-| An error occurred during file upload | Error Message| SAAYAM-2006 |
-| Error fetching country codes | Error Message| SAAYAM-2007 |
-| User already exists | Error Message| SAAYAM-2008 |
-
+| An error occurred while saving. Please try again. | Error Message | SAAYAM-2002 |
+| PASSWORD_MISMATCH_ERROR | Error Message | SAAYAM-2003 |
+| An error occurred. Please try again. | Error Message | SAAYAM-2004 |
+| Error creating help request | Error Message | SAAYAM-2005 |
+| An error occurred during file upload | Error Message | SAAYAM-2006 |
+| Error fetching country codes | Error Message | SAAYAM-2007 |
+| User already exists | Error Message | SAAYAM-2008 |
+| Incorrect username or password |Error Message | SAAYAM-2009 |
+| Password must contain at least one uppercase character | Error Message | SAAYAM-2010 |
+| Internal server error. Backend returned SAAYAM-1350 (HTTP 500). | Error Message | SAAYAM-2011 |
 
 

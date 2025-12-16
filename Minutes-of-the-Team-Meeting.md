@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [15 Dec 2025 — Weekly Meeting Minutes](#2025-12-15)
 - [08 Dec 2025 — Weekly Meeting Minutes](#2025-12-08)
 - [01 Dec 2025 — Weekly Meeting Minutes](#2025-12-01)
 - [24 Nov 2025 — Weekly Meeting Minutes](#2025-11-24)
@@ -19,6 +20,78 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+
+---
+<a id="2025-12-15"></a>
+## 2025-12-15 — Weekly Meeting Minutes
+**Topic: Dashboards, Ads, Navbar, Help Request Creation, Analytics** 
+
+
+---
+### Dashboards
+1. Setting the wrong filter combinations the entire data goes missing. Whenever user selects filters the footer should not disappear.
+Could write something along the lines of "Based on your filters we are not able to show any data"
+
+2. Cascade the filter categories in the dashboards similar to the cascading shown in the Create help request page. 
+Show all the new categories and upto the leaf level sub category
+
+3. In the table, itself, the category shown should be the sub category. If space permits, write the hierarchy of categories in wrapped text form.
+
+4. Currently the number indication on the filters selected is faulty. The number should indicate all selections made by the user. The logic should be reusable for every filter.
+- If there is more than 1 filter item, an "All" item should be present in the filters.
+- In the "Type" filter, "All" is missing
+- In the "Type" filter, number indication is also not functioning properly
+- In the "Status" filter, no number indication is shown
+- Calamity Status filters to be changed to "Yes" and "No" instead of "Yes" and "None"
+- In the "Priority" filter, "All" is missing
+
+
+### Ads
+1. All static pages restricted to the template.
+2. The following page shows the template for ads.
+https://github.com/saayam-for-all/ux/wiki/0.8-MVP-Mockup-with-Ads-Integration
+Since the home page will be the most visited (new users), it needs the most ads.
+- There needs to be an ad at the top, below the navbar.
+- Add ads on the left and right of the page
+- Three ads on the footer area
+- Two ads in between the image section (Jnanam Vardhati Sanchayat and Food and Essentials support - Please refer to the link)
+
+### Navbar
+1. Reduce the space occupied by navbar items once logged in by introducing a strechbar that  reduces Icons + names to simply icons that shows names when user hovers over it
+2. When there is a dropdown - keep it next to the icon itself
+
+### How we Operate Page
+1. Change the size of images in this section. 
+2. Hyperlink the people in the images to their website.
+
+### Create Help Request Page
+1. The look and feel of the icons need to be similar. Buttons are inconsistent currently (The record and file attachment button was pointed out)
+2. Need to create one help request in the database and submit it. 
+
+### Analytics
+1. Need to find how many people visited some or other pages. This will help in improving ad revenue capture.
+
+
+### Action Items
+
+| Action Items |
+|---|
+| Keep table footer visible and show a clear empty-state when filters return zero rows. |
+| Implement cascading Category filter with full hierarchy (like Create Help Request). |
+| Show the leaf subcategory (and wrapped `Category › Subcategory › Leaf` path) in table cells. |
+| Unify filter-badge logic; add "All" and fix counts for all filters (Type/Status/Priority). |
+| Change Calamity filter values to Yes/No (remove "None"). |
+| Create a shared static-page template with defined ad slots. |
+| Add Home page ads: top banner, left/right rails, two mid-page blocks, three in footer. |
+| Compact logged-in navbar to icons with hover/focus labels. |
+| Keep dropdown menus anchored next to their triggering icons. |
+| Normalize and compress images on "How We Operate." |
+| Hyperlink people on "How We Operate" to their official pages. |
+| Implement Create Help Request end-to-end (FE → Request MS → DB) and return `requestId`. |
+| Centralize button/icon styles via a single CSS/tokens system; remove inline styles. |
+| Set up Google Analytics read-only access and document the dashboard link. |
+| Expose the GA dashboard link on an internal Admin/Insights page. |
 
 ---
 <a id="2025-12-08"></a>

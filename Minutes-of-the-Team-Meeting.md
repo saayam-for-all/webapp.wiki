@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [01 Jan 2026 — Weekly Meeting Minutes](#2026-01-12)
 - [15 Dec 2025 — Weekly Meeting Minutes](#2025-12-15)
 - [08 Dec 2025 — Weekly Meeting Minutes](#2025-12-08)
 - [01 Dec 2025 — Weekly Meeting Minutes](#2025-12-01)
@@ -21,6 +22,67 @@
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
+
+---
+<a id="2026-01-12"></a>
+## 2026-01-12 — Weekly Meeting Minutes
+**Facilitator:** Amal Kuttappan  
+**Attendees:** Amal Kuttappan, Rashmi Bilaskar, L Anu, Piyush Jagtap, Bhargav Mylavarapu, Neha Shashikumar  
+
+---
+
+- Status and blockers for **Create Help Request (Housing Support)**
+- Guidance for new volunteers on **how to find issues and start work**
+- Manpower gaps across WebApp pages (per master table)
+
+---
+
+### Key Updates
+
+#### 1) Create Help Request — Housing Support
+- Piyush Jagtap working on Housing Support Create Help Request reported being blocked due to:
+  - No UI wireframe / UX guidance available yet
+  - Dependencies on dynamic metadata/API to render fields
+- Suggestion shared:
+  - Proceed with a basic **2×2 UI layout** that can be dynamically rendered from API metadata.
+  - Request team/shared docs were referenced as the source for expected data structure.
+- Action agreed:
+  - To share available category data sample / mapping for Housing Support to help start UI implementation.
+
+#### 2) New Volunteer Onboarding — Where to find tasks/issues
+- New volunteer (Anu) requested guidance on:
+  - How to identify tasks, who to collaborate with, and how work is assigned.
+- Team explained:
+  - Use the **WebApp Kanban board** to search for issues and filter by issue number.
+  - Start with “beginner tasks” to set up environment and understand repo flow.
+- Noted issue:
+  - Some users may see **404/access issues** when opening the board if GitHub access is not yet granted.
+  - Access may take **1–2 days** after being added; meanwhile volunteers can read issues and prep.
+
+#### 3) Manpower / Ownership Gaps (Master Table)
+- PM noted concern that some pages may not have enough coverage:
+  - Some rows appear to have single UX/UI/engineering names.
+  - Unclear whether all available UI engineers have added themselves to the table or assigned to pages.
+- Agreement:
+  - A message will be posted to the group encouraging members to add their names and pick pages needing support.
+  - Goal is to ensure each WebApp page has sufficient coverage to progress.
+
+---
+
+### Decisions
+- Proceed with Housing Support Create Help Request UI using a **basic dynamic layout approach** while waiting for final UX, based on metadata/API-driven field rendering.
+- New volunteers should begin from the Kanban board and beginner tasks; access issues will be handled after GitHub permissions are confirmed.
+- A message will be posted to the group encouraging members to add their names and pick pages needing support.
+
+---
+
+
+### Notes / Risks
+- Housing Support Create Help Request is blocked primarily due to missing UX wireframe and incomplete clarity on metadata/API structure.
+
+---
+
+**Meeting Adjourned**
 
 ---
 <a id="2025-12-15"></a>

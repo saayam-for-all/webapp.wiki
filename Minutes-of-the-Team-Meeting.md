@@ -74,15 +74,7 @@
 - New volunteers should begin from the Kanban board and beginner tasks; access issues will be handled after GitHub permissions are confirmed.
 - A message will be posted to the group encouraging members to add their names and pick pages needing support.
 
----
 
-
-### Notes / Risks
-- Housing Support Create Help Request is blocked primarily due to missing UX wireframe and incomplete clarity on metadata/API structure.
-
----
-
-**Meeting Adjourned**
 
 ---
 <a id="2025-12-15"></a>

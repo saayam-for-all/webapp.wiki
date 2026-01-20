@@ -2,7 +2,8 @@
 <a id="top"></a>
 
 ## Quick Links
-- [01 Jan 2026 — Weekly Meeting Minutes](#2026-01-12)
+- [19 Jan 2026 — Weekly Meeting Minutes](#2026-01-19)
+- [12 Jan 2026 — Weekly Meeting Minutes](#2026-01-12)
 - [15 Dec 2025 — Weekly Meeting Minutes](#2025-12-15)
 - [08 Dec 2025 — Weekly Meeting Minutes](#2025-12-08)
 - [01 Dec 2025 — Weekly Meeting Minutes](#2025-12-01)
@@ -21,6 +22,126 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+
+
+---
+<a id="2026-01-19"></a>
+## 2026-01-19 — Weekly Meeting Minutes
+**Facilitator:** Amal Kuttappan  
+**Attendees:** Amal Kuttappan, Rashmi Bilaskar, Bhargav Mylavarapu, Riti Kale, Poulomi Dey, Sathiyashivani Sathish, Kritthika Shanmugam 
+
+## Minutes of Meeting (MoM) — WebApp Team
+
+**Date:** [Add date]  
+**Time:** [Add time + timezone]  
+**Facilitator:** Amaldev Kuttappan  
+**Attendees:** WebApp PMs, BAs, UI Engineers, Backend/API team members
+
+---
+
+### Agenda
+- Review of **Master Table ETAs**
+- Clarification on **old vs current issues**
+- Dependency between **Product → BA → Engineering**
+- Guidance for new volunteers selecting tasks
+- Status checks on key WebApp issues
+
+---
+
+### Key Discussions
+
+#### 1) Missing ETAs in Master Table
+- It was discussed that several rows in the **1.0 Master Table** still do not have ETAs.
+- Executive-level expectation is that **all MVP 1.0 tabs must have ETAs**, even if tentative.
+- Some pages may not realistically complete by the targeted MVP date due to dependencies, but ETAs are still required for visibility.
+- As of the time of meeting, 12 WebApp-related rows in the master table are not marked as completed and do not have ETAs
+
+**Decision:**
+- PMs owning rows without ETAs will be contacted directly to update ETAs.
+- ETAs can be tentative and updated later once dependencies are clearer.
+
+---
+
+#### 2) Dependency: Requirements before Development
+- Developers raised concern that they cannot proceed without clarity on **what exactly needs to be developed**.
+- Example discussed:
+  - BA Issue **#42** — developers need clear requirements before implementation.
+- Product Managers must clearly define scope before engineers can estimate or commit timelines.
+
+**Key understanding:**
+- Developers cannot determine ETAs without finalized requirements.
+- Product Managers must clarify:
+  - Page purpose
+  - Required fields
+  - Data dependencies
+  - Expected behavior
+
+---
+
+#### 3) Old Issues vs Current MVP Issues
+- It was observed that **new volunteers are assigning themselves to older issues** such as:
+  - #66
+  - #193
+- These are legacy or outdated issues and **not part of current MVP scope**.
+- Current MVP-related issues are newer (e.g., #1168 and similar).
+
+**Decision:**
+- Old and irrelevant issues should be reviewed and closed.
+- Volunteers should focus only on issues linked to the **1.0 MVP pages**.
+
+---
+
+#### 4) New Volunteer Confusion
+- Several new volunteers reported confusion regarding:
+  - Which tasks are active
+  - Which issues to pick
+  - Where to see MVP-related work
+- Some volunteers were unable to self-assign due to access or visibility limitations.
+
+**Action:**
+- PMs to guide new volunteers toward:
+  - Master Table pages
+  - Active MVP issues only
+- Messaging to be shared in the group clarifying which issue numbers are valid for MVP.
+
+---
+
+#### 5) Backend & API Dependencies
+- UI engineers highlighted that work is blocked until APIs are integrated.
+- Backend team indicated APIs may be complete but pending final push.
+- UI engineers can start only limited work until real data contracts are confirmed.
+
+**Observation:**
+- Many WebApp issues lack a clearly assigned backend point of contact.
+- This creates uncertainty in estimating timelines.
+
+---
+
+#### 6) BA Involvement Required
+- Several issues lack BA-level clarification.
+- Without BA input, teams are unclear on:
+  - What data is required
+  - What fields should appear on pages
+  - Expected workflows (e.g., notifications, settings)
+
+**Decision:**
+- PMs to collaborate with Product Managers and BAs to create **requirement documents** in the `prod` repo.
+- Requirement docs must be hyperlinked to corresponding BA and WebApp issues.
+
+---
+
+### Action Items
+
+| Action Item | Owner |
+|---|---|
+| Identify and follow up with PMs whose master table rows lack ETAs | WebApp PMs |
+| Product Managers to clarify requirements for active MVP issues | Product Managers |
+| Create lightweight requirement docs and link them to BA/WebApp issues | PMs |
+| Review and close outdated issues (#66, #193, etc.) | PMs / Leads |
+| Share guidance message to group on selecting only current MVP issues | WebApp PM |
+| Identify backend point of contact for API-dependent issues | PMs |
+| Update master table with confirmed owners and tentative ETAs | All PMs |
 
 
 ---

@@ -33,8 +33,7 @@
 
 ## Minutes of Meeting (MoM) — WebApp Team
 
-**Date:** [Add date]  
-**Time:** [Add time + timezone]  
+
 **Facilitator:** Amaldev Kuttappan  
 **Attendees:** WebApp PMs, BAs, UI Engineers, Backend/API team members
 

@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [26 Jan 2026 — Weekly Meeting Minutes](#2026-01-26)
 - [19 Jan 2026 — Weekly Meeting Minutes](#2026-01-19)
 - [12 Jan 2026 — Weekly Meeting Minutes](#2026-01-12)
 - [15 Dec 2025 — Weekly Meeting Minutes](#2025-12-15)
@@ -23,6 +24,125 @@
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
+---
+<a id="2026-01-26"></a>
+## 2026-01-26 — Weekly Meeting Minutes
+
+**Facilitator:** Amaldev Kuttappan  
+**Attendees:** WebApp PMs, BAs, UI Engineers, Backend/API team members
+
+---
+
+### Agenda
+- Updates on **Create Help Request** dynamic category implementation
+- Progress and blockers on **Emergency Contacts**
+- Pending work on **Dashboard column order**
+- New volunteer onboarding and task-picking guidance
+- Role clarity: **Product Manager vs Project Manager vs BA**
+
+---
+
+### Key Discussions
+
+#### 1) Create Help Request — Dynamic Category Fields
+- Discussed that multiple categories (Health, Housing, Education, Elderly, etc.) require a **dynamic form** driven by metadata.
+- Approach is to render fields based on category configuration (e.g., checkbox, radio, integer, text), instead of creating separate pages per category.
+- Complexity noted: some categories may have incomplete metadata, requiring validation and fallback handling.
+- A potential plan was raised to create a separate coordination task to assign contributors across categories.
+
+**Decision:**
+- Proceed with **single reusable dynamic form component** for all categories.
+- A coordination issue will be created to organize category-level contributions.
+
+---
+
+#### 2) Housing Category — Requirement / Metadata Clarification
+- Housing category implementation depends on understanding field metadata and mappings.
+- Indicated partial category samples were shared, but full clarity is still needed.
+- It was clarified that new web pages are not required for each category; updates should occur in the dynamic framework.
+
+**Action:**
+- Share complete Housing category metadata samples and confirm expected field types and behavior.
+
+---
+
+#### 3) Conditional Fields — Personal vs Other
+- A conditional requirement was discussed: if request is **for “Other”**, additional fields should appear.
+- This is not a separate dialog-based flow, but rather **dynamic conditional rendering** within the form.
+
+**Decision:**
+- Implement conditional rendering inside the same dynamic component to avoid duplicating UI flows.
+
+---
+
+#### 4) Emergency Contacts — Current Progress & API Blockers
+- Shared progress on Emergency Contacts, using a **temporary/mocked API** to fetch location-based emergency numbers.
+- Current prototype detects location (example shown: Tennessee) and fetches emergency contacts, but this is not yet integrated into Saayam’s real APIs.
+- A key gap was identified:
+  - During **Create Help Request**, the system is not saving IP/location context.
+  - Therefore, when opening emergency contacts from a request context, location-based mapping is not consistent.
+- Working on implementing the same mock API behavior inside Saayam, but is blocked due to cloud access issues.
+- Testing support mentioned and a fallback plan to keep UI ready while real API stabilizes.
+
+**Decision:**
+- Keep Emergency Contacts UI ready with mock APIs until real APIs are available.
+- Evaluate whether location should be derived from:
+  - user profile address OR
+  - request creation context (IP / stored location)
+
+---
+
+#### 5) Dashboard — Column Order Still Pending
+- It was reiterated that the dashboard column order should match the agreed sequence:
+  - Request ID → Subject → Updated Date → Created Date → remaining columns
+- This was previously discussed (Nov/Dec) and is still not implemented.
+
+**Action:**
+- Identify the current owner and track completion of dashboard column order update.
+
+---
+
+#### 6) New Volunteer Onboarding Confusion
+- New volunteers expressed confusion about:
+  - which tasks to pick
+  - how to access the board
+  - onboarding items  (#302)
+  - how teams are organized in the Master Table
+- Volunteers were guided to:
+  - complete onboarding tasks first
+  - then select a feature/module from the **1.0 MVP Master Table**
+  - join teams (Homepage, Admin Portal, etc.) based on the master matrix
+
+**Decision:**
+- Volunteers should not wait for assignment; once access is available, they should self-assign from the board or align through the master table teams.
+
+---
+
+#### 7) Role Clarity — Product Manager vs Project Manager vs BA
+- A recurring confusion was raised regarding whom to contact for clarity:
+  - Volunteers expected “PM” to mean “manager/hiring manager” based on industry context.
+- Clarification provided:
+  - **Product Manager:** defines feature scope and expected behavior
+  - **Business Analyst:** documents requirements/data/flow
+  - **Project Manager:** tracks execution, owners, blockers, ETAs and coordination
+
+**Decision:**
+- Volunteers can continue development tasks once scoped, but requirement clarity must come from Product/BA when needed.
+
+---
+
+### Action Items
+
+| Action Item | Owner |
+|---|---|
+| Create coordination issue for category-level dynamic form implementation | WebApp PMs |
+| Share complete category metadata samples (especially Housing) | BA |
+| Implement conditional rendering for “Personal vs Other” selection | UI Engineer |
+| Resolve cloud access blockers to implement API in Saayam | |
+| Decide and document location strategy for Emergency Contacts (profile vs request context) | Product + Backend + PM |
+| Assign owner and implement Dashboard column ordering | UI Engineer / PM |
+| Post onboarding + task selection guidance for new volunteers (board + master table) | WebApp PMs |
+| Share short role clarification note (Product vs Project vs BA) | WebApp Leads |
 
 
 ---

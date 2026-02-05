@@ -1,4 +1,4 @@
-## ### REST API Integration
+## REST API Integration 
 
 We use Axios interceptor and store base URL in environment file. And all the endpoints are stored or added in the endpoints.json under services folder.
 

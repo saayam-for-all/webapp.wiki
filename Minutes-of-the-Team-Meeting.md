@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [02 Feb 2026 — Weekly Meeting Minutes](#2026-02-02)
 - [26 Jan 2026 — Weekly Meeting Minutes](#2026-01-26)
 - [19 Jan 2026 — Weekly Meeting Minutes](#2026-01-19)
 - [12 Jan 2026 — Weekly Meeting Minutes](#2026-01-12)
@@ -23,6 +24,91 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+
+---
+
+<a id="2026-02-02"></a>
+## 2026-02-02 — Weekly Meeting Minutes
+
+---
+
+### Agenda
+- Status updates on **Master Table (MVP 1.0)** tasks
+- Progress on **Ads integration** across pages
+- Updates on **News page**
+- New volunteer onboarding and task assignment support
+- Identify areas needing clearer requirements / descriptions
+
+---
+
+### Key Discussions
+
+#### 1) Ads Integration — Status & Page Coverage
+- Ads integration is being added across key pages, especially:
+  - **Homepage** (left and right side placements)
+  - **Contact Us**
+  - **News**
+- A concern was noted that some ad placements may not be appearing correctly on **mobile** yet.
+- Team discussed continuing to review live behavior and decide which placements to keep based on feedback.
+
+**Decision:**
+- Continue implementing ads on the priority pages and review mobile compatibility.
+- Gather feedback from live tests before finalizing ad placement patterns.
+
+---
+
+#### 2) News Page — Progress & Blockers
+- News page work is in progress.
+- A blocker was mentioned and may require support/clarification to proceed.
+- The team noted potential need to provide input/assistance so the work can move forward.
+
+**Action:**
+- Identify the exact News page issue/blocker and document it clearly (what is broken, expected behavior, screenshots if possible).
+
+---
+
+#### 3) Master Table Updates & Ownership Checks
+- Facilitator requested quick updates specifically tied to **Master Table MVP 1.0** work.
+- Some contributors reported uncertainty due to lack of clear requirements or missing issue descriptions.
+- It was highlighted that a few tasks still lack sufficient description, making it hard for engineers to proceed.
+
+**Decision:**
+- Issues missing clear requirements/descriptions must be updated with minimal requirement notes before assigning more engineers.
+
+---
+
+#### 4) New Volunteer Onboarding & Access
+- New members reported they are still:
+  - setting up local environment
+  - completing onboarding tasks (**#302)
+  - waiting for access/confirmation before taking a task
+- Some volunteers have reached out to leads and are awaiting assignment direction.
+
+**Action:**
+- Volunteers should complete onboarding + environment setup first.
+- Once ready, they should select tasks only from **Master Table MVP 1.0** scope (not random/old issues).
+
+---
+
+#### 5) Task Suggestions / Where Manpower Can Help
+- Dashboard-related work was referenced again:
+  - **Column order updates** (as discussed in prior meetings)
+  - Validate if the order is correct and fix if needed
+- Emergency contacts work was mentioned with possible backend dependency / unclear requirements.
+- Request Details was discussed:
+  - If user clicks a request row, details should show in request details view
+  - This depends heavily on data availability from backend/APIs
+
+**Observation:**
+- Several tasks are blocked or slowed due to unclear requirements or backend data/API availability.
+
+---
+
+#### 6) Branching, Merge, and Release Notes
+- A reminder was made that work may be completed in branches first.
+- Merge into main branch will be aligned with release timing.
+
 
 ---
 <a id="2026-01-26"></a>

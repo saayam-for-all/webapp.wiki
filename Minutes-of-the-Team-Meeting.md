@@ -25,6 +25,80 @@
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
+---
+# 2026-02-09 — Weekly Meeting Minutes
+
+---
+
+## Attendees
+Preyashi Kothwala, Amal, Priyanka, Archi, Chanukya Bharat, Anu, Piyush Japtag, Jaymin Shah, Rashmi, Priya Medankar, Poulomi Dey, Vaishnavi, Meghna
+
+---
+
+## Agenda
+- New team member onboarding and introductions
+- Status updates on assigned tasks
+- Progress on **Master Table MVP 1.0**–related work
+- Identify collaboration needs and coordination gaps
+
+---
+
+## Key Discussions
+
+### 1) Team Onboarding & New Members
+- **Priyanka**, **Archi**, and **Chanukya Bharat** officially joined the team.
+- Initial onboarding completed and task allocations discussed.
+
+**Observation**
+- New members may require continued guidance on task scope and ownership.
+
+---
+
+### 2) Task Status Updates
+
+- **Piyush Japtag**
+  - Continuing work on **Task 65**
+  - Discussion completed and work is progressing
+
+- **Anu**
+  - Assigned **Task 302**
+  - Work scheduled to begin this week
+
+- **Jaymin Shah**
+  - Actively working on **Task 302**
+  - Signed **Issue 186**
+  - Progressing on the **dashboard page**
+
+- **Rashmi & Jaymin Shah**
+  - Planned collaboration on **Master Table MVP task**
+
+- **Priya Medankar**
+  - Completed first task
+  - Currently working on **Task 1161**
+
+- **Poulomi Dey**
+  - Working on **LinkedIn link integration issue**
+
+- **Vaishnavi**
+  - Completed **header page**
+  - Working on **translation page** for **Task 1217**
+
+- **Meghna**
+  - Needs coordination and clarification regarding previous assignment
+
+---
+
+## Decisions
+- Continue progressing on assigned tasks within **Master Table MVP 1.0 scope**
+- Encourage collaboration where task ownership overlaps
+
+---
+
+## Actions
+- **Anu** to begin work on Task 302 this week
+- **Rashmi & Jaymin Shah** to align on Master Table MVP task ownership
+- **Meghna** to sync with leads for clarity on previous assignment and next steps
+- Team to support new members with task context and requirements as needed
 
 ---
 

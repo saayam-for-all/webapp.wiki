@@ -31,7 +31,7 @@
 ## 2026-02-09 — Weekly Meeting Minutes
 
 ---
-
+**Facilitator:** Amaldev Kuttappan, Ritish Dahivalkar, Abdullah Khan
 ## Attendees
 Preyashi Kothwala, Amal, Priyanka, Archi, Chanukya Bharat, Anu, Piyush Japtag, Jaymin Shah, Rashmi, Priya Medankar, Poulomi Dey, Vaishnavi, Meghna
 

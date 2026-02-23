@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [23 Feb 2026 — Weekly Meeting Minutes](#2026-02-23)
 - [09 Feb 2026 — Weekly Meeting Minutes](#2026-02-09)
 - [02 Feb 2026 — Weekly Meeting Minutes](#2026-02-02)
 - [26 Jan 2026 — Weekly Meeting Minutes](#2026-01-26)
@@ -25,6 +26,65 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+---
+
+<a id="2026-02-23"></a>
+## 2026-02-23 — Weekly Meeting Minutes
+
+---
+
+## Agenda
+- Status of release roadmap (0.9 Release)
+- In the News page updates
+- Search functionality and API dependencies
+- Help Request feature progress
+- Task updates and PR status
+- New volunteer onboarding and task allocation
+
+---
+
+## Key Discussions
+
+### 1) Search Functionality & UI Updates
+- Search bar sizing adjustments completed.
+- Search behavior should mimic Google-style UX where applicable.
+- Search currently requires API support from backend.
+- Login-based search functionality not part of current production release.
+- UI updates made including navbar icon removals.
+- Labels added to specific sections.
+
+**Observation**
+- Search functionality will be deferred due to backend API limitations.
+- Release will proceed without login-based search.
+
+---
+
+### 2) Help Request Feature (Create / Display / Edit)
+- Additional fields need to be displayed in Help Request.
+- Work delayed due to backend API not functioning.
+- Plan to create mock API temporarily to unblock frontend work.
+- Category APIs exist but not functioning properly.
+- Some APIs from Jai may be reusable.
+- Delete functionality for Issue 1224 currently being integrated.
+- UI integration with delete logic ongoing.
+
+---
+
+### 3) In the News Page
+- Styling inconsistencies identified in footer lines compared to other pages.
+- UI should match formatting of “Our Mission” page.
+- Minor design alignment required before release.
+- In the News page targeted for 0.9 release.
+
+---
+
+### 4) Task Updates & PR Status
+
+- **Anos**
+  - Completed Task 302.
+  - Requested guidance for next assignment.
+  - Advised to self-assign fr
 
 ---
 <a id="2026-02-09"></a>

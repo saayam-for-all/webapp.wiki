@@ -79,12 +79,12 @@
 
 ---
 
-### 4) Task Updates & PR Status
+### 4) 0.9 Status
 
-- **Anos**
-  - Completed Task 302.
-  - Requested guidance for next assignment.
-  - Advised to self-assign fr
+- In the news page to be released next
+- Search functionality pending - waiting on login side to be released
+- Ads, our top priority has been added to the site
+  
 
 ---
 <a id="2026-02-09"></a>

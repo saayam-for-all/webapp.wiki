@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [02 Mar 2026 — Weekly Meeting Minutes](#2026-03-02)
 - [23 Feb 2026 — Weekly Meeting Minutes](#2026-02-23)
 - [09 Feb 2026 — Weekly Meeting Minutes](#2026-02-09)
 - [02 Feb 2026 — Weekly Meeting Minutes](#2026-02-02)
@@ -27,6 +28,153 @@
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
+---
+<a id="2026-03-02"></a>
+## 2026-03-02 — Weekly Meeting Minutes
+
+---
+
+## Attendees
+Amal Kuttappan, Lohitha Saripalli, Abdullah Khan, Ritish Dahivalkar, Anusha Jeevan, Archi Agarwal, Jaymin, Krithika Shanmugam, Meghana Bonthu, Priyanka Wani, Rashmi Bilaskar, Rashmi Purandare, Ritika Munibabu, Rupa Sree Guttikonda, Sathiyashivani Sathish, Shridhar Vilas Shinde, Soham Moghe, Srirama Murthy Chellu, Vaishnavi Mallagundla, Venkata Sai Aditya Nischal Dasari, Yashvi Navadia
+
+---
+
+## Agenda
+- Volunteer Step 3 (Skills Selection) implementation discussion
+- Test branch vs Dev branch alignment
+- Help Request & Category API updates
+- Task updates and PR reviews
+- New volunteer onboarding and task allocation
+- UI fixes and release cleanup items
+
+---
+
+## Key Discussions
+
+### 1) Volunteer Step 3 – Skills & Categories
+
+- Differences observed between **Dev branch** and **Test branch** behavior.
+- Test branch contains latest API updates including 3-level category structure.
+- Dev branch outdated and causing inconsistencies.
+- Volunteers instructed to use **Test branch** as source of truth.
+
+**UI/UX Discussion:**
+- Replacing “Select All” button with selecting main category to auto-select subcategories.
+- Need removal option for selective deselection.
+- Mandatory selection of at least one subcategory per main category.
+- Desktop layout can remain horizontal.
+- Mobile layout should support stacked/tree structure due to limited width.
+
+**Decision:**
+- Use Test branch codebase.
+- Main category checkbox should auto-select subcategories.
+- Maintain flexibility for mobile layout adaptation.
+
+---
+
+### 2) Category APIs & Metadata
+
+- Latest JSON link for health categories and metadata shared.
+- Some APIs not functioning properly.
+- Mocking or temporary storage being used in some areas.
+- Labels and fields to be dynamically rendered.
+- English key strings to be finalized first before translations.
+
+**Action:**
+- Continue rendering labels dynamically.
+- Add translation keys (English first).
+- Use latest API metadata from Test branch.
+
+---
+
+### 3) Issue 1224 – Request Details & Comment Enhancements
+
+Work completed or in progress:
+- Delete confirmation modal added (with reason input).
+- Change Volunteer dialog implementation.
+- Comment tab enhancements (dynamic height adjustments).
+- UI restoration required after accidental element removal.
+- White space issue identified in Comment tab and Login page.
+
+**Decision:**
+- Raise separate PRs for each incremental change.
+- Avoid assigning multiple major tasks simultaneously.
+- Resolve merge conflicts carefully, create new branch if necessary.
+
+---
+
+### 4) Breadcrumbs & Profile Skills Section
+
+- New issue created for implementing breadcrumbs for navigation.
+- Only one developer assigned initially.
+- Encouraged collaboration due to overlap with Profile → Skills tab.
+- Volunteers allowed to create related issues under proper category.
+
+**Action:**
+- Developers may collaborate by self-assigning.
+- Create separate issue if working on closely related UI area.
+
+---
+
+### 5) New Volunteer Onboarding
+
+Multiple new volunteers joined:
+- Completed Task 302 (Beginner Task).
+- Awaiting GitHub access.
+- Advised to:
+  - Use Project Tracker board.
+  - Self-assign tasks from To-Do or In-Progress (where slots available).
+  - Message lead if task capacity is full.
+
+Reminder:
+- Format display names as “FirstName LastName” in calls and chats.
+
+---
+
+### 6) Additional Task Updates
+
+- Issue 918 – Removing console logs (in progress).
+- Issue 1203 – UI fix for availability delete button completed.
+- Issue 1223 – Create Help Request (in progress).
+- Issue 1233 – Additional Create Help Request updates started.
+- Voice Recording (1054) partially complete, pending Google Speech API renewal.
+- In the News translation work ongoing.
+- Zoom integration issue under review due to unclear ownership.
+
+---
+
+## Observations
+
+- Several tasks blocked due to API limitations.
+- Some issues fully assigned limiting new contributors.
+- Test branch now primary reference branch.
+- Need better coordination before self-assigning multiple issues.
+
+---
+
+## Decisions
+
+- Standardize work on Test branch.
+- Raise separate PRs for every change.
+- Encourage collaboration for complex UI sections.
+- Use mock APIs where backend unavailable.
+- Prioritize cleanup issues before taking new feature tasks.
+
+---
+
+## Actions
+
+- Volunteers to pull latest Test branch before continuing work.
+- Developers to finalize dynamic label rendering and translation keys.
+- Restore UI components removed during delete modal integration.
+- Renew Google Speech API subscription for voice recording feature.
+- Leads to monitor task assignment capacity.
+- New joiners to complete Task 302 before self-assigning.
+
+---
+
+## Next Meeting
+Wednesday – Daily Standup
 ---
 
 <a id="2026-02-23"></a>

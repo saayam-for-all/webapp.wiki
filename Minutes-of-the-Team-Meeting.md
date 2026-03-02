@@ -39,26 +39,13 @@ Amal Kuttappan, Lohitha Saripalli, Abdullah Khan, Ritish Dahivalkar, Anusha Jeev
 
 ---
 
-## Agenda
-- Volunteer Step 3 (Skills Selection) implementation discussion
-- Test branch vs Dev branch alignment
-- Help Request & Category API updates
-- Task updates and PR reviews
-- New volunteer onboarding and task allocation
-- UI fixes and release cleanup items
-
----
-
 ## Key Discussions
 
 ### 1) Volunteer Step 3 – Skills & Categories
-
-- Differences observed between **Dev branch** and **Test branch** behavior.
 - Test branch contains latest API updates including 3-level category structure.
 - Dev branch outdated and causing inconsistencies.
-- Volunteers instructed to use **Test branch** as source of truth.
 
-**UI/UX Discussion:**
+**Promote to Volunteer Skills Section Page - Soham Moghe walked through line of thought**
 - Replacing “Select All” button with selecting main category to auto-select subcategories.
 - Need removal option for selective deselection.
 - Mandatory selection of at least one subcategory per main category.
@@ -74,7 +61,7 @@ Amal Kuttappan, Lohitha Saripalli, Abdullah Khan, Ritish Dahivalkar, Anusha Jeev
 
 ### 2) Category APIs & Metadata
 
-- Latest JSON link for health categories and metadata shared.
+- Latest JSON link for health categories and metadata shared by Rashmi.
 - Some APIs not functioning properly.
 - Mocking or temporary storage being used in some areas.
 - Labels and fields to be dynamically rendered.

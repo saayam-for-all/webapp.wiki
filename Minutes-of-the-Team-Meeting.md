@@ -173,10 +173,6 @@ Reminder:
 
 ---
 
-## Next Meeting
-Wednesday – Daily Standup
----
-
 <a id="2026-02-23"></a>
 ## 2026-02-23 — Weekly Meeting Minutes
 

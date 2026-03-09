@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [09 Mar 2026 — Weekly Meeting Minutes](#2026-03-09)
 - [02 Mar 2026 — Weekly Meeting Minutes](#2026-03-02)
 - [23 Feb 2026 — Weekly Meeting Minutes](#2026-02-23)
 - [09 Feb 2026 — Weekly Meeting Minutes](#2026-02-09)
@@ -27,6 +28,165 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+---
+
+<a id="2026-03-09"></a>
+## 2026-03-09 — Weekly Meeting Minutes
+
+---
+
+## Attendees
+Amal Kuttappan, Neha Shashikumar, Ritish Dahivalkar, Rudra Sai Nag Aleti, Venkata Sai Aditya Nischal Dasari, Isha Kikani, Meghana Bonthu, Meghana Koramutla Ramesh, Preyashi Kothwala, Priyanka Wani, Rashmi Bilaskar, Rashmi Purandare, Rupa Sree Guttikonda
+
+---
+
+## Agenda
+- Task updates across dashboard, profile, translations, and help request features
+- PR status and branch handling guidance
+- Review of API-related blockers
+- New volunteer onboarding and task allocation
+- Follow-up on standardized error messaging
+
+---
+
+## Key Discussions
+
+### 1) Console Log Cleanup & Dashboard Fixes
+- **Priyanka** worked on **Issue 918** to remove console logs.
+- She implemented a dev-only logger and raised a PR.
+- Based on feedback, the next step is to update build configuration so console statements are automatically dropped in production.
+
+- Additional dashboard-related fixes were discussed:
+  - Entire beneficiary request row should be clickable, not just the request ID
+  - Managed status edit visibility needs correction
+- These changes are being handled under dashboard-related work.
+
+**Action:**
+- Update build configuration for production-safe console removal.
+- Continue dashboard UX fixes for clickability and managed status behavior.
+
+---
+
+### 2) Profile Skills Translation & Display
+- Work on **Issue 1295** is in progress.
+- Translation for profile skills formatting was completed and a PR was raised.
+- Feedback was incorporated.
+- A concern was noted that the profile skills tab is still pulling older API data, which does not match the newer Create Help Request flow.
+- Current focus should remain on **display behavior** rather than save functionality, since the supporting API is not yet available.
+
+**Decision:**
+- Continue improving how skills are displayed in profile.
+- Defer full save/edit behavior until updated volunteer API support is available.
+
+---
+
+### 3) Breadcrumbs Feature
+- **Rudra Sai** is working on **Issue 1268** for breadcrumbs.
+- Breadcrumbs were implemented based on task requirements.
+- Test cases were added to maintain coverage.
+- Feedback identified alignment problems caused by left-margin spacing and some UI overlap issues in the volunteer wizard and dashboard.
+
+**Action:**
+- Refine breadcrumb alignment and resolve related UI spacing issues this week.
+
+---
+
+### 4) Layout / Ad Spacing Impact on Login and Signup
+- **Venkata Sai Aditya** worked on **Issue 1278** related to unnecessary space between the navigation bar and login section.
+- Temporary fix was implemented and merged.
+- Root cause appears to be ad containers affecting responsive layout on pages with limited vertical space.
+- Ads are currently disabled on local/test in some cases, but production layout still needs a long-term solution.
+
+**Observation:**
+- The current fix addresses the symptom temporarily.
+- A separate task will be needed to properly handle ad-driven layout distortion across pages.
+
+---
+
+### 5) In the News Page Translation
+- Translation work for the **In the News** page in Spanish was completed.
+- A PR was raised, though some checks were failing.
+- Task is otherwise complete pending PR validation.
+
+---
+
+### 6) Issue 1224 and Related Request Details Work
+Updates on Issue 1224 and associated items:
+
+- A contributor completed comments and search tab updates and is preparing to take a new task.
+- **Rupa Sree Guttikonda** re-implemented delete request functionality and raised a PR.
+- Guidance was given to raise PRs against **Test branch**, not Main branch, since Main is treated as the release branch.
+- **Vaishnavi** completed the first part of **Task 1233**, covering translations for subcategories in the Help Request form, and will continue the second part.
+
+**Decision:**
+- Contributors should continue branching from and raising PRs to **Test branch** for active development.
+
+---
+
+### 7) Issue 1203 Completion
+- **Sathiyashivani** completed **Issue 1203**, related to delete row functionality.
+- Task was completed shortly before the meeting.
+
+---
+
+### 8) Help Request Additional Fields & API Blockers
+- A failed Create Help Request test was discussed where the form failed without a clear reason shown to the user.
+- The issue is tied to backend limitations.
+- Current API supports only the basic fields implemented earlier.
+- Newly added additional fields are not yet supported by API/database layers.
+
+**Observation:**
+- Frontend behavior is partially implemented, but backend support is incomplete.
+- This is causing failed submissions without sufficiently clear user feedback.
+
+---
+
+### 9) Error Messages Standardization
+- The team discussed the need for clear error or warning messages when Help Request creation fails.
+- Existing work under **Task 881** covers standardized informational and error messages, including mappings of error codes and translations.
+- Most of that work was completed earlier, but any newly introduced error conditions may still need to be added.
+
+**Action:**
+- Revisit Task 881 and confirm whether new backend/API failure cases are covered by current standardized error messaging.
+
+---
+
+### 10) New Volunteer Onboarding
+- A new volunteer joined and asked about getting started.
+- Guidance provided:
+  - Complete **Task 302** first
+  - Use the project tracker to find open issues
+  - Self-assign where slots are available
+  - Reach out if task availability is unclear
+
+**Decision:**
+- All new volunteers should complete Task 302 before taking regular issues.
+
+---
+
+## Decisions
+- Continue profile skills work with focus on display only until volunteer API support is ready.
+- Use **Test branch** for active development PRs.
+- Treat the current login/signup spacing fix as temporary and create a dedicated follow-up for ad layout behavior.
+- Recheck standardized error messaging coverage for new Help Request failure scenarios.
+- Require new volunteers to complete **Task 302** before self-assigning other tasks.
+
+---
+
+## Actions
+- **Priyanka** to update build config for automatic production console removal.
+- **Rudra Sai** to fix breadcrumb alignment and UI overlap issues.
+- Team to create a dedicated follow-up task for ad-related layout spacing issues.
+- **Rupa** to resubmit PR against Test branch.
+- **Vaishnavi** to continue second part of Task 1233.
+- Team to review Help Request failure messaging and align with Task 881 coverage.
+- New volunteers to complete Task 302 and then use the tracker for task selection.
+
+---
+
+## Next Meeting
+Wednesday — Scrum Call
 
 ---
 <a id="2026-03-02"></a>

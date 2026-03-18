@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [16 Mar 2026 — Weekly Meeting Minutes](#2026-03-16)
 - [09 Mar 2026 — Weekly Meeting Minutes](#2026-03-09)
 - [02 Mar 2026 — Weekly Meeting Minutes](#2026-03-02)
 - [23 Feb 2026 — Weekly Meeting Minutes](#2026-02-23)
@@ -28,6 +29,139 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+
+---
+
+<a id="2026-03-16"></a>
+## 2026-03-16 — Weekly Meeting Minutes
+
+---
+# WebApp Team Meeting – Minutes of Meeting (MoM)
+
+**Date:** March 16, 2026  
+**Time:** 8:30 PM IST / 11:00 AM EST  
+**Facilitator:** Amaldev Nellayil  
+
+---
+
+## Agenda
+1. Task progress updates
+2. Volunteer Wizard updates
+3. Layout / Ads spacing issue discussion
+4. Developer onboarding
+5. PM onboarding
+6. Developer activity validation
+
+---
+
+## Task Updates
+
+### Volunteer Wizard – Skills Section
+**Demo:** Soham Moghe
+
+**Updates**
+- Skills section updated using the latest `test` branch implementation.
+- Main categories now appear first.
+- Nested categories expand dynamically.
+- Only leaf-level categories can be selected.
+- Multiple nested category levels supported.
+
+**Pending**
+- Layout currently consumes large vertical space.
+- UI improvements required for usability.
+- Further testing required.
+
+---
+
+### Wizard Issue Closure
+
+The earlier **Volunteer Wizard issue** was closed with the following updates:
+
+| Item | Status |
+|-----|-----|
+| Wizard header "Become a Volunteer" | Fixed |
+| Next button disabled until skill selection | Fixed |
+| Delete option removed for first availability row | Fixed |
+| Skills translation labels | Moved to Issue #1295 |
+
+Issue **#1295** will address translation of skill category labels using the `useTranslation` hook for all **12 supported languages**.
+
+---
+
+### Issue #1278 – Layout / Ads Spacing
+**Owner:** Venkata Sai Aditya
+
+**Observation**
+- Layout renders left and right advertisement panels even on short pages (Login / Signup).
+- This causes empty vertical space.
+
+**Current Work**
+- Investigating conditional rendering of ad panels.
+- Reviewing layout-level restrictions for pages where ads should not appear.
+
+---
+
+### Issue Coordination
+Developers working on overlapping tasks were advised to coordinate with contributors where PRs have already been merged to avoid duplication of work.
+
+---
+
+## Developer Onboarding
+
+### New Volunteer
+
+A new volunteer joined the meeting and required clarification regarding:
+
+- GitHub repository access
+- locating the project tracker
+- how to start contributing
+- timesheet process
+
+**Guidance Provided**
+- Complete **Issue #302** (beginner task).
+- Use the project tracker to self-assign open tasks.
+- Join Slack channels for communication.
+- Submit weekly timesheets through HR form.
+
+---
+
+## PM Onboarding
+
+A new PM joined the WebApp team.
+
+**Overview Provided**
+- Tracking tasks in the project tracker
+- Facilitating weekly WebApp meetings
+- Preparing and publishing MoM
+- Reporting updates to Lead PM
+- Coordinating developer queries and blockers
+
+---
+
+## Communication Update
+
+- WhatsApp developer group has reached its capacity.
+- Team communication is gradually transitioning to **Slack**.
+- Important updates will be mirrored across platforms during the transition.
+
+---
+
+## Key Observations
+
+- Meeting attendance was lower than usual due to prior scheduling conflicts.
+- Some contributors complete tasks without updating issues, which affects tracking.
+- Process improvements are being introduced to improve developer activity tracking and issue ownership.
+
+---
+
+## Next Steps
+
+- Continue improvements for the Volunteer Wizard skills section.
+- Resolve layout spacing issue related to ad panels.
+- Monitor responses from developers tagged for task updates.
+- Complete onboarding of new contributors and PM.
+
 
 ---
 

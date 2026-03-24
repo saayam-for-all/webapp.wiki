@@ -60,11 +60,8 @@
 ---
 
 **Blockers:**  
-- Backend permission error (`AccessDeniedException - GetParameter`)  
-  (Resolution: BackendTeam to validate permissions and API access by this week)  
-
-- Collaborator page runtime error  
-  (Resolution:  Assigned Dev to debug and sync with Rashmi by next update)  
+- Task #1322
+  Kritthika received an error on collaborators page - Tagging Rashmi on the issue to find resolution - will update by next meeting
 
 - Task ownership confusion due to multiple assignees  
   (Resolution: PMTeam to enforce commenting + scope definition by this week)  
@@ -75,9 +72,8 @@
 
 - VenkataSai - Complete ads conditional rendering logic by this week  
 - ArchiAgrawal - Raise corrected PR from test branch by next update  
-- @DevTeam - Replace local storage with API for skills integration by upcoming sprint  
+- DevTeam - Replace local storage with API for skills integration by upcoming sprint  
 - PMTeam - Enforce issue ownership (comment + scope before work) immediately  
-- BackendTeam - Resolve permission issue and validate API access by this week  
 - NewContributors - Complete Task #302 and begin task assignment  
 ---
 

@@ -44,15 +44,17 @@
 
 **Completed:**  
 - [Task #302] Beginner onboarding guidance provided to new contributors
-- [Task #1224] Previous PR correction initiated and branch alignment fix started (Owner: @ArchiAgrawal)  
+- [Task #1203] Items 1,2,4 are fixed. And for item 3 there is separate task #1295
 
 ---
 
 **In Progress:**  
-- [Task #1295] Skills translation using i18n across Profile & Wizard (ETA: Ongoing)  
+- [Task #1295] Skills translation using i18n across Profile & Wizard (ETA: Ongoing) 
+- [Task #1175] Waiting on Spaitial API team for updated API (ETA: Ongoing) 
 - [Task #1278] Ads conditional rendering for login/signup pages (ETA: This week)  
 - [Task #1150] News page layout modifications (ETA: Ongoing)  
-- [Task #Collaborator Page] Homepage collaborator section development & translation (ETA: Ongoing)  
+- Homepage collaborator section development & translation (ETA: Ongoing)  
+- [Task #1054] currently work on voice integration for create help request (Soham Moghe) (ETA: March 26th)  
 - [Task #1323] New issue picked by contributor - pending scope clarification (ETA: TBD)  
 
 ---

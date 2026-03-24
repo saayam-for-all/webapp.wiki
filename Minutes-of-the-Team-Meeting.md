@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [23 Mar 2026 — Weekly Meeting Minutes](#2026-03-23)
 - [16 Mar 2026 — Weekly Meeting Minutes](#2026-03-16)
 - [09 Mar 2026 — Weekly Meeting Minutes](#2026-03-09)
 - [02 Mar 2026 — Weekly Meeting Minutes](#2026-03-02)
@@ -30,7 +31,52 @@
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
+---
 
+<a id="2026-03-23"></a>
+## 2026-03-23 — Weekly Meeting Minutes
+---
+**Meeting Minutes - WebApp - March 23, 2026**
+
+**Lead Name:** Amaldev Nellayil  
+
+---
+
+**Completed:**  
+- [Task #302] Beginner onboarding guidance provided to new contributors
+- [Task #1224] Previous PR correction initiated and branch alignment fix started (Owner: @ArchiAgrawal)  
+
+---
+
+**In Progress:**  
+- [Task #1295] Skills translation using i18n across Profile & Wizard (ETA: Ongoing)  
+- [Task #1278] Ads conditional rendering for login/signup pages (ETA: This week)  
+- [Task #1150] News page layout modifications (ETA: Ongoing)  
+- [Task #Collaborator Page] Homepage collaborator section development & translation (ETA: Ongoing)  
+- [Task #1323] New issue picked by contributor - pending scope clarification (ETA: TBD)  
+
+---
+
+**Blockers:**  
+- Backend permission error (`AccessDeniedException - GetParameter`)  
+  (Resolution: BackendTeam to validate permissions and API access by this week)  
+
+- Collaborator page runtime error  
+  (Resolution:  Assigned Dev to debug and sync with Rashmi by next update)  
+
+- Task ownership confusion due to multiple assignees  
+  (Resolution: PMTeam to enforce commenting + scope definition by this week)  
+
+---
+
+**Action Items:**  
+
+- VenkataSai - Complete ads conditional rendering logic by this week  
+- ArchiAgrawal - Raise corrected PR from test branch by next update  
+- @DevTeam - Replace local storage with API for skills integration by upcoming sprint  
+- PMTeam - Enforce issue ownership (comment + scope before work) immediately  
+- BackendTeam - Resolve permission issue and validate API access by this week  
+- NewContributors - Complete Task #302 and begin task assignment  
 ---
 
 <a id="2026-03-16"></a>

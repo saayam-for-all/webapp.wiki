@@ -84,7 +84,6 @@
 # WebApp Team Meeting – Minutes of Meeting (MoM)
 
 **Date:** March 16, 2026  
-**Time:** 8:30 PM IST / 11:00 AM EST  
 **Facilitator:** Amaldev Nellayil  
 
 ---

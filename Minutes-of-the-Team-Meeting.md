@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [30 Mar 2026 — Weekly Meeting Minutes](#2026-03-30)
 - [23 Mar 2026 — Weekly Meeting Minutes](#2026-03-23)
 - [16 Mar 2026 — Weekly Meeting Minutes](#2026-03-16)
 - [09 Mar 2026 — Weekly Meeting Minutes](#2026-03-09)
@@ -31,6 +32,44 @@
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
+
+---
+
+<a id="2026-03-30"></a>
+## 2026-03-30 — Weekly Meeting Minutes
+
+---
+
+**Meeting Minutes - WebApp - March 30, 2026**
+
+**Lead Name:** Udbhav Bhargava
+
+**Completed:**
+- [Task #302] Self-assignment onboarding completed by new contributor  
+- [Task - Translation Setup] Hardcoded text replaced with translation keys and merged into test branch  
+
+**In Progress:**
+- [Task #1341] Profile-related updates in progress (Owner: VenkataSai) (ETA: Tomorrow)  
+- [Task - Unit Testing] Onboarding API unit test cases in progress (ETA: End of day / Tomorrow)  
+- [Task - Translations] Multi-language translation work across news and other pages (ETA: Ongoing)  
+- [Task - Namespace Setup] Translation namespace creation for structured language support (ETA: Ongoing)  
+- [Task #1323] Google Ads spacing issue affecting login/signup pages (ETA: Ongoing)  
+- [Task #1150] Bengali and Chinese translations in progress (ETA: Ongoing)  
+
+**Blockers:**
+- Password visibility issue in login/signup forms identified (security concern)  
+  (Resolution: To be raised as a formal issue and assigned for fix)  
+
+- Task assignment overlap on Google Ads issue (#1323)  
+  (Resolution: Contributors advised to coordinate and pick alternative tasks)  
+
+**Action Items:**
+- Developers → Pick open issues (#54 Login Page, #1342 Request Details Page) and update progress on Slack  
+- VenkataSai → Complete Task #1341 by tomorrow  
+- Aastha → Raise issue for login/signup security vulnerability  
+- Translation Team → Set up namespace and standardize English keys for all languages  
+- Rashmi / Team → Share task sheet links and ensure visibility across groups  
+- New Contributors → Review codebase, work on test branch, and self-assign tasks  
 ---
 
 <a id="2026-03-23"></a>

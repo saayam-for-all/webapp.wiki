@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [04 Apr 2026 — Weekly Meeting Minutes](#2026-04-06)
 - [30 Mar 2026 — Weekly Meeting Minutes](#2026-03-30)
 - [23 Mar 2026 — Weekly Meeting Minutes](#2026-03-23)
 - [16 Mar 2026 — Weekly Meeting Minutes](#2026-03-16)
@@ -33,6 +34,56 @@
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
 
+
+
+
+<a id="2026-04-06"></a>
+## 2026-04-06 — Weekly Meeting Minutes
+
+---
+# Meeting Minutes - WebApp - April 6, 2026
+
+**Lead Name:** Udbhav Bhargava
+
+---
+
+## Completed
+
+- [Task #1342] Request page enhancements including textbox and “find by name” feature implemented, tested, and PR raised  
+- [Task - Executive Profile] Profile creation and translation added; deployed to production (partial translations completed)  
+
+---
+
+## In Progress
+
+- [Task #1380] Organization detail page and help text creation (ETA: Ongoing)  
+- [Task #918] Accessibility improvements for website (ETA: Ongoing)  
+- [Task #1379] Spring translation integration with i18n (ETA: Ongoing)  
+- [Task - Dynamic Fields Integration] Backend API adjustments and frontend handling in progress (ETA: Ongoing)  
+- [Task - Translations] Multi-language validation across 12 languages for profile and news pages (ETA: Ongoing)  
+- [Task - Chinese Translation] News page translation nearing completion (ETA: Today)  
+
+---
+
+## Blockers
+
+- Dynamic fields dependent on API updates  
+  - **Resolution:** Await API changes; continue frontend prep in parallel  
+
+- Unclear ownership on some issues (e.g., accessibility task #918)  
+  - **Resolution:** Contributors to comment on issue and self-identify ownership  
+
+- Validation messaging inconsistency across UI  
+  - **Resolution:** Standardize minimal error messaging and avoid excessive display on UI  
+
+---
+
+## Action Items
+
+- **Translation Team:** Complete remaining language coverage and ensure consistency across pages  
+- **Dev Team:** Align validation messaging approach and avoid overloading UI with errors  
+- **Rashmi / PM Team:** Share available MVP tasks and assign contributors where needed  
+- **New Contributors:** Comment on issues before starting and coordinate via Slack/PM 
 ---
 
 <a id="2026-03-30"></a>

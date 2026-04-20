@@ -2,7 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
-- [04 Apr 2026 — Weekly Meeting Minutes](#2026-04-06)
+- [06 Apr 2026 — Weekly Meeting Minutes](#2026-04-06)
 - [30 Mar 2026 — Weekly Meeting Minutes](#2026-03-30)
 - [23 Mar 2026 — Weekly Meeting Minutes](#2026-03-23)
 - [16 Mar 2026 — Weekly Meeting Minutes](#2026-03-16)

@@ -2,6 +2,8 @@
 <a id="top"></a>
 
 ## Quick Links
+- [20 Apr 2026 — Weekly Meeting Minutes](#2026-04-20)
+- [13 Apr 2026 — Weekly Meeting Minutes](#2026-04-13)
 - [06 Apr 2026 — Weekly Meeting Minutes](#2026-04-06)
 - [30 Mar 2026 — Weekly Meeting Minutes](#2026-03-30)
 - [23 Mar 2026 — Weekly Meeting Minutes](#2026-03-23)
@@ -34,8 +36,179 @@
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
 
+<a id="2026-04-20"></a>
+## 2026-04-20 — Weekly Meeting Minutes
 
+---
+# Minutes of Meeting (MoM)
 
+**Date:** April 20, 2026  
+**Attendees:** Engineering Team (Frontend, Backend, Microservices, PMs)
+
+---
+
+## Key Discussion Points
+
+### Login and Profile Integration
+- API will be triggered immediately upon user login to fetch profile and identity data.
+- System should support external identity providers such as Facebook.
+- A database field is required to identify the authentication provider.
+- Implementation team to ensure data consistency across systems.
+
+---
+
+### Profile Data Requirements
+- Mandatory fields before creating any request:
+  - First Name
+  - Last Name
+  - Email
+  - Phone Number
+  - Country
+- Country dropdown needs to be enabled and expanded.
+- Phone number to be made mandatory.
+
+---
+
+### API and Microservices Dependencies
+- Current setup uses GET and POST APIs but lacks microservice consistency.
+- Required APIs:
+  - GET API to fetch uploaded documents
+  - PUT API to update documents
+- Missing APIs are blocking progress and need escalation.
+- Business Analysts to coordinate and resolve API gaps.
+
+---
+
+### Document Upload and Management
+- Current issue: Documents uploaded during onboarding cannot be modified later.
+- Required enhancements:
+  - Display previously uploaded document with view or download option
+  - Allow uploading a new document
+  - Retain old document until new document is verified
+  - Replace old document only after validation
+
+---
+
+### Validation and Verification Flow
+- Manual verification required for document updates.
+- New document to be stored alongside the old document temporarily.
+- Old document replaced only after successful verification.
+- Success message to inform user that the new document will replace the old one after verification.
+
+---
+
+### Future Enhancements (Post MVP 1.2)
+- Track document expiration date in the database.
+- Notify users before document expiry.
+- Add UI prompts for expiring documents.
+- These are low priority and not part of MVP 1.2.
+
+---
+
+### UI Updates
+- Identity Document Page should:
+  - Display existing document details
+  - Allow document download or viewing
+  - Provide option to upload a replacement document
+- UI changes required for clarity and usability.
+
+---
+
+### Volunteer Dashboard Enhancements
+- Add a new tab: Volunteers
+- Purpose:
+  - Display users pending verification or promotion
+  - Show cases where document updates require review
+- Admin flow:
+  - Review old and new documents
+  - Approve replacement after validation
+
+---
+
+### File Storage and System Design
+- All documents to be stored in AWS S3.
+- Retrieval through APIs similar to profile picture flow.
+- Reuse existing file upload logic for document uploads.
+- Support multiple file uploads where required.
+
+---
+
+### Implementation Approach
+- Follow existing patterns such as profile picture upload.
+- Reuse logic across modules for efficiency.
+- Standardize file upload and retrieval across all use cases.
+
+---
+
+## Action Items
+
+| Owner | Task |
+|------|------|
+| Rashmi | Track UI changes and missing APIs; coordinate with teams |
+| Virat Sharma | Update requirement document with document handling flow |
+| P. Krishna | Ensure Business Analysts respond to blockers |
+| Pavithra Mohankumar | Follow up on API and microservice gaps |
+| Soraj Alluri and Team | Implement file upload, storage, and retrieval via S3 |
+| BA Team | Coordinate implementation across file-related use cases |
+| Development Team | Ensure consistency in authentication and data handling |
+
+---
+
+## Risks and Blockers
+- Missing APIs from microservices team
+- Delayed responses from API owners
+- Inconsistent implementation across modules
+
+---
+
+Advanced features such as notifications and expiry tracking will be handled in future releases.
+
+---
+
+<a id="2026-04-13"></a>
+## 2026-04-13 — Weekly Meeting Minutes
+
+---
+Meeting Minutes - WebApp - April 13, 2026
+
+Lead Name: Amaldev Kuttappan
+
+Completed:
+
+[Task #1340] Critical issue resolved and merged  
+[Task #1150] News page translations completed  
+[Task #1341] Profile translations completed  
+
+In Progress:
+
+[Task #918] Accessibility improvements (ETA: Ongoing)  
+[Task #1379] Translation validation for priority/status fields across pages (ETA: Ongoing)  
+[Task - Profile Preferences] Frontend work mostly done; awaiting API integration (ETA: Ongoing)  
+[Task #1323] Google Ads spacing issue being worked on by multiple contributors (ETA: Ongoing)  
+[Task - Translations] Multi-language validation and fixes across pages (ETA: Ongoing)  
+[Task - PR Updates] Multiple PRs raised and awaiting merge/validation  
+
+Blockers:
+
+Profile preferences dependent on backend APIs (email/phone verification, timezone sync)  
+(Resolution: Proceed with frontend where possible; wait for API readiness)
+
+Unclear or outdated task descriptions (e.g., MVP tasks, older issues)  
+(Resolution: Contributors to connect with PM/BA and clarify scope before proceeding)
+
+Branch confusion (dev vs test branch workflow)  
+(Resolution: Use test branch for PRs; dev branch not actively maintained)
+
+Action Items:
+
+Developers - Comment on issues before starting and coordinate with existing contributors  
+Astha - Continue work on accessibility task (#918)  
+Team - Validate translations for priority/status fields across all languages  
+Dev Team - Raise PRs against test branch and merge without waiting for formal reviews unless issues arise  
+Contributors - Check Kanban board and MVP table for available/unassigned tasks  
+New Contributors - Review existing tasks, coordinate with owners, and pick available issues
+
+---
 
 <a id="2026-04-06"></a>
 ## 2026-04-06 — Weekly Meeting Minutes

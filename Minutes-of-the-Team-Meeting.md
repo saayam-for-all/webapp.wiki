@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [27 Apr 2026 — Weekly Meeting Minutes](#2026-04-27)
 - [20 Apr 2026 — Weekly Meeting Minutes](#2026-04-20)
 - [13 Apr 2026 — Weekly Meeting Minutes](#2026-04-13)
 - [06 Apr 2026 — Weekly Meeting Minutes](#2026-04-06)
@@ -34,6 +35,48 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+<a id="2026-04-27"></a>
+## 2026-04-27 — Weekly Meeting Minutes
+
+---
+Meeting Minutes - WebApp - April 27, 2026
+
+Lead Name: Udbhav Bhargava
+
+### **Completed:**
+
+[Task - Volunteer Integration] Updates completed, PR raised and merged  
+[Task #1429] UI update for donate icon (text removed, icon retained) – implementation completed, pending final review  
+
+### **In Progress:**
+
+[Task #1349] Status and priority color coding + capitalization fixes aligned with translation keys (ETA: Ongoing)  
+[Task #1150] News page translations and layout fixes (ETA: Ongoing)  
+[Task #1339] Homepage “Google Touch / Human Touch” updates completed, awaiting PR review (ETA: Pending review)  
+[Task #1384] Newly assigned issue under review; work to begin next week (ETA: Next week)  
+[Task - French Translation] Post-login translation tested; pre-login validation pending (ETA: Ongoing)  
+[Task #1429] Final UI consistency adjustments for donate icon hover/interaction (ETA: Ongoing)  
+
+### **Blockers:**
+
+Incomplete translations on News page (pre-login language handling inconsistency)  
+(Resolution: Validate using browser language settings and complete missing translations)
+
+Dependency on backend API clarity for upcoming work  
+(Resolution: Sync with backend team in upcoming scrum; list required APIs beforehand)
+
+Limited progress on password inspect issue due to contributor availability  
+(Resolution: Assign additional contributor for support)
+
+### **Action Items:**
+
+Developers - Ensure translation keys follow consistent capitalization and reuse existing keys  
+Team - Validate translations across all supported languages including pre-login scenarios  
+Backend Coordination - Share required API list before Wednesday scrum call  
+Translation Team - Complete missing language coverage and verify across pages
+
+---
 
 
 <a id="2026-04-20"></a>

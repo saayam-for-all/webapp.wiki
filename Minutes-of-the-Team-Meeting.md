@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [04 May 2026 — Weekly Meeting Minutes](#2026-05-04)
 - [27 Apr 2026 — Weekly Meeting Minutes](#2026-04-27)
 - [20 Apr 2026 — Weekly Meeting Minutes](#2026-04-20)
 - [13 Apr 2026 — Weekly Meeting Minutes](#2026-04-13)
@@ -35,6 +36,51 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+<a id="2026-05-04"></a>
+## 2026-05-04 — Weekly Meeting Minutes
+
+---
+## Meeting Minutes - WebApp - May 4, 2026
+
+Lead Name: Udbhav Bhargava
+
+### Completed:
+
+[Task #1066] Volunteer page dropdown and UI implementation completed, approved, and pushed to test branch  
+[Task #1429] Donate icon alignment, tooltip support, translation validation, and UI consistency updates completed  
+[Task #1425] Updated “Requester” text to “Creator” and PR raised successfully  
+[Task - Unit Testing] Added unit tests for previously merged PR and submitted PR #161  
+
+### In Progress:
+
+[Task #1054] Speech-to-text integration for Create Help Request updated with requested changes and pending review (ETA: Ongoing)  
+[Task #391] Google AdSense issue investigation after reverted changes and flickering issue analysis (ETA: Ongoing)  
+[Task #1380] BA-related task clarification and additional implementation work in progress (ETA: Ongoing)  
+[Task - Notification Settings] Awaiting API/UI clarity from BA and backend team (ETA: Ongoing)  
+
+### Blockers:
+
+Google AdSense changes reverted due to flickering issues  
+(Resolution: Investigate root cause and re-implement stable fix)
+
+Notification settings task lacks API and UI clarity  
+(Resolution: Coordinate with BA/product team for requirements and API availability)
+
+Code coverage warning encountered during PR merge  
+(Resolution: Team to validate whether issue impacts merge process)
+
+### Action Items:
+
+Developers - Continue updating PRs against test branch and coordinate before merge  
+Rashmi / Team - Clarify BA-related tasks and provide API/UI direction where required  
+Contributors - Pick available open issues and collaborate where tasks overlap  
+New Contributors - Self-assign issues after onboarding completion and coordinate with task owners  
+Team - Review pending PRs and validate unit test additions before merge
+
+
+---
+
 
 <a id="2026-04-27"></a>
 ## 2026-04-27 — Weekly Meeting Minutes

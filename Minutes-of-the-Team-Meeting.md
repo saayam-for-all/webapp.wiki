@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [11 May 2026 — Weekly Meeting Minutes](#2026-05-11)
 - [04 May 2026 — Weekly Meeting Minutes](#2026-05-04)
 - [27 Apr 2026 — Weekly Meeting Minutes](#2026-04-27)
 - [20 Apr 2026 — Weekly Meeting Minutes](#2026-04-20)
@@ -36,6 +37,63 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+
+<a id="2026-05-11"></a>
+## 2026-05-11 — Weekly Meeting Minutes
+
+---
+# Meeting Minutes - WebApp - May 11, 2026
+
+**Lead Name:** Udbhav Bhargava
+
+## Completed:
+
+- [Task #1450] Conditional rendering for edit and delete comments completed and merged into test branch
+
+- [Task #1439] Contact page recent dropdown translations completed
+
+- [Task #1349] Status and priority translation updates with color coding and capitalization completed locally
+
+- [Task #1066] Volunteer page dropdown design updates completed and approved by Akshay
+
+
+## In Progress:
+
+- [Task #66] Volunteer page related updates being worked on collaboratively with Parthy and Akshay (ETA: Ongoing)
+
+- [Task #1456] Additional frontend task picked up alongside Task #66 (ETA: Ongoing)
+
+- [Task #194] Old pending issue under investigation by Aman (ETA: Ongoing)
+
+- [Task #84] Self assigned by Aman and currently in development (ETA: Ongoing)
+
+- [Task #1439] PR warning and merge issue fixes in progress (ETA: By tonight)
+
+- Translation validation and implementation for remaining supported languages across pages (ETA: Ongoing)
+
+- Mobile responsiveness issues investigation initiated by Soham (ETA: Ongoing)
+
+## Blockers:
+
+- New contributors pending completion of onboarding Task #302 before task assignment
+
+- PR merge warnings and errors appearing for translation related tasks
+
+- Coordination confusion due to multiple contributors working on the same translation issues
+
+## Action Items:
+
+- Soham - Create separate issue for identified mobile responsiveness problems
+
+- Riya - Push latest translation and status priority changes by tonight
+
+- Shari - Resolve PR warning and merge Task #1439 updates by tonight
+
+- Aman - Continue reviewing and updating older pending issues
+
+- New Contributors - Complete onboarding setup and documentation before requesting new tasks
+---
 
 <a id="2026-05-04"></a>
 ## 2026-05-04 — Weekly Meeting Minutes

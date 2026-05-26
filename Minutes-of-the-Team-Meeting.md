@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [18 May 2026 — Weekly Meeting Minutes](#2026-05-18)
 - [11 May 2026 — Weekly Meeting Minutes](#2026-05-11)
 - [04 May 2026 — Weekly Meeting Minutes](#2026-05-04)
 - [27 Apr 2026 — Weekly Meeting Minutes](#2026-04-27)
@@ -37,6 +38,53 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+
+<a id="2026-05-18"></a>
+## 2026-05-18 — Weekly Meeting Minutes
+---
+# Meeting Minutes - WebApp Team Sync
+
+**Lead Name:** Udbhav Bhargava
+
+## Completed:
+
+- [Task #1486] Added dropdown fields in request details page completed by Vinod Jaggavarupa
+
+- [Task #1339] Added placeholder and tagline related updates completed by Sai Krishna
+
+- [BA #21] Visibility fix for edit button completed by Neha
+
+- [Task #302] Beginner onboarding task completed by new contributors
+
+## In Progress:
+
+- [Task #1457] Identity document component updates and download functionality in progress by Venkata Sai (ETA: Ongoing)
+
+- User location related functionality picked up by Rudra Sai Nag (ETA: Ongoing)
+
+- BA related documentation and pending frontend checks under review by Neha (ETA: Ongoing)
+
+- Request details dropdown related PR issue investigation by Vinod Jaggavarupa (ETA: Ongoing)
+
+## Blockers:
+
+- Download functionality dependent on backend API availability for identity documents
+
+- Some contributors unable to self assign tasks due to repository access restrictions
+
+- PR creation issue faced in Task #1486 despite contributor access being available
+
+## Action Items:
+
+- Venkata Sai - Update identity document component to display filename and icon until API integration is available
+
+- Neha - Update ETA and progress details for remaining BA related work
+
+- Vinod Jaggavarupa - Resolve PR creation issue for Task #1486
+
+- New Contributors - Continue picking up new tasks after completion of onboarding Task #302
+---
 
 
 <a id="2026-05-11"></a>

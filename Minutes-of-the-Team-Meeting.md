@@ -3,6 +3,7 @@
 
 ## Quick Links
 - [15 Jun 2026 — Weekly Meeting Minutes](#2026-06-15)
+- [01 Jun 2026 — Weekly Meeting Minutes](#2026-06-01)
 - [18 May 2026 — Weekly Meeting Minutes](#2026-05-18)
 - [11 May 2026 — Weekly Meeting Minutes](#2026-05-11)
 - [04 May 2026 — Weekly Meeting Minutes](#2026-05-04)
@@ -281,6 +282,47 @@ Resource Actions
 * Remove inactive contributors from crowded issues.
 * Reassign available developers to MVP tasks lacking support.
 * Coordinate with BA PMs to fill development gaps.
+---
+
+
+<a id="2026-06-01"></a>
+## 2026-06-01 — Weekly Meeting Minutes
+---
+• Task #1522 (Volunteers Tab Modification)
+
+* “Select All” checkbox functionality implemented.
+* Volunteer names have been converted into hyperlinks.
+* Current blocker: build/test failures when raising PR.
+* Developers are actively debugging test issues with support from Kousalya.
+* ETA: End of day.
+
+• Task #1532
+
+* Development completed.
+* PR review identified unrelated file changes.
+* Developer is reverting unnecessary changes, retesting, and updating the PR.
+* ETA: Today / Tomorrow.
+
+• Task #1349 (Status & Priority Translations)
+
+* Development completed.
+* Developer unable to raise PR due to repository access/permissions issue.
+* Awaiting GitHub access resolution.
+
+• Request Dashboard / Real Request Data
+
+* Team discussed prioritizing display of real request data instead of mock data.
+* Follow-up comments to be added on the relevant issues for developer action.
+
+• New Contributors
+
+* Multiple new volunteers completed onboarding (#302) and are awaiting GitHub/repository access.
+* Once access is granted, they are ready to pick up available tasks and collaborate on existing issues.
+
+• General Blockers
+
+* GitHub access and self-assignment permissions preventing some contributors from raising PRs or claiming tasks.
+* Some contributors are waiting on backend/API readiness before progressing assigned work.
 ---
 
 <a id="2026-05-18"></a>

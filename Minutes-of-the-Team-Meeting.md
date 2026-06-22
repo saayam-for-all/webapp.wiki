@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [15 Jun 2026 — Weekly Meeting Minutes](#2026-06-15)
 - [18 May 2026 — Weekly Meeting Minutes](#2026-05-18)
 - [11 May 2026 — Weekly Meeting Minutes](#2026-05-11)
 - [04 May 2026 — Weekly Meeting Minutes](#2026-05-04)
@@ -39,6 +40,248 @@
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
+
+<a id="2026-06-15"></a>
+## 2026-06-15 — Weekly Meeting Minutes
+---
+Updates by Issue
+
+Issue #1548 – Null Subject Value in Create Request Payload
+
+Owner: Rashmi
+
+Status:
+
+* Rashmi is actively working on the issue.
+* Root cause appears related to payload validation.
+* Estimated completion: ~2 days.
+
+Notes:
+
+* This issue is independent of BA#21 and BA#26.
+* No edit-request dependency was discussed under this issue.
+
+Action Item:
+
+* Continue payload validation and testing.
+* Provide updated ETA after investigation.
+
+⸻
+
+Issue #1500 – Integrate Edit Request API
+
+Status:
+
+* Edit Request API exists.
+* However, integration is currently blocked because the Additional Fields Request API/data is still unavailable.
+* Frontend cannot properly edit the entire request until all request fields are returned by backend.
+
+Blocker:
+
+* Additional Fields Request API / backend support.
+
+Action Item:
+
+* Follow up with backend team regarding Additional Fields API readiness.
+* Complete end-to-end edit functionality once backend support is available.
+
+⸻
+
+BA Issues #21 and #26
+
+Owner: Rashmi (working with Shreyas – BA Team)
+
+Status:
+
+* Requirements clarification ongoing.
+* API behavior and expected workflow still being finalized.
+
+Discussion:
+
+* Once API requirements are finalized, frontend implementation for edit/change request flows can proceed.
+
+Action Item:
+
+* Continue coordination with BA team.
+* Obtain final API contract and requirements.
+
+⸻
+
+Issue #1501 – Integrate “Get Requests” API for My Requests Tab
+
+Status:
+
+* My Requests API integration appears completed.
+* Previous issues related to request ordering and refresh behavior have been fixed.
+* Requests are now displaying correctly after refresh.
+
+Action Item:
+
+* Final validation in test branch.
+* Candidate for closure after verification.
+
+⸻
+
+Issue #1349 – Status & Priority Translations
+
+Status:
+
+* Shruti reported work completed and currently under testing.
+* No PR merged yet.
+
+Discussion:
+
+* Team waiting for final PR and validation before closure.
+
+Action Item:
+
+* Review PR once submitted.
+* Verify translations and close if requirements are satisfied.
+
+⸻
+
+Issue #1550 – Move Zoom and Delete Button on Volunteers Tab
+
+Status:
+
+* Developer reported implementation complete.
+* Recommendation was to merge changes into test branch.
+
+Action Item:
+
+* Verify merge status.
+* Close after validation.
+
+⸻
+
+Issue #1571 – Standardizing Buttons
+
+Description:
+
+* Change Volunteer and Delete button dialogs on Request Details → Details tab do not follow standard button styling.
+
+Discussion:
+
+* Contributor could not locate the relevant page/workflow.
+* Team advised using the test environment and navigating through the request details flow to locate the dialogs.
+
+Action Item:
+
+* Contributor to access correct workflow and complete styling updates.
+
+⸻
+
+Issue #1578 – Remove Phone/Video Icon from Profile
+
+Status: Completed
+
+Owner: Venkata Sai
+
+Action:
+
+* Ready for closure if not already closed.
+
+⸻
+
+Issue #1579 – Increase Allowable File Size Limits
+
+Status: Completed
+
+Owner: Venkata Sai
+
+Action:
+
+* Ready for closure if not already closed.
+
+⸻
+
+Issue #1566 – Coverage/Test Failures
+
+Status:
+
+* Contributor still working through failing test coverage checks.
+* ETA: End of day.
+
+Action Item:
+
+* Resolve coverage failures and update PR.
+
+⸻
+
+Resource Planning
+
+Developer Availability
+
+Discussion:
+
+* Multiple contributors requested new tasks.
+* Some issues currently have several developers assigned.
+* Several MVP tasks have lost contributors due to volunteer attrition.
+
+Action Items:
+
+* PMs to identify inactive contributors.
+* Reassign active developers to understaffed MVP tasks.
+* Coordinate with BA PMs regarding MVP issues needing frontend support.
+
+⸻
+
+Beneficiary Analysis Dashboard (#1518)
+
+Status:
+
+* Time selection implemented.
+* Long-term option added.
+* Backend clarification from Faheem still pending.
+
+Action Item:
+
+* Review remaining backend dependency.
+* Close if no additional frontend work remains.
+
+⸻
+
+Request Details Date Issues
+
+Issue #1456 – Request Details Modifications
+
+Issue #1562 – Fix Updated Date on Details Tab
+
+Discussion:
+
+* Both issues appear related to displaying updated date information.
+* Potential overlap identified.
+* Team to verify whether both issues are required or whether one supersedes the other.
+
+Action Item:
+
+* Review implementation in test branch.
+* Consolidate or close duplicate issue if appropriate.
+
+⸻
+
+PM Summary
+
+Candidates for Closure
+
+* #1501 – My Requests API
+* #1550 – Move Zoom/Delete Button (after merge verification)
+* #1578 – Remove Phone/Video Icon
+* #1579 – Increase File Size Limits
+* #1518 – Beneficiary Analysis Dashboard (pending final review)
+
+Backend Blockers Requiring Follow-Up
+
+* #1500 – Additional Fields API needed for Edit Request
+* BA#21 and BA#26 requirement/API clarification
+* Remaining Beneficiary Analysis backend dependency
+
+Resource Actions
+
+* Remove inactive contributors from crowded issues.
+* Reassign available developers to MVP tasks lacking support.
+* Coordinate with BA PMs to fill development gaps.
+---
 
 <a id="2026-05-18"></a>
 ## 2026-05-18 — Weekly Meeting Minutes

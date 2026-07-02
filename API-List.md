@@ -66,8 +66,7 @@
 |                     | Update volunteer skills                                    | Integrated              |                                                                      |
 |                     | Get volunteer availability                                 |                         |                                                                      |
 |                     | Update volunteer availability                              |                         |                                                                      |
-|                     | Get user preferences                                       |                         |                                                                      |
-|                     | Add user preferences                                       |                         |                                                                      |
+|                     | Get user preferences                                       |                         |                                                                      |                                                                     |
 |                     | Update user preferences                                    |                         |                                                                      |
 |                     | Add Profile picture                                        | Integrated              |                                                                      |
 |                     | Get profile picture                                        | Integrated              |                                                                      |
@@ -75,6 +74,8 @@
 |                     | Get Personal Information                                   |                         |                                                                      |
 |                     | Update Personal Information                                |                         |                                                                      |
 |                     | Get Organization Details                                   |                         |                                                                      |
-|                     | Update Organization Details                                |                         |                                                                      |
+|                     | Update Organization Details                                |                         |   
+|
+|                     | Get Your Profile (Profile info)                            |                         |                                                                     |
 |                     | Update Your Profile (Profile info)                         |                         |                                                                      |
 |                     | Sign off                                                   | Integrated              |                                                                      |

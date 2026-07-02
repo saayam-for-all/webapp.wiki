@@ -40,16 +40,16 @@
 |                     | Others Request                                             |                         |                                                                      |
 |                     | Steward dashboard Volunteers tab                           |                         |                                                                      |
 |                     | SuperAdmin and Admin dashboard                             |                         |                                                                      |
-|                     | All Requests                                               | Need update             | Need Creator id, Beneficiery id, Lead volunteer id added in response |
+|                     | All Requests                                               | Need update             | Need Creator id, Beneficiary id, Lead volunteer id added in response |
 |                     | Application Analytics-Request                              | In progress             |                                                                      |
 |                     | Application Analytics-KPI                                  | In progress             |                                                                      |
-|                     | Application Analytics-Beneficieries                        | In progress             | Almost done                                                          |
+|                     | Application Analytics-Beneficiaries                        | In progress             | Almost done                                                          |
 |                     | Application Analytics-Volunteers                           |                         |                                                                      |
 |                     |                                                            |                         |                                                                      |
 | Volunteer           | User Creation                                              | Need updated API        | External IDP and country code update needed                          |
 |                     | Does user exist                                            | Available in AWS lambda |                                                                      |
 |                     | Is use's address & profile complete                        |                         |                                                                      |
-| Volunteer wizard    | volunteer Creation                                         |                         |                                                                      |
+| Volunteer wizard    | Volunteer Creation                                         |                         |                                                                      |
 |                     | Step 1                                                     |                         |                                                                      |
 |                     | Step 2                                                     |                         |                                                                      |
 |                     | Step 3                                                     |                         |                                                                      |

@@ -48,7 +48,7 @@
 |                     |                                                            |                         |                                                                      |
 | Volunteer           | User Creation                                              | Need updated API        | External IDP and country code update needed                          |
 |                     | Does user exist                                            | Available in AWS lambda |                                                                      |
-|                     | Is use's address & profile complete                        |                         |                                                                      |
+|                     | Is user's address & profile complete                       |                         |                                                                      |
 | Volunteer wizard    | Volunteer Creation                                         |                         |                                                                      |
 |                     | Step 1                                                     |                         |                                                                      |
 |                     | Step 2                                                     |                         |                                                                      |

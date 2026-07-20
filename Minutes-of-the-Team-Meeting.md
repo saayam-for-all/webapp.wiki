@@ -41,6 +41,248 @@
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
+<a id="2026-07-20"></a>
+WebApp Weekly Meeting – July 20, 2026
+
+Facilitator: Amaldev
+
+⸻
+
+Agenda
+
+* Sprint updates
+* Backlog management
+* QA
+* MVP scope
+* Backend coordination
+* Upcoming prioritization
+
+⸻
+
+Discussion Summary
+
+Sprint Updates
+
+* Developers requested new work after completing assigned issues.
+* Several contributors found duplicate PRs already submitted for their assigned issues.
+* Team advised to move affected issues to Backlog when appropriate.
+
+Backend Coordination
+
+* Several developers requested access to backend/Python work.
+* Backend opportunities will be coordinated through engineering groups.
+
+Analytics
+
+Work continued on:
+
+* KP Analytics
+* Volunteer Analytics
+* Organization Analytics
+* Application Analytics
+
+Some pages still depend on backend APIs.
+
+QA
+
+Bug fixed:
+
+* More Info Chat displayed time limit before questions.
+
+Merged into Test branch.
+
+UI Updates
+
+Additional work discussed for:
+
+* Volunteer Review page
+* Profile updates
+* Dashboard cleanup
+* Translation fixes
+* Remove profanity API
+* Dashboard internationalization
+
+Task Management
+
+Developers encouraged to:
+
+* Work on already assigned issues.
+* Collaborate on larger UI redesigns.
+* Notify PMs before abandoning issues.
+
+Attendance
+
+Reminder issued:
+
+* Missing two consecutive meetings may affect participation.
+
+MVP Planning
+
+PM summarized next steps:
+
+* Wednesday meeting will focus only on P0 MVP tasks.
+* Rao recently added additional ideas.
+* Team intends to stabilize P0 before beginning P1 work.
+
+⸻
+
+Decisions
+
+* Prioritize P0 workflow.
+* Defer additional enhancements until later phases.
+* Close completed issues once verified.
+* Multiple contributors may collaborate on larger UI tasks.
+
+⸻
+
+---
+
+<a id="2026-06-29"></a>
+WebApp Weekly Meeting – June 29, 2026
+
+Facilitator: Rashmi
+
+⸻
+
+Agenda
+
+* MVP progress
+* BA updates
+* Repository questions
+* Testing
+* PM escalation items
+
+⸻
+
+Discussion Summary
+
+MVP Updates
+
+* Issue 302 completed.
+* Developers encouraged to collaborate on existing issues rather than waiting for assignments.
+* Multiple developers may work on larger tasks simultaneously.
+
+UI Clarifications
+
+Discussion regarding:
+
+* Creator Name
+* Beneficiary Name
+* Request IDs
+* Hyperlink behavior
+
+Clarified that:
+
+* My Requests shows the logged-in user as creator and beneficiary.
+* Other Requests will display different beneficiary information.
+
+BA Progress
+
+* BA Issue 31 currently in progress.
+* Issue 1610 continues.
+
+Testing
+
+* Developers asked about COV (coverage) checks while pushing to Test branch.
+* Test cases may need to be added to satisfy repository requirements.
+
+Repository Questions
+
+Questions raised regarding:
+
+* Missing login page
+* Missing Volunteer Assignment page
+
+Team clarified that contributors should use the repository linked through the project documentation.
+
+PM Coordination
+
+PM requested blockers before PM meeting so issues can be escalated quickly.
+
+⸻
+
+Decisions
+
+* Developers may self-assign open issues.
+* Collaboration on larger issues encouraged.
+* PMs will continue escalating backend blockers.
+
+---
+
+<a id="2026-06-22"></a>
+WebApp Weekly Meeting – June 22, 2026
+Facilitator: Udbhav
+
+⸻
+
+Agenda
+
+* Team progress updates
+* MVP task progress
+* Backend dependencies
+* QA blockers
+* New developer onboarding
+* Task assignments
+
+⸻
+
+Discussion Summary
+
+Development Updates
+
+* Latitude-related request update completed.
+* Issue 302 completed by a new contributor.
+* Issue 1590 suggested as the next task for a new developer.
+* Zoom/Delete button issue fixed.
+* Filtering issue fixed.
+
+MVP Progress
+
+* Preference page requirements require backend support.
+* Backend APIs are still under development.
+* UI work should continue once backend requirements are finalized.
+* PM will coordinate with backend team regarding Preferences page requirements.
+
+QA / Testing
+
+* Updated Date field completed.
+* PR raised and merged into Test branch.
+* QA unable to verify Request IDs because backend APIs currently return no request data.
+* This is a backend dependency rather than a frontend defect.
+
+Backend Dependencies
+
+* “Other Requests” API was accidentally closed by Request Services.
+* Service has been reassigned.
+* ETA still unknown.
+
+Translation / Internationalization
+
+* Translation issue (1590) discussed.
+* Translation keys already exist.
+* Developer only needs to bind UI to existing translation keys.
+
+Terms & Conditions
+
+* Volunteer Terms & Conditions document updated.
+* Additional location clause still needs to be incorporated.
+* Translation keys prepared for each paragraph.
+
+Resource Allocation
+
+* Several frontend developers requested backend work.
+* PMs asked to coordinate with backend managers for additional work.
+
+⸻
+
+Decisions
+
+* Continue frontend work while backend APIs are pending.
+* Translation issues are suitable for newer contributors.
+* QA blockers caused by backend services should not block frontend development.
+* Backend support requests will be escalated through PMs.
+
+---
 
 <a id="2026-06-15"></a>
 ## 2026-06-15 — Weekly Meeting Minutes

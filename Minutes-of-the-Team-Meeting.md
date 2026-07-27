@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [27 Jul 2026 — Weekly Meeting Minutes](#2026-07-27)
 - [20 Jul 2026 — Weekly Meeting Minutes](#2026-07-20)
 - [29 Jun 2026 — Weekly Meeting Minutes](#2026-06-29)
 - [22 Jun 2026 — Weekly Meeting Minutes](#2026-06-22)
@@ -43,6 +44,134 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+
+<a id="2026-07-27"></a>
+# WebApp Weekly Meeting – Minutes of Meeting (MoM)
+
+**Date:** July 27, 2026  
+**Meeting Type:** Weekly WebApp Scrum / Status Meeting  
+**Meeting Leads:** Rashmi Bilaskar, Amaldev Nellayil Kuttappan
+
+---
+
+## Attendees
+
+Rahul Kumar Rao Kaitha, Rashmi Bilaskar, Amaldev Nellayil Kuttappan, Neel Suyog Harip, Aakash Ajay Singh, Aastha Rajput, Aniket Kumar, Aniket Mane, Apurva Anil Dalvi, Archi Shah, Aswin Suni Vijay, Kousalya Kadimella, Likith Abhiram Jaldu, Lohit, Monesh Pulla, Nishchay Kumar Kasoju, Pratyush Agarwal, Rudra Sai Nag Aleti, Sameer Nagar, Sanya Kaushik, Sharvari M, Shruti Kherade, Srushti Shah, Venkata Sai Aditya Nischal Dasari, Yamuna Garimella
+
+---
+
+# Agenda
+
+- Introduce the Live Tracker process.
+- Review progress on active GitHub issues.
+- Discuss blockers and API dependencies.
+- Onboard new contributors and clarify task assignment process.
+- Review attendance and reporting expectations.
+
+---
+
+# Discussion Summary
+
+## Live Tracker
+
+- Introduced the Live Tracker for engineering status updates.
+- Developers should update the tracker every **Monday** and **Wednesday** before the weekly scrum.
+- The tracker records issue numbers worked on or completed, while blockers and comments remain optional.
+- Entries are archived automatically to improve progress tracking and visibility.
+
+---
+
+## Project Management Updates
+
+- Rahul Kumar Rao was introduced as a new WebApp Project Manager.
+- Developers were reminded to work on **one GitHub issue at a time**.
+- Contributors are encouraged to self-assign available issues and collaborate where multiple developers are already working on related functionality.
+
+---
+
+## Engineering Updates
+
+| Issue | Status |
+|--------|--------|
+| #1707 | Donate Page CTA completed and PR raised. Developer is available for a new task. |
+| #1656 | Profile Navigation / Become a Volunteer page remains in progress with collaboration between developers. |
+| #1700 | Delete API integration completed on the frontend. Request ID and Requester ID are being passed successfully. Remaining work involves handling the delete reason before completion. |
+| #1544 | Search bar bug fixes continue, with additional work remaining. |
+| #1571 / #1575 | UI consistency and localization improvements continue. |
+| #1706 | Contact Us production release continues, including translation updates. |
+| #1670 | Completed. Developer is available for a new task. |
+| BA #17 | Beneficiary analysis issue resolved. |
+
+---
+
+## Backend Dependencies
+
+- Most remaining frontend MVP work now depends on backend API availability.
+- Several frontend tasks are waiting for backend endpoints before implementation can continue.
+
+---
+
+## New Contributors
+
+The following contributors joined the WebApp team this week:
+
+- Pratyush Agarwal
+- Monesh Pulla
+- Sameer Nagar
+- Sanya Kaushik
+- Aswin S Vijay
+- Likith Abhiram Jaldu
+
+The onboarding process, GitHub workflow, Live Tracker, attendance, and timesheet expectations were explained.
+
+---
+
+## Task Availability
+
+Several developers reported completing their assigned work and are available for additional issues.
+
+Due to the limited number of remaining frontend-only tasks, contributors were encouraged to:
+
+- Self-assign suitable issues.
+- Collaborate on existing issues where appropriate.
+- Avoid working on multiple issues simultaneously.
+
+---
+
+# Decisions
+
+- Live Tracker updates will be submitted every Monday and Wednesday before the scrum.
+- Developers should work on one issue at a time.
+- Contributors may self-assign suitable GitHub issues.
+- Collaboration is encouraged on shared or larger issues.
+- Frontend development will continue to prioritize API integration work as backend services become available.
+
+---
+
+# Action Items
+
+| Owner | Action |
+|-------|--------|
+| All Developers | Update the Live Tracker every Monday and Wednesday. |
+| Developers awaiting work | Self-assign suitable GitHub issues where appropriate. |
+| Neel Suyog Harip | Pick up a new issue following completion of #1707. |
+| Apurva Anil Dalvi | Self-assign a new issue following completion of #1670. |
+| Aakash Ajay Singh & Yamuna Garimella | Continue work on #1656. |
+| Shruti Kherade & Venkata Sai Aditya Nischal Dasari | Continue work on #1700 and resolve delete reason handling. |
+| Aastha Rajput | Continue work on #1544. |
+| Sharvari M | Continue work on #1706. |
+| Project Managers | Continue monitoring task availability and assign new work as issues become available. |
+
+---
+
+# Blockers / Risks
+
+- Several remaining frontend MVP tasks depend on backend API availability.
+- Limited frontend backlog has resulted in multiple contributors being available for new work.
+- Shared ownership on some GitHub issues requires coordination to avoid duplicate effort.
+
+---
 
 <a id="2026-07-20"></a>
 WebApp Weekly Meeting – July 20, 2026

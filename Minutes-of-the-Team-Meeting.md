@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [30 Jul 2026 — Weekly Meeting Minutes](#2026-07-30)
 - [27 Jul 2026 — Weekly Meeting Minutes](#2026-07-27)
 - [20 Jul 2026 — Weekly Meeting Minutes](#2026-07-20)
 - [29 Jun 2026 — Weekly Meeting Minutes](#2026-06-29)
@@ -44,6 +45,15 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+
+<a id="2026-07-30"></a>
+1. 1. Admin Dashboards -> Beneficiary Dashboard
+
+
+1.2 Admin Dashboards -> Volunteer Dashboard
+
+
 
 
 <a id="2026-07-27"></a>

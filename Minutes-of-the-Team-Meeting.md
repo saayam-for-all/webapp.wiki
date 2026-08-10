@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [03 Aug 2026 — Weekly Meeting Minutes](#2026-08-03)
 - [27 Jul 2026 — Weekly Meeting Minutes](#2026-07-27)
 - [20 Jul 2026 — Weekly Meeting Minutes](#2026-07-20)
 - [29 Jun 2026 — Weekly Meeting Minutes](#2026-06-29)
@@ -45,6 +46,99 @@
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
 
+<a id="2026-08-03"></a>
+# WebApp Weekly Meeting – Minutes of Meeting (MoM)
+
+**Date:** August 3, 2026  
+**Meeting Type:** Weekly WebApp Scrum / Status Meeting  
+**Meeting Leads:** Rashmi Bilaskar, Amaldev Nellayil Kuttappan, Rahul Kumar Rao Kaitha
+
+---
+
+## Attendees
+
+Rahul Kumar Rao Kaitha, Rashmi Bilaskar, Amaldev Nellayil Kuttappan, Neel Suyog Harip, Aniket Kumar, Monesh Pulla, Archi Shah, Balaji Vijay, Kousalya Kadimella, Aswin Suni Vijay, Srushti Shah, Rudra Sai Nag Aleti, Hari Chandana Kasula, Yamuna Garimella, Venkata Sai Aditya Nischal Dasari, Rashmi Purandare, Nishchay Kumar Kasoju, Shruthi Chandrakumar, Sanya Kaushik, Niranjan Krishnan Jayaprakash Narayanan
+
+---
+
+# Agenda
+
+- Review progress on active GitHub issues.
+- Discuss QA blockers and API dependencies.
+- Volunteer sign-up for API documentation effort.
+- Review task availability and reassign completed contributors.
+
+---
+
+# Discussion Summary
+
+## Engineering Updates
+
+| Issue | Status | Owner(s) |
+|--------|--------|--------|
+| #1706 | Contact Us — donation and dropdown option, includes translation to multiple languages. Completed and merged. | Rashmi Purandare |
+| #1734 | Thank You page not localized after Contact Us form submission — issue created. In progress. | Aswin Suni Vijay (raised by Hari Chandana Kasula) |
+| BA #37 | Non-MVP task. Completed. | Neel Suyog Harip (now open for new task) |
+| #1708 | QA bug — voice-to-text integration returns a string even with no audio during voice record in create request. In progress, pending review. | Monesh Pulla (review: Nirupama, Q18 manager, outside WebApp team) |
+| BA #228 | In progress. | Aniket Kumar, Nishchay Kumar Kasoju |
+| #1731 | Shortened timezone values in Availability/Preferences tabs on Profile page. Completed. | Aniket Kumar (now open for new task) |
+| #1714 | Completed. | Sanya Kaushik |
+| #1656 | Approve/reject button on volunteer wizard step. In progress. | Sanya Kaushik, Yamuna Garimella (Yamuna now open for new task) |
+| Dashboard | In progress. | Nishchay Kumar Kasoju, Sanya Kaushik |
+| #1700 | Delete API integration — success message handling. In progress. | Shruti Kherade, Venkata Sai Aditya Nischal Dasari |
+| #1715 | Completed. | Archi Shah, with Aniket Kumar (Archi now open for new task) |
+| #1301 | API integration work, now underway after recently receiving API access. | Kousalya Kadimella |
+| BA #41 | Notification task. | Hari Chandana Kasula |
+| #1590 | Translation key binding. Completed. | Hari Chandana Kasula (now open for new task) |
+| BA #31 | Completed. | Hari Chandana Kasula (waiting for new task) |
+| Admin Dashboard (BA task) | Assigned. | Srushti Shah |
+| HR task(s) | In progress. | Likith Jaldu (open for new task) |
+
+---
+
+## API Documentation Initiative
+
+Volunteers: Neel Suyog Harip, Sanya Kaushik, Archi Shah, Aswin Suni Vijay, Srushti Shah.
+
+---
+
+## Task Availability
+
+Neel Suyog Harip, Aniket Kumar, Yamuna Garimella, Archi Shah, Hari Chandana Kasula, Likith Jaldu.
+
+---
+
+# Decisions
+
+- Continue the volunteer-driven API documentation effort.
+- Collaboration continues on #1656 and #1700 across paired owners.
+- Contributors who completed their tasks should self-assign or be assigned new issues promptly.
+
+---
+
+# Action Items
+
+| Owner | Action |
+|-------|--------|
+| Neel Suyog Harip | Self-assign a new issue. |
+| Aniket Kumar | Self-assign a new issue. |
+| Yamuna Garimella | Self-assign a new issue. |
+| Archi Shah | Self-assign a new issue. |
+| Hari Chandana Kasula | Self-assign a new issue. |
+| Likith Jaldu | Self-assign a new issue. |
+| Monesh Pulla | Continue #1708, coordinate with Nirupama on review. |
+| Shruti Kherade & Venkata Sai Aditya Nischal Dasari | Continue #1700 success message handling. |
+| Sanya Kaushik & Yamuna Garimella | Continue #1656. |
+| Kousalya Kadimella | Continue #1301 API integration. |
+
+---
+
+# Blockers / Risks
+
+- #1708 review depends on Nirupama, who is outside the WebApp team.
+- #1301 is early-stage — API access only recently granted.
+
+---
 
 <a id="2026-07-27"></a>
 # WebApp Weekly Meeting – Minutes of Meeting (MoM)

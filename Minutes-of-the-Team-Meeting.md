@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [17 Aug 2026 — Weekly Meeting Minutes](#2026-08-17)
 - [03 Aug 2026 — Weekly Meeting Minutes](#2026-08-03)
 - [27 Jul 2026 — Weekly Meeting Minutes](#2026-07-27)
 - [20 Jul 2026 — Weekly Meeting Minutes](#2026-07-20)
@@ -45,6 +46,109 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+<a id="2026-08-17"></a>
+# WebApp Weekly Meeting – Minutes of Meeting (MoM)
+
+**Date:** August 17, 2026  
+**Meeting Type:** Weekly WebApp Scrum / Status Meeting  
+**Meeting Leads:** Rahul Kumar Rao Kaitha
+
+---
+
+## Attendees
+
+Rahul Kumar Rao Kaitha, Rashmi Bilaskar, Aastha Rajput, Aniket Mane, Asmita Sonavane, Geetha Pavan Sahasranth, Hari Chandana Kasula, Kousalya Kadimella, Likith Abhiram Jaldu, Nishchay Kumar Kasoju, Riya Shah, Rudra Patel, Rudra Sai Nag Aleti, Sameer Nagar, Santosh Chakkapalli, Sanya Kaushik, Sharvari M, Srushti Shah, Venkata Sai Aditya Nischal Dasari, Vibha Mugwe, Yamuna Garimella, Monesh Pulla, Archi Shah, Priyanka Pramod Wani
+
+---
+
+# Agenda
+
+- Review progress on active GitHub/BA issues.
+- Flag access/blocker items.
+- Review task availability and reassign completed contributors.
+- Communicate database migration and re-signup requirement to team.
+
+---
+
+# Discussion Summary
+
+## Announcements
+
+- The user database was updated/migrated. All existing user logins were deleted as part of this change. All users will need to sign up again via OTP; once signed up, they'll get access on the new database.
+- New task creation is on hold for some contributors until the database migration is fully complete.
+
+## Engineering Updates
+
+| Issue | Status | Owner(s) |
+|--------|--------|--------|
+| Notifications task | Fixed/completed. | Kousalya Kadimella |
+| BA #45 | In progress — requested access to O1C, pending issuance. | Sameer Nagar |
+| #1756 | Documentation. In progress. | Sharvari M |
+| BA #30 | Updating the button. In progress. | Sharvari M |
+| #1743 | Modifying the news page. In progress. | Yamuna Garimella, Srushti Shah |
+| HR task | In progress. | Likith Abhiram Jaldu (open for new task) |
+| #1748 | Localization of filters. Completed. | Rudra Patel (now open for new task) |
+| #1748 | Dashboard filter localization. In progress. | Priyanka Pramod Wani |
+| #1658 | Rename volunteer tab. | Priyanka Pramod Wani |
+| CI/CD task | Completed, now open for new task on frontend side. | Asmita Sonavane |
+| #1742 | Worked on ~1 week back. | Sanya Kaushik (now open for new task) |
+| #1767 | PR raised and merged. | Hari Chandana Kasula (now open for new task) |
+| #1656 | Completed profile navigation; new UI ideas in progress. | Vibha Mugwe |
+| #1766 | Profile tab. In progress. | Venkata Sai Aditya Nischal Dasari (now open for new task), Riya Shah, Monesh Pulla |
+| #1767 | Translation. In progress. | Riya Shah |
+| #1766 | API documentation. | Monesh Pulla (dropped #1767 — already completed by someone else) |
+| #1742 | PRs raised and merged. | Archi Shah (now open for new task) |
+| Dashboard | In progress. | Nishchay Kumar Kasoju, Aniket Mane, Sanya Kaushik |
+
+## Other Updates (non-issue items)
+
+- **Onboarding:** Completed for Geetha Pavan Sahasranth (new joinee) — now open for new task.
+- **Beginner task:** Completed by Santosh Chakkapalli — now open for new task.
+
+---
+
+## Async Updates (did not attend, sent via chat)
+
+- **Rashmi Purandare:** Unable to attend. Reviewed and approved PR #1761 — responsive ad/AdSense changes on production, verified breakpoints. Also in process of reviewing documentation about APIs needed for Volunteer Wizard #1756. Open for new issues.
+- **Aswin S Vijay:** Unable to join — traveling. No tasks assigned last week; continuing to watch closely for open issues on GitHub.
+
+---
+
+## Task Availability
+
+Geetha Pavan Sahasranth, Santosh Chakkapalli, Likith Abhiram Jaldu, Asmita Sonavane, Sanya Kaushik, Hari Chandana Kasula, Venkata Sai Aditya Nischal Dasari, Archi Shah, Rudra Patel, Rashmi Purandare, Aswin S Vijay
+
+---
+
+# Decisions
+
+- Users need to re-signup via OTP after the DB migration; team to communicate this out.
+- Contributors who completed tasks should self-assign or be assigned new issues once new task creation reopens post-migration.
+
+---
+
+# Action Items
+
+| Owner | Action |
+|-------|--------|
+| Sameer Nagar | Follow up on O1C access request for BA #45. |
+| Sharvari M | Continue #1756 documentation and BA #30 button update. |
+| Yamuna Garimella & Srushti Shah | Continue #1743. |
+| Priyanka Pramod Wani | Continue #1748 dashboard filter localization. |
+| Nishchay Kumar Kasoju, Aniket Mane, Sanya Kaushik | Continue Dashboard work. |
+| Venkata Sai Aditya Nischal Dasari, Riya Shah, Monesh Pulla | Continue #1766. |
+| Riya Shah | Continue #1767 translation. |
+| Geetha Pavan Sahasranth, Santosh Chakkapalli, Likith Abhiram Jaldu, Asmita Sonavane, Sanya Kaushik, Hari Chandana Kasula, Venkata Sai Aditya Nischal Dasari, Archi Shah, Rudra Patel, Rashmi Purandare, Aswin S Vijay | Self-assign a new issue once task creation reopens. |
+
+---
+
+# Blockers / Risks
+
+- New task assignment paused pending completion of database migration.
+- BA #45 blocked on O1C access issuance for Sameer Nagar.
+
+---
 
 <a id="2026-08-03"></a>
 # WebApp Weekly Meeting – Minutes of Meeting (MoM)

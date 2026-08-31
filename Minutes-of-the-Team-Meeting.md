@@ -54,7 +54,7 @@
 **Date:** August 24, 2026  
 **Project:** WebApp  
 **Project Manager:** Amaldev Kuttappan  
-**Lead:** Rahul Kumar Rao  
+**Lead:** Rashmi Bilaskar
 
 ---
 

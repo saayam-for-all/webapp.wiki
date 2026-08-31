@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [31 Aug 2026 — Weekly Meeting Minutes](#2026-08-31)
 - [24 Aug 2026 — Weekly Meeting Minutes](#2026-08-24)
 - [17 Aug 2026 — Weekly Meeting Minutes](#2026-08-17)
 - [03 Aug 2026 — Weekly Meeting Minutes](#2026-08-03)
@@ -47,6 +48,152 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+<a id="2026-08-31"></a>
+# WebApp Weekly Meeting – Minutes of Meeting
+
+**Date:** August 31, 2026  
+**Project:** WebApp  
+**Project Manager:** Amaldev Kuttappan  
+
+---
+
+## Discussion / Updates
+
+- **Admin Dashboard**
+  - Nishchay Kumar Kasoju worked with Sana and Aniket on the dashboard visuals.
+  - Frontend/visual work is substantially complete; remaining work includes backend API/Redux configuration and feedback from Sana.
+  - Nishchay is open to a new task.
+  - Aniket completed the mock dashboard with the team and sent it to Sana for review.
+  - Dashboard implementation is waiting on Sana's confirmation, while the required API is still pending.
+
+- **#1795 – Volunteer Geolocation Tracking**
+  - Location check interval and minimum distance are now fetched from the API.
+  - Fallback values were added for API failure scenarios and tests were updated.
+  - Rashmi verified the implementation.
+  - PR was raised and merged into the test branch.
+  - **#1795 is complete.**
+  - Rudra Sai is open to new tasks.
+
+- **#1756 – Volunteer Wizard API Documentation**
+  - Step 5 documentation has been completed.
+  - Rashmi will verify the completed API documentation across all steps and close the issue if everything is complete.
+
+- **#1656 – Steward Volunteer Review**
+  - Vibha has completed most screens and is developing the prototype.
+  - Additional UX concerns were identified after discussion with another UX designer.
+  - An alternate flow is also being developed.
+  - Target for prototype update: **Tuesday noon**.
+  - After #1656, the UX team may collaborate on a broader application UI/UX audit to identify alignment, image sizing, and other consistency issues.
+
+- **#1766 – Profile API Documentation**
+  - Shruthi Chandrakumar completed the Your Profile documentation assigned by Rashmi.
+  - Shruthi is open to a new task.
+  - Additional Request Details tasks may become available as the recent database issues clear.
+
+- **#1748 – Localization**
+  - Aswin identified that Request Type and Request Calamity columns on the dashboard were not applying translations.
+  - The translation bugs were fixed and the PR was merged into the test branch.
+  - Aswin is continuing to add translation text to JSON files and is currently working on Arabic.
+  - Rudra Patel also reported #1748 work and plans to merge his PR.
+  - Localization work remains ongoing.
+
+- **#1571 – Standardizing Buttons**
+  - Likith self-assigned the remaining work and plans to complete it by the weekend.
+  - The remaining item involves button ordering.
+  - Sanya also self-assigned #1571 and is available for additional work if needed.
+
+- **#1774 – Login Page Bug**
+  - Rudra Patel worked on the login page bug and raised a PR.
+  - Another PR for the same issue was also raised and the fix has now been merged.
+  - Rudra is open to a new task.
+
+- **Available Engineer – Hari Chandana**
+  - Hari was unable to contribute last week due to illness.
+  - She reviewed available WebApp issues but found that the relevant issues were already assigned.
+  - She is now available for a new task.
+
+- **#1743 – In the News**
+  - Yamuna updated content/translations for English, Spanish, Portuguese, German, Telugu, Hindi, and French.
+  - Yamuna is open to a new task.
+  - In the News is moving toward production.
+  - Production deployment will require a lead, as only leads can push the changes to production.
+
+- **#1518 – Beneficiary Analytics**
+  - Srushti removed the mock-data fallback following Rashmi's comments.
+  - During testing, she identified an issue with the custom range selection.
+  - She is working on the fix and expects to push the changes by the evening.
+  - Srushti is also reviewing BA Task #17.
+
+- **Request Details / Additional Information**
+  - Request Details-related work can begin receiving new frontend tasks as database issues are being resolved.
+  - The Additional Information API is still being worked on by backend.
+  - The frontend error message for unavailable Additional Information needs to be revised to clearly indicate that the information could not currently be loaded.
+  - Rashmi will add the required wording to the task.
+
+- **#1798 – Executive Profiles**
+  - Venkata Sai Aditya has pulled the changes for the four new executive profiles from the test branch.
+  - Remaining work is arranging the executives sequentially in the web layout.
+  - Once complete, the changes will proceed after review.
+  - Main and Dev branch changes require **two reviews**, and the review requirement is currently affecting progress.
+
+---
+
+## Blockers / Dependencies
+
+- **Admin Dashboard** – Waiting on Sana's feedback/approval and completion of the required API.
+- **Request Details / Additional Information** – Backend API work is still in progress.
+- **#1798** – Requires two reviews for Main/Dev branch changes.
+- **API/Data Dependencies** – Recent database/API issues continue to affect some frontend functionality.
+- **Organization and More Information Tabs** – These are still not functioning correctly and require API/data-related fixes.
+
+---
+
+## CAPA / API Guidance
+
+- Recent database changes resulted in failures involving some APIs.
+- Urgent API-related issues have been created for the Database and GenAI teams in the CAPA Kafka repository.
+- Frontend engineers should **not make assumptions when an API request or response behaves differently from the expected integration**.
+- Unexpected API behavior should be raised and clarified with Rashmi before frontend changes are made.
+- Correct Request ID and User ID payloads need to be supplied from All Requests for affected Request Details functionality.
+- My Requests is currently working, while Organization and More Information-related functionality still requires attention.
+
+---
+
+## Resource Availability
+
+The following contributors reported availability for new work:
+
+- Nishchay Kumar Kasoju
+- Rudra Sai
+- Shruthi Chandrakumar
+- Rudra Patel
+- Hari Chandana
+- Yamuna
+- Sanya (additional capacity)
+
+New Request Details-related tasks may be assigned as the database/API dependencies are resolved.
+
+---
+
+## Action Items
+
+- [ ] Rashmi to verify all documentation under **#1756** and close the issue if complete.
+- [ ] Sana to review/confirm the Admin Dashboard mock design.
+- [ ] Continue Admin Dashboard integration once API requirements are available.
+- [ ] Vibha to provide the **#1656** prototype update by Tuesday noon.
+- [ ] Continue **#1748** localization work and remaining language updates.
+- [ ] Complete remaining work on **#1571**.
+- [ ] Complete/fix custom range behavior for **#1518**.
+- [ ] Update the Additional Information error message based on Rashmi's wording.
+- [ ] Complete layout work and obtain required reviews for **#1798**.
+- [ ] Assign new Request Details work as backend/database issues clear.
+- [ ] Assign new tasks to available frontend contributors.
+- [ ] Route In the News production deployment through an authorized lead.
+- [ ] Frontend engineers to escalate unexpected API behavior instead of making assumptions or independently adapting the frontend contract.
+
+
+---
 
 <a id="2026-08-24"></a>
 # WebApp Weekly Meeting – Minutes of Meeting

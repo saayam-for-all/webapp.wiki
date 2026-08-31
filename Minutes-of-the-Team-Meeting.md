@@ -2,6 +2,7 @@
 <a id="top"></a>
 
 ## Quick Links
+- [24 Aug 2026 — Weekly Meeting Minutes](#2026-08-24)
 - [17 Aug 2026 — Weekly Meeting Minutes](#2026-08-17)
 - [03 Aug 2026 — Weekly Meeting Minutes](#2026-08-03)
 - [27 Jul 2026 — Weekly Meeting Minutes](#2026-07-27)
@@ -46,6 +47,109 @@
 - [20 July 2025 — Weekly Meeting Minutes](#2025-07-20)
 - [14 July 2025 — Weekly Meeting Minutes](#2025-07-14)
 - [30 June 2025 — Weekly Meeting Minutes](#2025-06-30)
+
+<a id="2026-08-24"></a>
+# WebApp Weekly Meeting – Minutes of Meeting
+
+**Date:** August 24, 2026  
+**Project:** WebApp  
+**Project Manager:** Amaldev Kuttappan  
+**Lead:** Rahul Kumar Rao  
+
+---
+
+## Discussion / Updates
+
+- **#1544 – Search Bar**
+  - Monesh fixed the reported search bar issue.
+
+- **Admin Dashboard**
+  - Nishchay Kumar and Aniket Kumar are working on dashboard-related items involving the Data team.
+  - Aniket has mock data ready and will begin implementing the Admin Dashboard with mock data, working with Sana.
+
+- **#1743 – In the News**
+  - Riya completed translations for a couple of languages and updated the COO information.
+  - Yamuna worked on #1743 during the previous week.
+  - Srushti Shah was working on the In the News task but had health issues.
+
+- **#1766 – API Documentation**
+  - Riya moved on to API documentation work.
+
+- **#1749 – Localization**
+  - Rudra raised PR #1790 and reported his assigned work as completed.
+
+- **Volunteer Wizard API Documentation**
+  - Shruthi completed her API documentation work during the previous week.
+  - She is available for a new task.
+
+- **#1774 – Login Bug**
+  - Asmita investigated the login issue.
+  - A PR had already been raised for the issue, so duplicate implementation was avoided.
+  - Asmita is available for a new task.
+
+- **Notification API**
+  - Kousalya needs to coordinate with Kalpana before proceeding with the dependent work.
+  - Coordination has been difficult due to the timezone difference.
+  - Kousalya will also work on the notification timing API.
+
+- **#1700 – Delete API**
+  - Requires testing.
+
+- **#1680**
+  - Status/update follow-up required.
+
+- **Profile Page**
+  - Venkata Sai Aditya Nischal Dasari completed his Profile page work.
+  - Currently waiting on Zameer.
+  - Available for additional work.
+
+- **Localization**
+  - Aswin could not find an available issue to work on.
+  - As per Rashmi's recommendation, Aswin will review available localization issues.
+
+- **HR Tasks**
+  - Likith is currently working on HR-related tasks.
+
+- **Request Details**
+  - Rao posted additional Request Details UI-related requirements.
+  - The Request Details page is currently inaccessible, preventing the team from reviewing and proceeding with the requested UI work.
+
+---
+
+## Blockers / Dependencies
+
+- **Notification API** – Kousalya needs to coordinate with Kalpana before proceeding with dependent work.
+- **Request Details** – The team cannot currently access Request Details, preventing work on Rao's requested UI changes.
+- **Profile Page** – Venkata is waiting on Zameer before further progress.
+
+---
+
+## Resource Availability
+
+The following team members are available or require new tasks:
+
+- Aswin S Vijay
+- Shruthi Chandrakumar
+- Asmita Sonavane
+- Geetha Pavan
+- Aastha Rajput
+- Venkata Sai Aditya Nischal Dasari
+
+Aastha may potentially support **#1743 – In the News**, subject to confirmation of available work.
+
+---
+
+## Action Items
+
+- [ ] Complete testing for **#1700 – Delete API**.
+- [ ] Follow up on the status of **#1680**.
+- [ ] Kousalya to coordinate with Kalpana and proceed with Notification API / notification timing API work.
+- [ ] Nishchay and Aniket to continue Admin Dashboard and Data team coordination.
+- [ ] Aswin to review available localization issues.
+- [ ] Assign appropriate tasks to available team members.
+- [ ] Revisit Rao's Request Details UI requirements once Request Details becomes accessible.
+- [ ] Continue remaining **#1743 – In the News** work.
+
 
 <a id="2026-08-17"></a>
 # WebApp Weekly Meeting – Minutes of Meeting (MoM)

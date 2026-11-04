@@ -2,9 +2,9 @@
 
 Please add all the Create Request integration documentation here.
 
-# Section 4 — Predict Categories API and Generate Subject API
+## Section 4 — Predict Categories API and Generate Subject API
 
-## 4.1 Overview
+### 4.1 Overview
 
 The **Create Help Request** page uses two GenAI APIs to assist the requester while creating a new help request:
 
@@ -35,7 +35,7 @@ Both calls use the application's shared Axios client. The Axios client uses `VIT
 
 ---
 
-## 4.2 GenAI Flow in the Create Request Page
+**4.2 GenAI Flow in the Create Request Page**
 
 ```mermaid
 flowchart TD
@@ -80,13 +80,13 @@ The two GenAI APIs are **assistive** parts of the form. Their failure is handled
 
 ---
 
-## 4.3 Generate Subject API
+### 4.3 Generate Subject API
 
-### Purpose
+**Purpose**
 
 The Generate Subject API creates a concise subject from the request Description. The Subject field is still editable, so the user can provide their own subject instead.
 
-### Service Wrapper
+**Service Wrapper**
 
 ```javascript
 export const generateSubject = async (description) => {
@@ -95,7 +95,7 @@ export const generateSubject = async (description) => {
 };
 ```
 
-### Endpoint
+**Endpoint**
 
 ```text
 POST v1/genai/generate_subject_api
@@ -103,7 +103,7 @@ POST v1/genai/generate_subject_api
 
 ---
 
-## 4.4 When Generate Subject Is Called
+**4.4 When Generate Subject Is Called**
 
 The current implementation does **not** call Generate Subject continuously while the user types.
 
@@ -131,11 +131,11 @@ This avoids making a GenAI request on every Description change.
 
 ---
 
-## 4.5 Generate Subject Request
+**4.5 Generate Subject Request**
 
 The current frontend sends only the Description.
 
-### Example Request
+**Example Request**
 
 ```json
 {
@@ -145,7 +145,7 @@ The current frontend sends only the Description.
 
 ---
 
-## 4.6 Generate Subject Response
+**4.6 Generate Subject Response**
 
 The frontend reads the generated value from:
 
@@ -171,7 +171,7 @@ The Subject input itself has a maximum length of **70 characters**.
 
 ---
 
-## 4.7 Manually Entered Subject Takes Priority
+**4.7 Manually Entered Subject Takes Priority**
 
 The Subject field is editable.
 
@@ -197,7 +197,7 @@ A subject intentionally entered by the requester is not overwritten by GenAI.
 
 ---
 
-## 4.8 Edit Mode Behavior
+**4.8 Edit Mode Behavior**
 
 Generate Subject is skipped in Edit mode.
 
@@ -210,7 +210,7 @@ This prevents an existing request subject from being unexpectedly regenerated wh
 
 ---
 
-## 4.9 Subject Fallback Behavior
+**4.9 Subject Fallback Behavior**
 
 The Create Request flow ensures that the resolved subject is not left blank.
 
@@ -231,7 +231,7 @@ This fallback applies when, for example:
 - the API returns an empty body,
 - or Generate Subject is not called but the Subject is still blank.
 
-### Fallback Flow
+**Fallback Flow**
 
 ```mermaid
 flowchart LR
@@ -246,7 +246,7 @@ This behavior is covered by unit tests for both API failure and empty-response c
 
 ---
 
-## 4.10 Submit-Time Subject Generation
+**4.10 Submit-Time Subject Generation**
 
 Generate Subject currently runs as part of the **Submit** flow.
 
@@ -265,15 +265,15 @@ Because the `hasUserEditedSubjectRef` flag tracks manual edits rather than AI ge
 
 ---
 
-## 4.11 Predict Categories API
+### 4.11 Predict Categories API
 
-### Purpose
+**Purpose**
 
 The Predict Categories API suggests help categories based on the request Description.
 
 Prediction is used when the request is still under the **General** category. If the requester has already selected a specific non-General category, prediction does not interrupt submission.
 
-### Service Wrapper
+**Service Wrapper**
 
 ```javascript
 export const predictCategories = async (request) => {
@@ -282,7 +282,7 @@ export const predictCategories = async (request) => {
 };
 ```
 
-### Endpoint
+**Endpoint**
 
 ```text
 POST v1/genai/predict_category_api
@@ -290,7 +290,7 @@ POST v1/genai/predict_category_api
 
 ---
 
-## 4.12 When Category Prediction Is Triggered
+**4.12 When Category Prediction Is Triggered**
 
 Category prediction is triggered from `handleSubmit` when all of the following are true:
 
@@ -318,11 +318,11 @@ The `return` is significant: **Create Request is not called yet**. The requester
 
 ---
 
-## 4.13 Predict Categories Request
+**4.13 Predict Categories Request**
 
 The current frontend sends only the Description.
 
-### Example Request
+**Example Request**
 
 ```json
 {
@@ -334,7 +334,7 @@ The Subject is not included in the current prediction request.
 
 ---
 
-## 4.14 Predict Categories Response
+**4.14 Predict Categories Response**
 
 The frontend reads category suggestions from:
 
@@ -374,7 +374,7 @@ The current selection logic consumes the `categories` array.
 
 ---
 
-## 4.15 Category Response Mapping
+**4.15 Category Response Mapping**
 
 Each predicted category is normalized by the frontend into a structure similar to:
 
@@ -403,7 +403,7 @@ This means the requester can keep General even when more specific categories are
 
 ---
 
-## 4.16 Human-Readable Category Display
+**4.16 Human-Readable Category Display**
 
 Raw API category names can be machine-oriented values such as:
 
@@ -427,7 +427,7 @@ Education Career Support > Tutoring > Math
 
 ---
 
-## 4.17 Category Selection Dialog
+**4.17 Category Selection Dialog**
 
 After prediction, the frontend opens a **Select a Category** dialog.
 
@@ -448,17 +448,17 @@ For a predicted category:
 
 ---
 
-## 4.18 Confirming a Predicted Category
+**4.18 Confirming a Predicted Category**
 
 The frontend keeps the user-facing display value separate from the backend category identifier.
 
-### Display Value
+**Display Value**
 
 ```text
 Education Career Support > Tutoring > Math
 ```
 
-### Category Identifier
+**Category Identifier**
 
 ```text
 4.3.1
@@ -497,7 +497,7 @@ If General is ultimately used, the payload mapper converts `General` / `GENERAL_
 
 ---
 
-## 4.19 Category-Change Notification
+**4.19 Category-Change Notification**
 
 If the user changes from General to a predicted category, the frontend displays an informational Snackbar similar to:
 
@@ -509,7 +509,7 @@ The first Submit therefore acts as a prediction/confirmation step for a General-
 
 ---
 
-## 4.20 Predict Categories Failure Handling
+### 4.20 Predict Categories Failure Handling
 
 Predict Categories is treated as an assistive feature.
 
@@ -525,7 +525,7 @@ setSuggestedCategories([
 ]);
 ```
 
-### Failure Flow
+**Failure Flow**
 
 ```mermaid
 flowchart TD
@@ -546,7 +546,7 @@ A temporary prediction failure therefore does not remove the General option or p
 
 ---
 
-## 4.21 Sequence Diagram
+### 4.21 Sequence Diagram
 
 ```mermaid
 sequenceDiagram
@@ -590,7 +590,7 @@ sequenceDiagram
 
 ---
 
-## 4.22 Implementation References
+### 4.22 Implementation References
 
 The behavior documented above is implemented and tested primarily in:
 
@@ -606,9 +606,9 @@ src/utils/mapHelpRequestPayload.js
 Key implementation history includes the merged GenAI integration and follow-up fixes that moved subject generation to Submit time and added the non-null subject fallback.
 
 
-# Section 7 — Success and Failure Handling During Request Submission
+## Section 7 — Success and Failure Handling During Request Submission
 
-## 7.1 Overview
+### 7.1 Overview
 
 The final Create Help Request operation uses the Request Microservice endpoint:
 
@@ -643,7 +643,7 @@ This section documents how the Create Help Request page determines submission su
 
 ---
 
-## 7.2 Submission Flow Before Create Request
+### 7.2 Submission Flow
 
 Before `createRequest(payload)` is called, the active `handleSubmit` flow:
 
@@ -659,7 +659,7 @@ For a General-category request, the first Submit can stop at the category-select
 
 ---
 
-## 7.3 Required Description Validation
+**7.3 Required Description Validation**
 
 Description is a required field.
 
@@ -684,7 +684,7 @@ if (!formData.description || formData.description.trim() === "") {
 
 ---
 
-## 7.4 Submission Loading State
+**7.4 Submission Loading State**
 
 After Description validation succeeds, the frontend immediately sets:
 
@@ -710,7 +710,7 @@ That cleanup runs after success, failure, and the General-category prediction pa
 
 ---
 
-## 7.5 Payload Mapping Before Submission
+### 7.5 Payload Mapping
 
 The form state is not sent directly to the Create Request endpoint.
 
@@ -756,7 +756,7 @@ Enum-backed values such as request priority, request type, and request-for are c
 
 ---
 
-## 7.6 Calling Create Request
+### 7.6 Create Request API
 
 After the payload has been prepared, Create mode executes:
 
@@ -774,7 +774,7 @@ If the call rejects or another exception escapes the surrounding submission `try
 
 ---
 
-## 7.7 Request ID Extraction
+**7.7 Request ID Extraction**
 
 After a resolved Create Request call, the frontend extracts the request ID using:
 
@@ -796,7 +796,7 @@ This nesting is important because `createRequest()` has already returned Axios `
 
 ---
 
-## 7.8 Success Message With a Request ID
+**7.8 Success Message With a Request ID**
 
 When `response.data.requestId` exists in Create mode, the success message is:
 
@@ -814,7 +814,7 @@ No request ID is hard-coded in the current implementation.
 
 ---
 
-## 7.9 Success When No Request ID Is Returned
+**7.9 Success When No Request ID Is Returned**
 
 If `createRequest(payload)` resolves but `response.data.requestId` is not available, Create mode falls back to:
 
@@ -826,7 +826,7 @@ Therefore the current frontend treats a resolved Create Request call as success 
 
 ---
 
-## 7.10 Successful Create Request Navigation
+### 7.10 Success Handling
 
 For a newly created request, the Create Help Request page does not display a local success Snackbar and wait on the same page.
 
@@ -852,7 +852,7 @@ location.state?.successMessage
 
 stores it in local state, and renders a dismissible green success banner when a message is present.
 
-### Success Flow
+**Success Flow**
 
 ```mermaid
 flowchart TD
@@ -870,7 +870,7 @@ flowchart TD
 
 ---
 
-## 7.11 Create Request Failure
+### 7.11 Failure Handling
 
 The Create Request call runs inside the submission `try/catch/finally` flow.
 
@@ -896,7 +896,7 @@ The form-level Snackbar is configured with a 3000 ms auto-hide duration.
 
 ---
 
-## 7.12 Failure Does Not Navigate to Dashboard
+**7.12 Failure Does Not Navigate to Dashboard**
 
 On failure, the frontend does **not** call `navigate("/dashboard", ...)`.
 
@@ -915,11 +915,11 @@ This avoids presenting a failed request as successfully created.
 
 ---
 
-## 7.13 Important Difference Between GenAI Failure and Create Request Failure
+**7.13 Important Difference Between GenAI Failure and Create Request Failure**
 
 The form distinguishes assistive failures from final persistence failure.
 
-### Generate Subject Failure
+**Generate Subject Failure**
 
 ```text
 Generate Subject fails
@@ -929,7 +929,7 @@ Use local Subject fallback
 Continue
 ```
 
-### Predict Categories Failure
+**Predict Categories Failure**
 
 ```text
 Predict Categories fails
@@ -939,7 +939,7 @@ Show General as the available fallback category
 User can continue
 ```
 
-### Create Request Failure
+**Create Request Failure**
 
 ```text
 Create Request rejects
@@ -953,7 +953,7 @@ This allows optional GenAI assistance to fail gracefully while still treating fa
 
 ---
 
-## 7.14 Submission Outcome Matrix
+**7.14 Submission Outcome Matrix**
 
 | Situation | Blocks final request creation? | Current frontend behavior |
 | --- | --- | --- |
@@ -971,7 +971,7 @@ This allows optional GenAI assistance to fail gracefully while still treating fa
 
 ---
 
-## 7.15 End-to-End Success / Failure Decision Flow
+### 7.15 End-to-End Submission Flow
 
 ```mermaid
 flowchart TD
@@ -1013,7 +1013,7 @@ flowchart TD
 
 ---
 
-## 7.16 Shared Authentication and HTTP 401 Handling
+**7.16 Shared Authentication and HTTP 401 Handling**
 
 The Create Request service uses the shared Axios client.
 
@@ -1035,7 +1035,7 @@ This authentication handling occurs at the shared API-client layer before an unr
 
 ---
 
-## 7.17 Create Mode vs Edit Mode
+**7.17 Create Mode vs Edit Mode**
 
 The same `handleSubmit` function also supports Edit mode, but the final API and UI behavior differ:
 
@@ -1058,7 +1058,7 @@ The primary behavior documented in this section is the **Create Help Request** p
 
 ---
 
-## 7.18 Implementation References
+### 7.18 Implementation References
 
 The behavior described above is implemented and tested in:
 

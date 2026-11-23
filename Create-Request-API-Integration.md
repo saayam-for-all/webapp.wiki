@@ -1081,40 +1081,10 @@ The current unit tests verify that:
 - a rejected Create Request call shows `Failed to submit request!`,
 - Dashboard navigation does not occur after the rejected call.
 
-<html>
-<body>
-<!--StartFragment--><h1><span>Section 8 — Internationalization (i18n) in Create Help Request</span></h1><h2><span>8.1 Overview</span></h2><p><span>The Saayam WebApp uses internationalization (i18n) to support multiple languages across the user interface, including the Create Help Request page.</span></p><p><span>The application uses </span><strong><span>i18next</span></strong><span> and </span><strong><span>react-i18next</span></strong><span> to retrieve translated text from locale-specific JSON resources.</span></p><p><span>The Create Help Request form uses translation keys for several field labels, dropdown options, and action buttons. However, some placeholders, explanatory messages, and validation messages are currently written directly in English.</span></p><p><span>This section documents the existing internationalization implementation, its interaction with the Create Request flow, and areas where localization coverage can be improved.</span></p><p><strong><span>Primary implementation files:</span></strong></p><ul><li><p><code><span>src/pages/HelpRequest/HelpRequestForm.jsx</span></code></p></li><li><p><code><span>src/common/i18n/i18n.js</span></code></p></li><li><p><code><span>src/common/i18n/utils.js</span></code></p></li><li><p><code><span>src/common/i18n/locales/en_US.json</span></code></p></li><li><p><code><span>src/common/i18n/locales/hi_IN.json</span></code></p></li></ul><h2><span>8.2 Internationalization Libraries and Configuration</span></h2><p><span>The application uses:</span></p><ul><li><p><strong><span>i18next:</span></strong><span> Manages translations and the active language.</span></p></li><li><p><strong><span>react-i18next:</span></strong><span> Integrates translations with React components.</span></p></li><li><p><strong><span>i18next-browser-languagedetector:</span></strong><span> Detects the user's preferred language.</span></p></li></ul><p><span>The configuration is defined in:</span></p><p><code><span>src/common/i18n/i18n.js</span></code></p><p><span>The configuration includes:</span></p><pre><code><span>fallbackLng: "en"</span></code></pre><p><span>English is configured as the fallback language.</span></p><p><span>The language detection order is:</span></p><pre><code><span>[
-  "localStorage",
-  "navigator",
-  "htmlTag",
-  "cookie",
-  "path",
-  "subdomain"
-]</span></code></pre><p><span>The configured language caches are:</span></p><pre><code><span>["localStorage", "cookie"]</span></code></pre><p><span>The configuration includes translation resources for Bengali, German, English, Spanish, French, Hindi, Portuguese, Russian, Telugu, and Chinese.</span></p><p><span>Additional language entries also exist, but their available translation namespaces differ. Therefore, the presence of a language entry does not necessarily indicate complete translation coverage.</span></p><h2><span>8.3 Language Preferences and Switching</span></h2><p><span>Language preference handling is implemented in:</span></p><p><code><span>src/common/i18n/utils.js</span></code></p><p><span>The utility provides two functions:</span></p><pre><code><span>changeUiLanguage(personalInfo)
-returnDefaultLanguage()</span></code></pre><h3><span>User language preferences</span></h3><p><span>The application reads up to three language preferences from personal information:</span></p><pre><code><span>personalInfo?.languagePreference1
-personalInfo?.languagePreference2
-personalInfo?.languagePreference3</span></code></pre><p><span>If personal information is not supplied, the utility attempts to retrieve saved information from local storage using the key:</span></p><pre><code><span>personalInfo</span></code></pre><p><span>The preferences are filtered to retain valid strings.</span></p><h3><span>Applying the preferred language</span></h3><p><span>The </span><code><span>changeUiLanguage()</span></code><span> function checks the first valid preference against the application's locale mapping.</span></p><p><span>If the preference is supported, the function changes the active language using:</span></p><pre><code><span>i18n.changeLanguage(targetLang)</span></code></pre><p><span>If the target language is already active, it emits a </span><code><span>languageChanged</span></code><span> event.</span></p><p><span>The current implementation does not iterate through the second and third preferences when the first valid preference is unsupported.</span></p><p><span>If no valid preference is available, the function does not explicitly select another language; the existing i18next detection and configuration remain responsible for the active language.</span></p><h3><span>Resetting the language</span></h3><p><span>The </span><code><span>returnDefaultLanguage()</span></code><span> function removes the </span><code><span>i18nextLng</span></code><span> local-storage entry and calls:</span></p><pre><code><span>i18n.changeLanguage()</span></code></pre><p><span>The resulting language should be verified in a running application because it can depend on i18next detection behavior.</span></p><h2><span>8.4 Translation Usage in the Create Help Request Form</span></h2><p><span>The Create Help Request component imports the translation hook:</span></p><pre><code><span>import { useTranslation } from "react-i18next";</span></code></pre><p><span>Inside the component:</span></p><pre><code><span>const { t } = useTranslation();</span></code></pre><p><span>The </span><code><span>t()</span></code><span> function retrieves the localized text associated with a translation key.</span></p><p><span>Examples from the form include:</span></p>
-UI element | Translation expression
--- | --
-Subject | t("SUBJECT")
-Description | t("DESCRIPTION")
-Request Type | t("REQUEST_TYPE")
-Remote | t("REMOTE")
-In Person | t("IN_PERSON")
-Request Priority | t("Request Priority")
-Low | t("Low")
-Medium | t("Medium")
-High | t("High")
-Submit | t("SUBMIT")
-Save | t("SAVE")
-Cancel | t("CANCEL")
-Character limit | t("MAX_CHARACTERS", { count: 70 }) or t("MAX_CHARACTERS", { count: 500 })
 
-<p><span>A request-ID-based success message is also constructed in English:</span></p><pre><code><span>`New Request #${responseRequestId} submitted successfully!`</span></code></pre><p><span>These findings describe the inspected implementation and are not a claim that every other UI message is untranslated.</span></p><h2><span>8.11 Recommended Improvements</span></h2><p><span>The following improvements may help provide more consistent localization throughout the Create Help Request flow:</span></p><ol start="1"><li><p><span>Replace hardcoded English placeholders, tooltips, dialog labels, and submission messages with translation keys.</span></p></li><li><p><span>Ensure translation keys and values are available in the required locale resources.</span></p></li><li><p><span>Use translation interpolation for dynamic messages, such as success messages containing a request ID.</span></p></li><li><p><span>Verify whether category and subcategory data is localized before rendering.</span></p></li><li><p><span>Review the metadata schema and additional-field renderer to determine how dynamic field labels and validation messages can be translated.</span></p></li><li><p><span>Test language switching while the form is open, including conditional fields such as the In Person location field.</span></p></li><li><p><span>Verify fallback behavior when a translation key or preferred language is unavailable.</span></p></li></ol><p><span>These are recommendations for future improvement, not changes implemented as part of this documentation contribution.</span></p><h2><span>8.12 Implementation References</span></h2><p><strong><span>React form:</span></strong></p><p><code><span>src/pages/HelpRequest/HelpRequestForm.jsx</span></code></p><p><strong><span>i18next configuration:</span></strong></p><p><code><span>src/common/i18n/i18n.js</span></code></p><p><strong><span>Language preference utilities:</span></strong></p><p><code><span>src/common/i18n/utils.js</span></code></p><p><strong><span>English translations:</span></strong></p><p><code><span>src/common/i18n/locales/en_US.json</span></code></p><p><strong><span>Hindi translations:</span></strong></p><p><code><span>src/common/i18n/locales/hi_IN.json</span></code></p><p><strong><span>Request API integration:</span></strong></p><p><code><span>src/services/requestServices.js</span></code></p><p><strong><span>Related documentation:</span></strong></p><ul><li><p><a href="https://github.com/saayam-for-all/webapp/wiki/Create-Request-API-Integration"><span>Create Request API Integration</span></a></p></li><li><p><a href="https://github.com/saayam-for-all/webapp/wiki/New-metadata-JSON"><span>New Metadata JSON</span></a></p></li><li><p><a href="https://github.com/saayam-for-all/webapp/issues/1853"><span>Issue #1853</span></a></p></li></ul><h2><span>8.13 Summary</span></h2><p><span>The Create Help Request page uses i18next and react-i18next to localize several key UI elements, including field labels, request types, priority options, and action buttons.</span></p><p><span>The application supports language detection and stored language preferences, while stable internal form values allow translated labels to remain separate from request data.</span></p><p><span>The inspected implementation also contains hardcoded English text in placeholders, tooltips, category-selection dialogs, validation messages, and submission feedback.</span></p><p><span>Localization of metadata-driven additional fields and API-provided category text requires further verification.</span></p><p><span>This section documents the currently observed behavior and identifies opportunities for improving internationalization coverage in the Create Request flow.</span></p><!--EndFragment-->
-</body>
-</html># Section 8 — Internationalization (i18n) in Create Help Request
+## Section 8 — Internationalization (i18n) in Create Help Request
 
-## 8.1 Overview
+### 8.1 Overview
 
 The Saayam WebApp uses internationalization (i18n) to support multiple languages across the user interface, including the Create Help Request page.
 
@@ -1132,7 +1102,9 @@ This section documents the existing internationalization implementation, its int
 - `src/common/i18n/locales/en_US.json`
 - `src/common/i18n/locales/hi_IN.json`
 
-## 8.2 Internationalization Libraries and Configuration
+---
+
+### 8.2 Internationalization Libraries and Configuration
 
 The application uses:
 
@@ -1175,7 +1147,9 @@ The configuration includes translation resources for Bengali, German, English, S
 
 Additional language entries also exist, but their available translation namespaces differ. Therefore, the presence of a language entry does not necessarily indicate complete translation coverage.
 
-## 8.3 Language Preferences and Switching
+---
+
+### 8.3 Language Preferences and Switching
 
 Language preference handling is implemented in:
 
@@ -1188,7 +1162,7 @@ changeUiLanguage(personalInfo)
 returnDefaultLanguage()
 ```
 
-### User language preferences
+#### User Language Preferences
 
 The application reads up to three language preferences from personal information:
 
@@ -1200,13 +1174,13 @@ personalInfo?.languagePreference3
 
 If personal information is not supplied, the utility attempts to retrieve saved information from local storage using the key:
 
-```javascript
+```text
 personalInfo
 ```
 
 The preferences are filtered to retain valid strings.
 
-### Applying the preferred language
+#### Applying the Preferred Language
 
 The `changeUiLanguage()` function checks the first valid preference against the application's locale mapping.
 
@@ -1222,7 +1196,7 @@ The current implementation does not iterate through the second and third prefere
 
 If no valid preference is available, the function does not explicitly select another language; the existing i18next detection and configuration remain responsible for the active language.
 
-### Resetting the language
+#### Resetting the Language
 
 The `returnDefaultLanguage()` function removes the `i18nextLng` local-storage entry and calls:
 
@@ -1232,7 +1206,9 @@ i18n.changeLanguage()
 
 The resulting language should be verified in a running application because it can depend on i18next detection behavior.
 
-## 8.4 Translation Usage in the Create Help Request Form
+---
+
+### 8.4 Translation Usage in the Create Help Request Form
 
 The Create Help Request component imports the translation hook:
 
@@ -1250,7 +1226,7 @@ The `t()` function retrieves the localized text associated with a translation ke
 
 Examples from the form include:
 
-| UI element | Translation expression |
+| UI Element | Translation Expression |
 |---|---|
 | Subject | `t("SUBJECT")` |
 | Description | `t("DESCRIPTION")` |
@@ -1264,15 +1240,17 @@ Examples from the form include:
 | Submit | `t("SUBMIT")` |
 | Save | `t("SAVE")` |
 | Cancel | `t("CANCEL")` |
-| Character limit | `t("MAX_CHARACTERS", { count: 70 })` or `t("MAX_CHARACTERS", { count: 500 })` |
+| Character Limit | `t("MAX_CHARACTERS", { count: 70 })` or `t("MAX_CHARACTERS", { count: 500 })` |
 
 These expressions allow the corresponding UI text to use translations defined in the active locale's resources.
 
-## 8.5 Translation Examples: English and Hindi
+---
+
+### 8.5 Translation Examples: English and Hindi
 
 Translation values are stored in locale-specific JSON files.
 
-**English resource:**
+**English Resource:**
 
 `src/common/i18n/locales/en_US.json`
 
@@ -1282,7 +1260,7 @@ Translation values are stored in locale-specific JSON files.
 }
 ```
 
-**Hindi resource:**
+**Hindi Resource:**
 
 `src/common/i18n/locales/hi_IN.json`
 
@@ -1304,9 +1282,11 @@ The displayed text depends on the active language and its translation resources.
 
 These resource entries demonstrate the availability of Hindi translations for the form's main action buttons. They do not, by themselves, verify the behavior of every language-switching scenario at runtime.
 
-## 8.6 Request Type and Priority Localization
+---
 
-### Request Type
+### 8.6 Request Type and Priority Localization
+
+#### Request Type
 
 The form provides two request types:
 
@@ -1328,11 +1308,11 @@ The selected value also affects conditional rendering. For example, choosing **I
 
 The location label and some request-type explanatory text are currently hardcoded in English.
 
-### Request Priority
+#### Request Priority
 
 The priority dropdown uses translated display labels while retaining fixed option values.
 
-| Internal value | Translation expression |
+| Internal Value | Translation Expression |
 |---|---|
 | `LOW` | `t("Low")` |
 | `MEDIUM` | `t("Medium")` |
@@ -1348,7 +1328,9 @@ Using stable internal values allows the selected priority to remain independent 
 
 The explanatory tooltip for request priority is currently hardcoded in English.
 
-## 8.7 Subject and Description Fields
+---
+
+### 8.7 Subject and Description Fields
 
 The Subject and Description labels use translation keys:
 
@@ -1366,22 +1348,22 @@ t("MAX_CHARACTERS", { count: 500 })
 
 The form applies the following field constraints:
 
-| Field | Maximum characters | Required |
-|---|---:|---|
+| Field | Maximum Characters | Required |
+|---|---|---|
 | Subject | 70 | Yes, at the input level |
 | Description | 500 | Yes |
 
 Both inputs use HTML's `required` attribute.
 
-However, their placeholders are written directly in English:
+However, their placeholders are written directly in English.
 
-**Subject placeholder:**
+**Subject Placeholder:**
 
 ```text
 Please give a brief description of the request
 ```
 
-**Description placeholder:**
+**Description Placeholder:**
 
 ```text
 Please give a detailed description of the request
@@ -1389,7 +1371,7 @@ Please give a detailed description of the request
 
 These placeholders are not currently passed through the `t()` function at the inspected rendering locations.
 
-### Submission-time validation
+#### Submission-Time Validation
 
 The Create Request submission flow also checks whether the Description is blank or contains only whitespace.
 
@@ -1403,7 +1385,9 @@ This message is currently a hardcoded English string.
 
 The HTML `required` attribute and the custom submission validation are separate mechanisms. Browser-native validation messages may also depend on the browser's language.
 
-## 8.8 Category and Subcategory Localization
+---
+
+### 8.8 Category and Subcategory Localization
 
 The form renders category and subcategory names using values supplied to the component.
 
@@ -1426,7 +1410,7 @@ These displayed values are distinct from the backend category identifiers used d
 
 **Localization consideration:** API-provided category names and hierarchy text may require localized backend data or an explicit frontend translation mapping. The inspected code does not establish that all category values are translated for every supported language.
 
-### Category-selection dialog
+#### Category-Selection Dialog
 
 The category-selection dialog includes hardcoded English text, such as:
 
@@ -1442,7 +1426,9 @@ Select an appropriate help category so we can match the right volunteers for you
 
 These strings are candidates for translation keys.
 
-## 8.9 Dynamic Additional Fields and Metadata
+---
+
+### 8.9 Dynamic Additional Fields and Metadata
 
 Issue #1853 identifies locally saved Metadata API values as one of the sources used to render the Create Help Request form.
 
@@ -1463,11 +1449,13 @@ These behaviors require further verification against the metadata schema and the
 
 No specific localization behavior for metadata-defined fields is asserted here without implementation evidence.
 
-## 8.10 Hardcoded English Text and Localization Gaps
+---
+
+### 8.10 Hardcoded English Text and Localization Gaps
 
 The inspected Create Help Request flow contains several strings that are not translated at their rendering or message-construction locations.
 
-| UI location | Example | Observation |
+| UI Location | Example | Observation |
 |---|---|---|
 | Subject placeholder | Please give a brief description of the request | Hardcoded English |
 | Description placeholder | Please give a detailed description of the request | Hardcoded English |
@@ -1488,7 +1476,9 @@ A request-ID-based success message is also constructed in English:
 
 These findings describe the inspected implementation and are not a claim that every other UI message is untranslated.
 
-## 8.11 Recommended Improvements
+---
+
+### 8.11 Recommended Improvements
 
 The following improvements may help provide more consistent localization throughout the Create Help Request flow:
 
@@ -1502,39 +1492,43 @@ The following improvements may help provide more consistent localization through
 
 These are recommendations for future improvement, not changes implemented as part of this documentation contribution.
 
-## 8.12 Implementation References
+---
 
-**React form:**
+### 8.12 Implementation References
+
+**React Form:**
 
 `src/pages/HelpRequest/HelpRequestForm.jsx`
 
-**i18next configuration:**
+**i18next Configuration:**
 
 `src/common/i18n/i18n.js`
 
-**Language preference utilities:**
+**Language Preference Utilities:**
 
 `src/common/i18n/utils.js`
 
-**English translations:**
+**English Translations:**
 
 `src/common/i18n/locales/en_US.json`
 
-**Hindi translations:**
+**Hindi Translations:**
 
 `src/common/i18n/locales/hi_IN.json`
 
-**Request API integration:**
+**Request API Integration:**
 
 `src/services/requestServices.js`
 
-**Related documentation:**
+**Related Documentation:**
 
-- [[Create Request API Integration](https://github.com/saayam-for-all/webapp/wiki/Create-Request-API-Integration)](https://github.com/saayam-for-all/webapp/wiki/Create-Request-API-Integration)
-- [[New Metadata JSON](https://github.com/saayam-for-all/webapp/wiki/New-metadata-JSON)](https://github.com/saayam-for-all/webapp/wiki/New-metadata-JSON)
-- [[Issue #1853](https://github.com/saayam-for-all/webapp/issues/1853)](https://github.com/saayam-for-all/webapp/issues/1853)
+- [Create Request API Integration](https://github.com/saayam-for-all/webapp/wiki/Create-Request-API-Integration)
+- [New Metadata JSON](https://github.com/saayam-for-all/webapp/wiki/New-metadata-JSON)
+- [Issue #1853](https://github.com/saayam-for-all/webapp/issues/1853)
 
-## 8.13 Summary
+---
+
+### 8.13 Summary
 
 The Create Help Request page uses i18next and react-i18next to localize several key UI elements, including field labels, request types, priority options, and action buttons.
 
